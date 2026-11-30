@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "timezone": "Europe/Lisbon",
   "note": "Uma oportunidade é um anúncio exacto, com preço e URL de ficha (não pesquisa, não AD), cujo preço comparável (landed se a origem for extra-UE) está pelo menos 5 % abaixo da estimativa WatchCharts de mercado, ou — só para modelos a prémio / com prémio ≥ 15 % — no máximo 5 % acima do PVP PT. O limiar de 5 % abaixo do mercado justifica-se porque o número WatchCharts é uma estimativa de venda entre particulares e os dealers costumam pedir esse valor ou mais; um desconto de 5 % ou superior face a essa estimativa pública não se explica só por câmbio ou arredondamento. Sempre com fontes e datas. Se nenhum anúncio cumprir o limiar, a lista fica vazia — não inventamos ofertas. Um preço de mercado só é usado para Comprar/Perto se estiver validado por pelo menos um anúncio exacto no intervalo ±15 % (preço pedido em EUR, sem custo de importação; AD excluídos; pulseira correspondente nos Rolex).",
   "thresholds": {
@@ -17,7 +17,7 @@
       "rule": "O mercado WatchCharts só entra na lógica Comprar/Perto e nos selos % vs mercado quando está validado por pelo menos um anúncio exacto no intervalo ±15 %."
     }
   },
-  "evaluated_count": 25,
+  "evaluated_count": 27,
   "deal_count": 0,
   "deals": [],
   "evaluated": [
@@ -33,12 +33,12 @@
       "compare_as": "landed_eur",
       "import_flag": true,
       "seen": "2026-11-18",
-      "market_eur": 12247,
+      "market_eur": 12262,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 29 nov",
         "url": "https://watchcharts.com/watch_model/21817-rolex-submariner-date-126610/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-11-29"
       },
       "retail_pt_eur": 11300,
       "retail_source": {
@@ -47,13 +47,14 @@
         "url": "https://rolex.torres.pt/relogio/submariner/m126610ln-0001/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 52.2,
+      "gap_vs_market_pct": 52.0,
       "gap_vs_retail_pct": 64.9,
       "hard_to_get": false,
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "bracelet_mismatch": null,
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP.",
       "market_validated": false,
       "unvalidated_market": true
     },
@@ -68,13 +69,13 @@
       "compare_eur": 13100,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-19",
-      "market_eur": 11167,
+      "seen": "2026-11-30",
+      "market_eur": 11174,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 29 nov",
         "url": "https://watchcharts.com/watch_model/21813-rolex-submariner-124060/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-11-29"
       },
       "retail_pt_eur": 10050,
       "retail_source": {
@@ -83,13 +84,14 @@
         "url": "https://rolex.torres.pt/relogio/submariner/m124060-0001/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 17.3,
+      "gap_vs_market_pct": 17.2,
       "gap_vs_retail_pct": 30.3,
       "hard_to_get": false,
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "bracelet_mismatch": null,
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP.",
       "market_validated": false,
       "unvalidated_market": true
     },
@@ -105,22 +107,23 @@
       "compare_as": "landed_eur",
       "import_flag": true,
       "seen": "2026-11-18",
-      "market_eur": 20143,
+      "market_eur": 20343,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 29 nov",
         "url": "https://watchcharts.com/watch_model/733-rolex-gmt-master-ii-pepsi-126710blro/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-11-29"
       },
       "retail_pt_eur": null,
       "retail_source": null,
-      "gap_vs_market_pct": 65.5,
+      "gap_vs_market_pct": 63.9,
       "gap_vs_retail_pct": null,
       "hard_to_get": true,
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "bracelet_mismatch": null,
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP.",
       "market_validated": false,
       "unvalidated_market": true
     },
@@ -135,23 +138,24 @@
       "compare_eur": 19500,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-19",
-      "market_eur": 20143,
+      "seen": "2026-11-30",
+      "market_eur": 20343,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 29 nov",
         "url": "https://watchcharts.com/watch_model/733-rolex-gmt-master-ii-pepsi-126710blro/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-11-29"
       },
       "retail_pt_eur": null,
       "retail_source": null,
-      "gap_vs_market_pct": -3.2,
+      "gap_vs_market_pct": -4.1,
       "gap_vs_retail_pct": null,
       "hard_to_get": true,
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "bracelet_mismatch": null,
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP.",
       "market_validated": false,
       "unvalidated_market": true
     },
@@ -162,11 +166,11 @@
       "seller": "Uhrinstinkt",
       "country": "DE",
       "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-batman-m126710blnr-0003-plx501808",
-      "listing_eur": 15450,
-      "compare_eur": 15450,
+      "listing_eur": 15150,
+      "compare_eur": 15150,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-19",
+      "seen": "2026-11-30",
       "market_eur": 15672,
       "market_source": {
         "name": "WatchCharts",
@@ -181,15 +185,16 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710blnr-0002/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": -1.4,
-      "gap_vs_retail_pct": 29.3,
+      "gap_vs_market_pct": -3.3,
+      "gap_vs_retail_pct": 26.8,
       "hard_to_get": true,
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira diferente da configuração PVP (Jubilee); não comparável.",
       "bracelet_mismatch": true,
-      "market_validated": true
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira diferente da configuração PVP (Jubilee); não comparável.",
+      "market_validated": false,
+      "unvalidated_market": true
     },
     {
       "ref": "126710BLNR",
@@ -223,9 +228,10 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "bracelet_mismatch": null,
-      "market_validated": true
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "market_validated": false,
+      "unvalidated_market": true
     },
     {
       "ref": "126710BLNR",
@@ -259,9 +265,10 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP.",
       "bracelet_mismatch": null,
-      "market_validated": true
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP.",
+      "market_validated": false,
+      "unvalidated_market": true
     },
     {
       "ref": "126710GRNR",
@@ -270,11 +277,11 @@
       "seller": "Uhrinstinkt",
       "country": "DE",
       "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-bruce-wayne-m126710grnr-0003-plx501918",
-      "listing_eur": 19500,
-      "compare_eur": 19500,
+      "listing_eur": 19400,
+      "compare_eur": 19400,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-19",
+      "seen": "2026-11-30",
       "market_eur": 18485,
       "market_source": {
         "name": "WatchCharts",
@@ -289,14 +296,14 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710grnr-0003/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 5.5,
-      "gap_vs_retail_pct": 63.2,
+      "gap_vs_market_pct": 4.9,
+      "gap_vs_retail_pct": 62.3,
       "hard_to_get": true,
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
-      "bracelet_mismatch": false,
       "market_validated": true
     },
     {
@@ -331,7 +338,8 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "bracelet_mismatch": null,
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP.",
       "market_validated": true
     },
     {
@@ -366,6 +374,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": true
     },
@@ -401,6 +410,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": true
     },
@@ -436,6 +446,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": true
     },
@@ -471,7 +482,8 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
-      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "bracelet_mismatch": true,
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira diferente da configuração PVP (Oyster); não comparável.",
       "market_validated": true
     },
     {
@@ -501,8 +513,10 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
-      "market_validated": true
+      "market_validated": false,
+      "unvalidated_market": true
     },
     {
       "ref": "324.30.38.50.01.001",
@@ -531,8 +545,10 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
-      "market_validated": true
+      "market_validated": false,
+      "unvalidated_market": true
     },
     {
       "ref": "WSSA0018",
@@ -545,7 +561,7 @@
       "compare_eur": 11989.79,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
+      "seen": "2026-11-22",
       "market_eur": 6450,
       "market_source": {
         "name": "WatchCharts",
@@ -566,6 +582,81 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "market_validated": false,
+      "unvalidated_market": true
+    },
+    {
+      "ref": "WSSA0018",
+      "brand": "Cartier",
+      "model": "Santos de Cartier grande",
+      "seller": "Montredo",
+      "country": "DE",
+      "url": "https://www.montredo.com/products/cartier-santos-automatic-silvery-opaline-39-8-x-47-5mm-2-49964",
+      "listing_eur": 8370,
+      "compare_eur": 8370,
+      "compare_as": "listing_eur",
+      "import_flag": false,
+      "seen": "2026-11-30",
+      "market_eur": 6450,
+      "market_source": {
+        "name": "WatchCharts",
+        "label": "WatchCharts · 17 nov",
+        "url": "https://watchcharts.com/watch_model/35441-cartier-santos-large-wssa0018/overview",
+        "as_of": "2026-11-17"
+      },
+      "retail_pt_eur": 9300,
+      "retail_source": {
+        "name": "Machado Joalheiro",
+        "label": "Machado · 18 nov",
+        "url": "https://www.machadojoalheiro.com/shop/catalogue/cartier-santos-grande-modelo_4230/",
+        "as_of": "2026-11-18"
+      },
+      "gap_vs_market_pct": 29.8,
+      "gap_vs_retail_pct": -10.0,
+      "hard_to_get": false,
+      "qualifies": false,
+      "reason": null,
+      "photo": null,
+      "bracelet_mismatch": null,
+      "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
+      "market_validated": false,
+      "unvalidated_market": true
+    },
+    {
+      "ref": "WSSA0018",
+      "brand": "Cartier",
+      "model": "Santos de Cartier grande",
+      "seller": "HORANDO",
+      "country": "DE",
+      "url": "https://www.horando.de/en/products/cartier-santos-de-cartier-wssa0018",
+      "listing_eur": 9000,
+      "compare_eur": 9000,
+      "compare_as": "listing_eur",
+      "import_flag": false,
+      "seen": "2026-11-30",
+      "market_eur": 6450,
+      "market_source": {
+        "name": "WatchCharts",
+        "label": "WatchCharts · 17 nov",
+        "url": "https://watchcharts.com/watch_model/35441-cartier-santos-large-wssa0018/overview",
+        "as_of": "2026-11-17"
+      },
+      "retail_pt_eur": 9300,
+      "retail_source": {
+        "name": "Machado Joalheiro",
+        "label": "Machado · 18 nov",
+        "url": "https://www.machadojoalheiro.com/shop/catalogue/cartier-santos-grande-modelo_4230/",
+        "as_of": "2026-11-18"
+      },
+      "gap_vs_market_pct": 39.5,
+      "gap_vs_retail_pct": -3.2,
+      "hard_to_get": false,
+      "qualifies": false,
+      "reason": null,
+      "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": false,
       "unvalidated_market": true
@@ -602,6 +693,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": false,
       "unvalidated_market": true
@@ -638,6 +730,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": false,
       "unvalidated_market": true
@@ -653,7 +746,7 @@
       "compare_eur": 6700,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-19",
+      "seen": "2026-11-30",
       "market_eur": 5384,
       "market_source": {
         "name": "WatchCharts",
@@ -674,6 +767,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": false,
       "unvalidated_market": true
@@ -710,6 +804,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": false,
       "unvalidated_market": true
@@ -741,6 +836,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": false,
       "unvalidated_market": true
@@ -777,6 +873,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": true
     },
@@ -812,6 +909,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": false,
       "unvalidated_market": true
@@ -843,6 +941,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": false,
       "unvalidated_market": true
@@ -879,6 +978,7 @@
       "qualifies": false,
       "reason": null,
       "photo": null,
+      "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça.",
       "market_validated": true
     }

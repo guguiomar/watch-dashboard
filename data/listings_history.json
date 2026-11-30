@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-30",
   "timezone": "Europe/Lisbon",
   "note": "Histórico semeado apenas com datas realmente observadas nos ficheiros do Radar. Sem datas inventadas.",
   "listings": {
@@ -976,13 +976,20 @@
       "type": "dealer",
       "kind": "listing",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-30",
       "status": "active",
       "gone_date": null,
       "gone_http": null,
       "price_observations": [
         {
           "date": "2026-11-19",
+          "price": 6700,
+          "currency": "EUR",
+          "price_eur": 6700,
+          "price_text": "6.700,00 €"
+        },
+        {
+          "date": "2026-11-30",
           "price": 6700,
           "currency": "EUR",
           "price_eur": 6700,
@@ -998,9 +1005,9 @@
       "kind": "listing",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
-      "status": "active",
-      "gone_date": null,
-      "gone_http": null,
+      "status": "gone",
+      "gone_date": "2026-11-30",
+      "gone_http": 200,
       "price_observations": [
         {
           "date": "2026-11-19",
@@ -1019,9 +1026,9 @@
       "kind": "listing",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
-      "status": "active",
-      "gone_date": null,
-      "gone_http": null,
+      "status": "gone",
+      "gone_date": "2026-11-30",
+      "gone_http": 200,
       "price_observations": [
         {
           "date": "2026-11-19",
@@ -1039,13 +1046,20 @@
       "type": "dealer",
       "kind": "listing",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-30",
       "status": "active",
       "gone_date": null,
       "gone_http": null,
       "price_observations": [
         {
           "date": "2026-11-19",
+          "price": 19500,
+          "currency": "EUR",
+          "price_eur": 19500,
+          "price_text": "19.500 €"
+        },
+        {
+          "date": "2026-11-30",
           "price": 19500,
           "currency": "EUR",
           "price_eur": 19500,
@@ -1061,9 +1075,9 @@
       "kind": "listing",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
-      "status": "active",
-      "gone_date": null,
-      "gone_http": null,
+      "status": "gone",
+      "gone_date": "2026-11-30",
+      "gone_http": 200,
       "price_observations": [
         {
           "date": "2026-11-19",
@@ -1081,13 +1095,20 @@
       "type": "dealer",
       "kind": "listing",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-30",
       "status": "active",
       "gone_date": null,
       "gone_http": null,
       "price_observations": [
         {
           "date": "2026-11-19",
+          "price": 13100,
+          "currency": "EUR",
+          "price_eur": 13100,
+          "price_text": "13.100 €"
+        },
+        {
+          "date": "2026-11-30",
           "price": 13100,
           "currency": "EUR",
           "price_eur": 13100,
@@ -1334,9 +1355,9 @@
       "kind": "listing",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
-      "status": "active",
-      "gone_date": null,
-      "gone_http": null,
+      "status": "gone",
+      "gone_date": "2026-11-30",
+      "gone_http": 200,
       "price_observations": [
         {
           "date": "2026-11-19",
@@ -1355,9 +1376,9 @@
       "kind": "listing",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
-      "status": "active",
-      "gone_date": null,
-      "gone_http": null,
+      "status": "gone",
+      "gone_date": "2026-11-30",
+      "gone_http": 404,
       "price_observations": [
         {
           "date": "2026-11-19",
@@ -1375,7 +1396,7 @@
       "type": "dealer",
       "kind": "listing",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-30",
       "status": "active",
       "gone_date": null,
       "gone_http": null,
@@ -1386,6 +1407,13 @@
           "currency": "EUR",
           "price_eur": 15450,
           "price_text": "15.450,00 €"
+        },
+        {
+          "date": "2026-11-30",
+          "price": 15150,
+          "currency": "EUR",
+          "price_eur": 15150,
+          "price_text": "15.150,00 €"
         }
       ]
     },
@@ -1396,7 +1424,7 @@
       "type": "dealer",
       "kind": "listing",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-11-30",
       "status": "active",
       "gone_date": null,
       "gone_http": null,
@@ -1407,6 +1435,13 @@
           "currency": "EUR",
           "price_eur": 19500,
           "price_text": "19.500,00 €"
+        },
+        {
+          "date": "2026-11-30",
+          "price": 19400,
+          "currency": "EUR",
+          "price_eur": 19400,
+          "price_text": "19.400,00 €"
         }
       ]
     },
@@ -1438,7 +1473,7 @@
       "type": "marketplace",
       "kind": "listing",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-11-30",
       "status": "active",
       "gone_date": null,
       "gone_http": null,
@@ -1452,6 +1487,13 @@
         },
         {
           "date": "2026-11-22",
+          "price": 7995,
+          "currency": "GBP",
+          "price_eur": 9597,
+          "price_text": "£7,995"
+        },
+        {
+          "date": "2026-11-30",
           "price": 7995,
           "currency": "GBP",
           "price_eur": 9597,
@@ -1655,13 +1697,20 @@
       "type": "dealer",
       "kind": "listing",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-11-30",
       "status": "active",
       "gone_date": null,
       "gone_http": null,
       "price_observations": [
         {
           "date": "2026-11-22",
+          "price": 8370,
+          "currency": "EUR",
+          "price_eur": 8370,
+          "price_text": "8.370 €"
+        },
+        {
+          "date": "2026-11-30",
           "price": 8370,
           "currency": "EUR",
           "price_eur": 8370,
@@ -1676,13 +1725,20 @@
       "type": "dealer",
       "kind": "listing",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-11-30",
       "status": "active",
       "gone_date": null,
       "gone_http": null,
       "price_observations": [
         {
           "date": "2026-11-22",
+          "price": 9000,
+          "currency": "EUR",
+          "price_eur": 9000,
+          "price_text": "9.000 €"
+        },
+        {
+          "date": "2026-11-30",
           "price": 9000,
           "currency": "EUR",
           "price_eur": 9000,

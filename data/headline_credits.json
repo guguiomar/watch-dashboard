@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "timezone": "Europe/Lisbon",
   "note": "Imagens dos titulares carregadas directamente dos sites das revistas; não são alojadas no Radar.",
   "images": [
@@ -74,6 +74,78 @@
       "source_image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-best-titanium-watches-2026-2-update.webp",
       "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
       "as_of": "2026-11-19"
+    },
+    {
+      "title": "Introducing – Discovering Ukiyo Watches, a New French Brand Specialised in Grand Feu Enamel Dials",
+      "article": "https://monochrome-watches.com/discovering-ukiyo-watches-a-new-french-brand-specialised-in-grand-feu-enamel-dials/",
+      "credit": "Monochrome Watches",
+      "source_image": "https://monochrome-watches.com/app/uploads/2026/11/Discovering-Ukiyo-french-indie-watch-brand-specialised-enamel-dial-watches-4.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "title": "The New Formex AirField Is Not The Pilot Watch You Think It Is",
+      "article": "https://timeandtidewatches.com/formex-airfield-hands-on/",
+      "credit": "Time+Tide",
+      "source_image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/DSC00413-1.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "title": "Tusenö’s New Shellback GMT Challenges The Best Affordable Competitors",
+      "article": "https://www.fratellowatches.com/new-tuseno-shellback-gmt/",
+      "credit": "Fratello",
+      "source_image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Tuseno-Shellback-GMT-05.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "title": "CIGA Design Unveils The Zodiac Year Of The Goat Regulator Tourbillon",
+      "article": "https://www.fratellowatches.com/ciga-design-unveils-the-zodiac-year-of-the-goat-regulator-tourbillon/",
+      "credit": "Fratello",
+      "source_image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/资源-2-拷贝.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "title": "KNIS Kyoto introduces new KOKU model that takes marking the time literally",
+      "article": "https://timeandtidewatches.com/knis-kyoto-introduces-new-koku-model-that-takes-marking-the-time-literally/",
+      "credit": "Time+Tide",
+      "source_image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/KNIS-Koku-feature-2.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "title": "The Mountain and the Mechanism: Daniel JeanRichard, Louis Richard, and the Making of Swiss Watchmaking",
+      "article": "https://revolutionwatch.com/the-mountain-and-the-mechanism-daniel-jeanrichard-louis-richard-and-the-making-of-swiss-watchmaking/",
+      "credit": "Revolution",
+      "source_image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Louis-Richard-Triple-Detent-Constant-Force-Pocket-Watch.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "title": "Buying Guide – Five Dive Watches Taking Things to the Extreme",
+      "article": "https://monochrome-watches.com/buying-guide-ultra-deep-dive-watches-oris-montblanc-delma-omega-rolex-specs-review-price/",
+      "credit": "Monochrome Watches",
+      "source_image": "https://monochrome-watches.com/app/uploads/2023/08/Oris-AquisPro-4000m-Calibre-400-Deep-Diver-watch-hands-on-7.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "title": "Bring a Loupe: A Zenith Pacific, A Favre Leuba Bivouac, A Jaeger 'Midas,' And A LIP Stop",
+      "article": "https://www.hodinkee.com/articles/a-zenith-pacific-a-favre-leuba-bivouac-a-jaeger-midas-and-a-lip-stop",
+      "credit": "Hodinkee",
+      "source_image": "https://hodinkee.imgix.net/uploads/articles/69411ea0-33d6-4496-8db9-a490b6e20899/BAL-NOV-27-HERO-NEW.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
+    },
+    {
+      "title": "A Shift in Time",
+      "article": "https://revolutionwatch.com/a-shift-in-time/",
+      "credit": "Revolution",
+      "source_image": "https://revolutionwatch.com/wp-content/uploads/2026/11/01-Voxel-Meridion.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-11-30"
     }
   ]
 }

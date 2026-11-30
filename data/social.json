@@ -1,1490 +1,1461 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "timezone": "Europe/Lisbon",
   "note": "Contagens X: API get_posts_counts_recent (janela de 7 dias, totais exactos da API). As pesquisas de 30 dias, quando existirem, estão limitadas a 25 resultados e não são um total. Consultas ruidosas (Omega isolado; Dark Side of the Moon sem Omega) ficam registadas mas não entram no buzz apresentado. Instagram: só ligações, sem recolha.",
   "x": {
-    "as_of": "2026-11-19 22:07 Europe/Lisbon",
+    "as_of": "2026-11-30 09:20 Europe/Lisbon",
     "window": "7d",
     "api": "get_posts_counts_recent",
     "queries": [
       {
         "id": "rolex",
         "query": "Rolex",
-        "total": 64179,
+        "total": 27341,
         "use_for_brand": "Rolex",
+        "noisy": null,
         "note": "consulta de marca ampla",
         "daily": [
           {
-            "date": "2026-11-12",
-            "count": 827,
+            "date": "2026-11-23",
+            "count": 2292,
             "partial": true
           },
           {
-            "date": "2026-11-13",
-            "count": 10044,
+            "date": "2026-11-24",
+            "count": 2982,
             "partial": false
           },
           {
-            "date": "2026-11-14",
-            "count": 9644,
+            "date": "2026-11-25",
+            "count": 3242,
             "partial": false
           },
           {
-            "date": "2026-11-15",
-            "count": 6283,
+            "date": "2026-11-26",
+            "count": 3112,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 12710,
+            "date": "2026-11-27",
+            "count": 4044,
             "partial": false
           },
           {
-            "date": "2026-11-17",
-            "count": 10305,
+            "date": "2026-11-28",
+            "count": 4729,
             "partial": false
           },
           {
-            "date": "2026-11-18",
-            "count": 7925,
+            "date": "2026-11-29",
+            "count": 4803,
             "partial": false
           },
           {
-            "date": "2026-11-19",
-            "count": 6441,
+            "date": "2026-11-30",
+            "count": 2137,
             "partial": true
           }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
+        ]
       },
       {
         "id": "omega-raw",
         "query": "Omega",
-        "total": 345106,
+        "total": 177413,
         "use_for_brand": null,
         "noisy": true,
         "note": "demasiado genérico (Omega fora de relógios); não usado no buzz de marca",
         "daily": [
           {
-            "date": "2026-11-12",
-            "count": 3835,
+            "date": "2026-11-23",
+            "count": 15819,
             "partial": true
           },
           {
-            "date": "2026-11-13",
-            "count": 47936,
+            "date": "2026-11-24",
+            "count": 25676,
             "partial": false
           },
           {
-            "date": "2026-11-14",
-            "count": 46538,
+            "date": "2026-11-25",
+            "count": 24486,
             "partial": false
           },
           {
-            "date": "2026-11-15",
-            "count": 44020,
+            "date": "2026-11-26",
+            "count": 25693,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 42146,
+            "date": "2026-11-27",
+            "count": 22757,
             "partial": false
           },
           {
-            "date": "2026-11-17",
-            "count": 47921,
+            "date": "2026-11-28",
+            "count": 25250,
             "partial": false
           },
           {
-            "date": "2026-11-18",
-            "count": 46773,
+            "date": "2026-11-29",
+            "count": 26277,
             "partial": false
           },
           {
-            "date": "2026-11-19",
-            "count": 65937,
+            "date": "2026-11-30",
+            "count": 11455,
             "partial": true
           }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
+        ]
       },
       {
         "id": "cartier",
         "query": "Cartier",
-        "total": 49914,
+        "total": 183886,
         "use_for_brand": "Cartier",
+        "noisy": null,
         "note": "pode incluir joalharia Cartier",
         "daily": [
           {
-            "date": "2026-11-12",
-            "count": 760,
+            "date": "2026-11-23",
+            "count": 4087,
             "partial": true
           },
           {
-            "date": "2026-11-13",
-            "count": 9404,
+            "date": "2026-11-24",
+            "count": 2934,
             "partial": false
           },
           {
-            "date": "2026-11-14",
-            "count": 5222,
+            "date": "2026-11-25",
+            "count": 106078,
             "partial": false
           },
           {
-            "date": "2026-11-15",
-            "count": 3467,
+            "date": "2026-11-26",
+            "count": 22537,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 7823,
+            "date": "2026-11-27",
+            "count": 13274,
             "partial": false
           },
           {
-            "date": "2026-11-17",
-            "count": 5848,
+            "date": "2026-11-28",
+            "count": 9597,
             "partial": false
           },
           {
-            "date": "2026-11-18",
-            "count": 9187,
+            "date": "2026-11-29",
+            "count": 18398,
             "partial": false
           },
           {
-            "date": "2026-11-19",
-            "count": 8203,
+            "date": "2026-11-30",
+            "count": 6981,
             "partial": true
           }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
+        ]
       },
       {
         "id": "panerai",
         "query": "Panerai",
-        "total": 300,
+        "total": 146,
         "use_for_brand": "Panerai",
+        "noisy": null,
+        "note": null,
         "daily": [
           {
-            "date": "2026-11-12",
-            "count": 2,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 82,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 37,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 25,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 41,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 48,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 42,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 23,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "pepsi",
-        "query": "\"Rolex Pepsi\" OR 126710BLRO OR \"GMT Pepsi\"",
-        "total": 30,
-        "map_refs": [
-          "126710BLRO"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 7,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 11,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 4,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 5,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "batman",
-        "query": "\"Rolex Batman\" OR 126710BLNR",
-        "total": 23,
-        "map_refs": [
-          "126710BLNR"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 4,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 4,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 2,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "bruce",
-        "query": "\"Bruce Wayne\" Rolex OR 126710GRNR",
-        "total": 21,
-        "map_refs": [
-          "126710GRNR"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
+            "date": "2026-11-23",
             "count": 6,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 3,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "sprite",
-        "query": "\"Rolex Sprite\" OR 126710GRNR OR 126720VTNR",
-        "total": 15,
-        "use_for_model": false,
-        "note": "sobreposição com Bruce Wayne via 126710GRNR; não atribuído a um modelo do catálogo",
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
             "partial": true
           },
           {
-            "date": "2026-11-13",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 4,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 5,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 2,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "submariner",
-        "query": "Rolex Submariner",
-        "total": 714,
-        "map_families": [
-          "Submariner"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 74,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 198,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 49,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 42,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 58,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 56,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 80,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 157,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "daytona",
-        "query": "Rolex Daytona",
-        "total": 1489,
-        "map_families": [
-          "Daytona",
-          "Cosmograph Daytona"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 15,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 171,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 136,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 348,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 232,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 244,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 225,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 118,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "explorer",
-        "query": "Rolex Explorer",
-        "total": 82,
-        "map_families": [
-          "Explorer",
-          "Explorer II"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 1,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 12,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 5,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 8,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 7,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 25,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 19,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 5,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "yachtmaster",
-        "query": "Rolex \"Yacht-Master\" OR \"Yacht Master\"",
-        "total": 100,
-        "map_families": [
-          "Yacht-Master"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 11,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 10,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 12,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 12,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 6,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 37,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 12,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "airking",
-        "query": "Rolex \"Air-King\" OR \"Air King\"",
-        "total": 58,
-        "map_families": [
-          "Air-King"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 1,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 15,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 4,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 7,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 10,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 7,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 11,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "milgauss",
-        "query": "Milgauss",
-        "total": 62,
-        "map_families": [
-          "Milgauss"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 1,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 6,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 8,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 12,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 8,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 12,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 12,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "datejust",
-        "query": "Rolex Datejust",
-        "total": 4575,
-        "map_families": [
-          "Datejust"
-        ],
-        "note": "pico nos dias 16–17 nov (1 634 e 2 187 posts)",
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 4,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 80,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 105,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 162,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 1634,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 2187,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 347,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 56,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "daydate",
-        "query": "Rolex \"Day-Date\" OR DayDate",
-        "total": 1002,
-        "map_families": [
-          "Day-Date"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 10,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 180,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 153,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 165,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 122,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 169,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 108,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 95,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "op",
-        "query": "\"Oyster Perpetual\"",
-        "total": 201,
-        "map_families": [
-          "Oyster Perpetual"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 2,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 17,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 20,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
+            "date": "2026-11-24",
             "count": 18,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 46,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 36,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
+            "date": "2026-11-25",
             "count": 37,
             "partial": false
           },
           {
-            "date": "2026-11-19",
-            "count": 25,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "pistachio",
-        "query": "pistachio Rolex OR pistache Rolex OR \"134300-0006\"",
-        "total": 12,
-        "map_refs": [
-          "134300-0006"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 1,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 9,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 0,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "speedmaster-moonwatch-raw",
-        "query": "\"Omega Speedmaster\" OR Moonwatch",
-        "total": 21226,
-        "noisy": true,
-        "note": "Moonwatch é demasiado genérico; usar a consulta refinada",
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 20,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 9,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 57,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 35,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 38,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 43,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 21024,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "dsotm-raw",
-        "query": "\"Dark Side of the Moon\" OR DSOTM",
-        "total": 1980,
-        "noisy": true,
-        "note": "colide com Pink Floyd; não usado. Ver consulta refinada.",
-        "daily": [
-          {
-            "date": "2026-11-12",
+            "date": "2026-11-26",
             "count": 23,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 249,
             "partial": false
           },
           {
-            "date": "2026-11-14",
-            "count": 265,
+            "date": "2026-11-27",
+            "count": 23,
             "partial": false
           },
           {
-            "date": "2026-11-15",
-            "count": 359,
+            "date": "2026-11-28",
+            "count": 13,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 365,
+            "date": "2026-11-29",
+            "count": 22,
             "partial": false
           },
           {
-            "date": "2026-11-17",
-            "count": 272,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 241,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 206,
+            "date": "2026-11-30",
+            "count": 4,
             "partial": true
           }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
+        ]
       },
       {
-        "id": "speedmaster57",
-        "query": "\"Speedmaster '57\" OR \"Speedmaster 57\" OR \"Speedmaster Broad Arrow\"",
-        "total": 0,
-        "map_families": [
-          "Speedmaster '57"
-        ],
+        "id": "pepsi",
+        "query": "\"Rolex Pepsi\" OR 126710BLRO OR \"GMT Pepsi\"",
+        "total": 182,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
         "daily": [
           {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 0,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "santos",
-        "query": "\"Cartier Santos\"",
-        "total": 343,
-        "map_families": [
-          "Santos"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
+            "date": "2026-11-23",
             "count": 4,
             "partial": true
           },
           {
-            "date": "2026-11-13",
-            "count": 36,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 14,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 16,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 32,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 148,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 71,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 22,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "tank",
-        "query": "\"Cartier Tank\"",
-        "total": 247,
-        "map_families": [
-          "Tank"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 13,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 12,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 13,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 22,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 20,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 98,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 69,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "ballon",
-        "query": "\"Ballon Bleu\"",
-        "total": 6,
-        "map_families": [
-          "Ballon Bleu"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-14",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-15",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-16",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 2,
-            "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "luminor",
-        "query": "Panerai Luminor OR PAM01314 OR PAM01123",
-        "total": 27,
-        "map_families": [
-          "Luminor",
-          "Luminor Due"
-        ],
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
-          },
-          {
-            "date": "2026-11-13",
+            "date": "2026-11-24",
             "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-14",
-            "count": 5,
+            "date": "2026-11-25",
+            "count": 147,
             "partial": false
           },
           {
-            "date": "2026-11-15",
-            "count": 1,
+            "date": "2026-11-26",
+            "count": 7,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
+            "date": "2026-11-27",
             "count": 4,
             "partial": false
           },
           {
-            "date": "2026-11-18",
-            "count": 8,
+            "date": "2026-11-28",
+            "count": 14,
             "partial": false
           },
           {
-            "date": "2026-11-19",
-            "count": 5,
+            "date": "2026-11-29",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 3,
             "partial": true
           }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
+        ]
       },
       {
-        "id": "rootbeer",
-        "query": "\"Root Beer\" Rolex OR 126711CHNR OR 126715CHNR",
-        "total": 17,
-        "map_families": [
-          "GMT-Master II"
-        ],
-        "note": "família GMT; 126711CHNR pode não estar no catálogo",
+        "id": "batman",
+        "query": "\"Rolex Batman\" OR 126710BLNR",
+        "total": 15,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
         "daily": [
           {
-            "date": "2026-11-12",
-            "count": 0,
+            "date": "2026-11-23",
+            "count": 1,
             "partial": true
           },
           {
-            "date": "2026-11-13",
-            "count": 4,
+            "date": "2026-11-24",
+            "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-14",
-            "count": 6,
+            "date": "2026-11-25",
+            "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-15",
-            "count": 4,
+            "date": "2026-11-26",
+            "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-16",
+            "date": "2026-11-27",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
             "count": 0,
-            "partial": false
-          },
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "bruce",
+        "query": "\"Bruce Wayne\" Rolex OR 126710GRNR",
+        "total": 18,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
           {
-            "date": "2026-11-17",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
+            "date": "2026-11-23",
             "count": 2,
             "partial": true
-          }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
-      },
-      {
-        "id": "speedmaster",
-        "query": "\"Omega Speedmaster\"",
-        "total": 21169,
-        "use_for_brand": "Omega",
-        "map_families": [
-          "Speedmaster"
-        ],
-        "note": "pico a 19 nov 2026: 21 016 posts nesse dia; os outros 6 dias somam cerca de 153. O total de 7 dias é dominado por esse pico.",
-        "daily": [
-          {
-            "date": "2026-11-12",
-            "count": 0,
-            "partial": true
           },
           {
-            "date": "2026-11-13",
-            "count": 15,
+            "date": "2026-11-24",
+            "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-14",
+            "date": "2026-11-25",
+            "count": 9,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
             "count": 4,
             "partial": false
           },
           {
-            "date": "2026-11-15",
-            "count": 39,
+            "date": "2026-11-27",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 31,
+            "date": "2026-11-28",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-17",
-            "count": 31,
+            "date": "2026-11-29",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-18",
-            "count": 33,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 21016,
+            "date": "2026-11-30",
+            "count": 0,
             "partial": true
           }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
+        ]
       },
       {
-        "id": "dsotm",
-        "query": "Omega (\"Dark Side of the Moon\" OR DSOTM)",
-        "total": 13,
-        "map_families": [
-          "Dark Side of the Moon",
-          "Speedmaster Dark Side of the Moon"
-        ],
+        "id": "sprite",
+        "query": "\"Rolex Sprite\" OR 126710GRNR OR 126720VTNR",
+        "total": 7,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": "sobreposição com Bruce Wayne via 126710GRNR; não atribuído a um modelo do catálogo",
         "daily": [
           {
-            "date": "2026-11-12",
+            "date": "2026-11-23",
             "count": 0,
             "partial": true
           },
           {
-            "date": "2026-11-13",
+            "date": "2026-11-24",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
             "count": 1,
             "partial": false
           },
           {
-            "date": "2026-11-14",
+            "date": "2026-11-26",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-15",
+            "date": "2026-11-28",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
             "count": 1,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 11,
-            "partial": false
-          },
-          {
-            "date": "2026-11-17",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-18",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-19",
-            "count": 0,
+            "date": "2026-11-30",
+            "count": 1,
             "partial": true
           }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
+        ]
       },
       {
-        "id": "omega-refined",
-        "query": "\"Omega watch\" OR \"Omega watches\" OR \"Omega Speedmaster\" OR \"Omega Seamaster\" OR @omega",
-        "total": 21605,
-        "use_for_brand": "Omega",
-        "note": "consulta refinada de marca; o total é dominado pelo pico Speedmaster de 19 nov (21 098 nesse dia). Não usar a consulta 'Omega' isolada.",
+        "id": "submariner",
+        "query": "Rolex Submariner",
+        "total": 207,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
         "daily": [
           {
-            "date": "2026-11-12",
-            "count": 0,
+            "date": "2026-11-23",
+            "count": 16,
             "partial": true
           },
           {
-            "date": "2026-11-13",
-            "count": 106,
+            "date": "2026-11-24",
+            "count": 22,
             "partial": false
           },
           {
-            "date": "2026-11-14",
+            "date": "2026-11-25",
+            "count": 17,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 47,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
             "count": 29,
             "partial": false
           },
           {
-            "date": "2026-11-15",
-            "count": 75,
+            "date": "2026-11-28",
+            "count": 33,
             "partial": false
           },
           {
-            "date": "2026-11-16",
-            "count": 81,
+            "date": "2026-11-29",
+            "count": 35,
             "partial": false
           },
           {
-            "date": "2026-11-17",
+            "date": "2026-11-30",
+            "count": 8,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "daytona",
+        "query": "Rolex Daytona",
+        "total": 1792,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 95,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 82,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 118,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 112,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 263,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 158,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 306,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 658,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "explorer",
+        "query": "Rolex Explorer",
+        "total": 92,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 4,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 39,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 16,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 7,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 9,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 8,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 9,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "yachtmaster",
+        "query": "Rolex \"Yacht-Master\" OR \"Yacht Master\"",
+        "total": 132,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 8,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 24,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 12,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 25,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 39,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 13,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 8,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "airking",
+        "query": "Rolex \"Air-King\" OR \"Air King\"",
+        "total": 35,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 4,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 10,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 12,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "milgauss",
+        "query": "Milgauss",
+        "total": 36,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 2,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 6,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 11,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 7,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "datejust",
+        "query": "Rolex Datejust",
+        "total": 596,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": "pico nos dias 16–17 nov (1 634 e 2 187 posts)",
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 100,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
             "count": 107,
             "partial": false
           },
           {
-            "date": "2026-11-18",
-            "count": 109,
+            "date": "2026-11-25",
+            "count": 58,
             "partial": false
           },
           {
-            "date": "2026-11-19",
-            "count": 21098,
+            "date": "2026-11-26",
+            "count": 59,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 71,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 104,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 72,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 25,
             "partial": true
           }
-        ],
-        "daily_note": "12 e 19 nov 2026 são dias parciais (janela da API ~22:04–22:07 Europe/Lisbon)."
+        ]
+      },
+      {
+        "id": "daydate",
+        "query": "Rolex \"Day-Date\" OR DayDate",
+        "total": 900,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 83,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 263,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 143,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 99,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 75,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 87,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 105,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 45,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "op",
+        "query": "\"Oyster Perpetual\"",
+        "total": 1001,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 21,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 38,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 21,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 22,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 520,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 312,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 63,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 4,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "pistachio",
+        "query": "pistachio Rolex OR pistache Rolex OR \"134300-0006\"",
+        "total": 11,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 0,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "speedmaster-moonwatch-raw",
+        "query": "\"Omega Speedmaster\" OR Moonwatch",
+        "total": 303,
+        "use_for_brand": null,
+        "noisy": true,
+        "note": "Moonwatch é demasiado genérico; usar a consulta refinada",
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 24,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 93,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 121,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 12,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 15,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 18,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 16,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 4,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "dsotm-raw",
+        "query": "\"Dark Side of the Moon\" OR DSOTM",
+        "total": 1529,
+        "use_for_brand": null,
+        "noisy": true,
+        "note": "colide com Pink Floyd; não usado. Ver consulta refinada.",
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 174,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 182,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 171,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 169,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 274,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 233,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 258,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 68,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "speedmaster57",
+        "query": "\"Speedmaster '57\" OR \"Speedmaster 57\" OR \"Speedmaster Broad Arrow\"",
+        "total": 1,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 0,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "santos",
+        "query": "\"Cartier Santos\"",
+        "total": 648,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 42,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 17,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 19,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 18,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 41,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 426,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 76,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 9,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "tank",
+        "query": "\"Cartier Tank\"",
+        "total": 198,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 8,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 11,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 17,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 24,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 27,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 16,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 7,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 88,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "ballon",
+        "query": "\"Ballon Bleu\"",
+        "total": 22,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 1,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 6,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 6,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "luminor",
+        "query": "Panerai Luminor OR PAM01314 OR PAM01123",
+        "total": 39,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 1,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 15,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 8,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 9,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "rootbeer",
+        "query": "\"Root Beer\" Rolex OR 126711CHNR OR 126715CHNR",
+        "total": 19,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": "família GMT; 126711CHNR pode não estar no catálogo",
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 1,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 5,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "speedmaster",
+        "query": "\"Omega Speedmaster\"",
+        "total": 280,
+        "use_for_brand": "Omega",
+        "noisy": null,
+        "note": "pico a 19 nov 2026: 21 016 posts nesse dia; os outros 6 dias somam cerca de 153. O total de 7 dias é dominado por esse pico.",
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 18,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 90,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 119,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 8,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 13,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 17,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 13,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 2,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "dsotm",
+        "query": "Omega (\"Dark Side of the Moon\" OR DSOTM)",
+        "total": 10,
+        "use_for_brand": null,
+        "noisy": null,
+        "note": null,
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 2,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 5,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0,
+            "partial": true
+          }
+        ]
+      },
+      {
+        "id": "omega-refined",
+        "query": "\"Omega watch\" OR \"Omega watches\" OR \"Omega Speedmaster\" OR \"Omega Seamaster\" OR @omega",
+        "total": 439,
+        "use_for_brand": "Omega",
+        "noisy": null,
+        "note": "consulta refinada de marca; o total é dominado pelo pico Speedmaster de 19 nov (21 098 nesse dia). Não usar a consulta 'Omega' isolada.",
+        "daily": [
+          {
+            "date": "2026-11-23",
+            "count": 34,
+            "partial": true
+          },
+          {
+            "date": "2026-11-24",
+            "count": 122,
+            "partial": false
+          },
+          {
+            "date": "2026-11-25",
+            "count": 146,
+            "partial": false
+          },
+          {
+            "date": "2026-11-26",
+            "count": 39,
+            "partial": false
+          },
+          {
+            "date": "2026-11-27",
+            "count": 30,
+            "partial": false
+          },
+          {
+            "date": "2026-11-28",
+            "count": 30,
+            "partial": false
+          },
+          {
+            "date": "2026-11-29",
+            "count": 27,
+            "partial": false
+          },
+          {
+            "date": "2026-11-30",
+            "count": 11,
+            "partial": true
+          }
+        ]
       }
     ],
     "posts": [
@@ -1674,20 +1645,7 @@
         "\"Omega Speedmaster\" OR Moonwatch (Moonwatch demasiado genérico; o pico de 19 nov manteve-se mesmo só com \"Omega Speedmaster\")"
       ]
     },
-    "posts_note": "Amostra da pesquisa search_posts_all (relevancy, máx. 25, desde 2026-10-20T00:00:00Z). Não é um total de 30 dias. Retweets excluídos da amostra mostrada. A pesquisa de «Omega Speedmaster» não devolveu o pico de 19 nov (21 016 posts nesse dia na API de contagens); as duas fontes não se substituem.",
-    "search_calls": 6,
-    "counts_calls": 29,
-    "daily_dates": [
-      "2026-11-12",
-      "2026-11-13",
-      "2026-11-14",
-      "2026-11-15",
-      "2026-11-16",
-      "2026-11-17",
-      "2026-11-18",
-      "2026-11-19"
-    ],
-    "daily_note": "Série diária da API get_posts_counts_recent, 19 nov 2026. O primeiro e o último balde são parciais."
+    "posts_note": "Amostra da pesquisa search_posts_all (relevancy, máx. 25, desde 2026-10-20T00:00:00Z). Não é um total de 30 dias. Retweets excluídos da amostra mostrada. A pesquisa de «Omega Speedmaster» não devolveu o pico de 19 nov (21 016 posts nesse dia na API de contagens); as duas fontes não se substituem."
   },
   "instagram": {
     "note": "Apenas ligações públicas. Sem login, sem recolha de publicações, sem scraping.",
