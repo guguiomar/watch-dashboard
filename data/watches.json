@@ -1,12 +1,12 @@
 {
   "title": "G Watch Radar — dados v3",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "timezone": "Europe/Lisbon",
   "disclaimer": "Dados públicos, recolhidos manualmente; não é aconselhamento financeiro.",
   "fx": {
-    "usd_per_eur": 1.0957,
-    "gbp_per_eur": 0.83305,
-    "date": "2026-11-27",
+    "usd_per_eur": 1.0801,
+    "gbp_per_eur": 0.83413,
+    "date": "2026-12-04",
     "source": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "note": "Preços em GBP foram convertidos para EUR com esta taxa (1 EUR = 0,83305 GBP)."
   },
@@ -25,27 +25,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0001/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 7076,
-      "market_usd": 7753,
+      "market_eur": 7084,
+      "market_usd": 7651,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 5.6,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 5.7,
       "dealer_eur": null,
-      "landed_import_eur": 8889,
+      "landed_import_eur": 8899,
       "demand": {
-        "sales_1y": 3721,
+        "sales_1y": 3719,
         "days_on_market": 35.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "perto",
       "offers": [
@@ -117,26 +117,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6700,
-          "price_text": "6.700 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0001",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.947,
-          "delta_pct": -5.3
-        },
-        "band_lo_eur": 6014.6,
-        "band_hi_eur": 8137.4,
+        "cheapest_listing": null,
+        "band_lo_eur": 6021.4,
+        "band_hi_eur": 8146.6,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -151,27 +138,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0006/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 12808,
-      "market_usd": 14034,
+      "market_eur": 13071,
+      "market_usd": 14118,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 91.2,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 95.1,
       "dealer_eur": null,
-      "landed_import_eur": 15939,
+      "landed_import_eur": 16263,
       "demand": {
-        "sales_1y": 3721,
+        "sales_1y": 3719,
         "days_on_market": 35.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -243,26 +230,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6700,
-          "price_text": "6.700 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0006",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.523,
-          "delta_pct": -47.7
-        },
-        "band_lo_eur": 10886.8,
-        "band_hi_eur": 14729.2,
+        "cheapest_listing": null,
+        "band_lo_eur": 11110.35,
+        "band_hi_eur": 15031.65,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -277,27 +251,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0008/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 8761,
-      "market_usd": 9599,
+      "market_eur": 8842,
+      "market_usd": 9550,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 30.8,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 32.0,
       "dealer_eur": null,
-      "landed_import_eur": 10962,
+      "landed_import_eur": 11061,
       "demand": {
-        "sales_1y": 3721,
+        "sales_1y": 3719,
         "days_on_market": 35.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -369,26 +343,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6700,
-          "price_text": "6.700 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0008",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.765,
-          "delta_pct": -23.5
-        },
-        "band_lo_eur": 7446.85,
-        "band_hi_eur": 10075.15,
+        "cheapest_listing": null,
+        "band_lo_eur": 7515.7,
+        "band_hi_eur": 10168.3,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -403,27 +364,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0011/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 8720,
+      "market_eur": 8846,
       "market_usd": 9555,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 30.1,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 32.0,
       "dealer_eur": null,
-      "landed_import_eur": 10911,
+      "landed_import_eur": 11066,
       "demand": {
-        "sales_1y": 3721,
+        "sales_1y": 3719,
         "days_on_market": 35.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -495,26 +456,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6700,
-          "price_text": "6.700 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0011",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.768,
-          "delta_pct": -23.2
-        },
-        "band_lo_eur": 7412.0,
-        "band_hi_eur": 10028.0,
+        "cheapest_listing": null,
+        "band_lo_eur": 7519.1,
+        "band_hi_eur": 10172.9,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -529,27 +477,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0012/",
         "as_of": "2026-11-19"
       },
-      "market_eur": 8103,
+      "market_eur": 8220,
       "market_usd": 8878,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 20.9,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 22.7,
       "dealer_eur": null,
-      "landed_import_eur": 10152,
+      "landed_import_eur": 10296,
       "demand": {
-        "sales_1y": 3721,
+        "sales_1y": 3719,
         "days_on_market": 35.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -622,26 +570,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6700,
-          "price_text": "6700 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0012",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.827,
-          "delta_pct": -17.3
-        },
-        "band_lo_eur": 6887.55,
-        "band_hi_eur": 9318.45,
+        "cheapest_listing": null,
+        "band_lo_eur": 6987.0,
+        "band_hi_eur": 9453.0,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -735,23 +670,12 @@
         "status": "sem mercado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6700,
-          "price_text": "6700 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0014",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match"
-        },
+        "cheapest_listing": null,
         "band_lo_eur": null,
         "band_hi_eur": null,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem preço de mercado WatchCharts"
       }
     },
@@ -767,27 +691,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0015/",
         "as_of": "2026-11-19"
       },
-      "market_eur": 7199,
-      "market_usd": 7888,
+      "market_eur": 7312,
+      "market_usd": 7898,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 7.4,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 9.1,
       "dealer_eur": null,
-      "landed_import_eur": 9040,
+      "landed_import_eur": 9179,
       "demand": {
-        "sales_1y": 3721,
+        "sales_1y": 3719,
         "days_on_market": 35.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21826-rolex-oyster-perpetual-36-126000/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "perto",
       "offers": [
@@ -860,26 +784,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6700,
-          "price_text": "6700 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m126000-0015",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.931,
-          "delta_pct": -6.9
-        },
-        "band_lo_eur": 6119.15,
-        "band_hi_eur": 8278.85,
+        "cheapest_listing": null,
+        "band_lo_eur": 6215.2,
+        "band_hi_eur": 8408.8,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -894,27 +805,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0006/",
         "as_of": "2026-11-19"
       },
-      "market_eur": 10013,
+      "market_eur": 10157,
       "market_usd": 10971,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 42.0,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 44.1,
       "dealer_eur": 10002,
-      "landed_import_eur": 12501,
+      "landed_import_eur": 12679,
       "demand": {
-        "sales_1y": 2774,
-        "days_on_market": 30.4
+        "sales_1y": 2792,
+        "days_on_market": 30.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -987,26 +898,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7050,
-          "price_text": "7050 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0006",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.704,
-          "delta_pct": -29.6
-        },
-        "band_lo_eur": 8511.05,
-        "band_hi_eur": 11514.95,
+        "cheapest_listing": null,
+        "band_lo_eur": 8633.45,
+        "band_hi_eur": 11680.55,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -1021,27 +919,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0001/",
         "as_of": "2026-11-19"
       },
-      "market_eur": 8586,
+      "market_eur": 8710,
       "market_usd": 9408,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 21.8,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 23.5,
       "dealer_eur": 10002,
-      "landed_import_eur": 10746,
+      "landed_import_eur": 10899,
       "demand": {
-        "sales_1y": 2774,
-        "days_on_market": 30.4
+        "sales_1y": 2792,
+        "days_on_market": 30.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -1114,26 +1012,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7050,
-          "price_text": "7050 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0001",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.821,
-          "delta_pct": -17.9
-        },
-        "band_lo_eur": 7298.1,
-        "band_hi_eur": 9873.9,
+        "cheapest_listing": null,
+        "band_lo_eur": 7403.5,
+        "band_hi_eur": 10016.5,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -1148,27 +1033,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0004/",
         "as_of": "2026-11-19"
       },
-      "market_eur": 8806,
+      "market_eur": 8933,
       "market_usd": 9649,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 24.9,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 26.7,
       "dealer_eur": 10002,
-      "landed_import_eur": 11017,
+      "landed_import_eur": 11173,
       "demand": {
-        "sales_1y": 2774,
-        "days_on_market": 30.4
+        "sales_1y": 2792,
+        "days_on_market": 30.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -1241,26 +1126,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7050,
-          "price_text": "7050 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0004",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.801,
-          "delta_pct": -19.9
-        },
-        "band_lo_eur": 7485.1,
-        "band_hi_eur": 10126.9,
+        "cheapest_listing": null,
+        "band_lo_eur": 7593.05,
+        "band_hi_eur": 10272.95,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -1275,27 +1147,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0007/",
         "as_of": "2026-11-19"
       },
-      "market_eur": 9543,
+      "market_eur": 9681,
       "market_usd": 10456,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 35.4,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 37.3,
       "dealer_eur": 10002,
-      "landed_import_eur": 11923,
+      "landed_import_eur": 12093,
       "demand": {
-        "sales_1y": 2774,
-        "days_on_market": 30.4
+        "sales_1y": 2792,
+        "days_on_market": 30.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -1368,26 +1240,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7050,
-          "price_text": "7050 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0007",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.739,
-          "delta_pct": -26.1
-        },
-        "band_lo_eur": 8111.55,
-        "band_hi_eur": 10974.45,
+        "cheapest_listing": null,
+        "band_lo_eur": 8228.85,
+        "band_hi_eur": 11133.15,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -1402,27 +1261,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0008/",
         "as_of": "2026-11-19"
       },
-      "market_eur": 8737,
+      "market_eur": 8863,
       "market_usd": 9573,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 23.9,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 25.7,
       "dealer_eur": 10002,
-      "landed_import_eur": 10932,
+      "landed_import_eur": 11087,
       "demand": {
-        "sales_1y": 2774,
-        "days_on_market": 30.4
+        "sales_1y": 2792,
+        "days_on_market": 30.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -1495,26 +1354,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7050,
-          "price_text": "7050 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0008",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.807,
-          "delta_pct": -19.3
-        },
-        "band_lo_eur": 7426.45,
-        "band_hi_eur": 10047.55,
+        "cheapest_listing": null,
+        "band_lo_eur": 7533.55,
+        "band_hi_eur": 10192.45,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -1529,27 +1375,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0009/",
         "as_of": "2026-11-19"
       },
-      "market_eur": 8682,
+      "market_eur": 8808,
       "market_usd": 9513,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 23.1,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 24.9,
       "dealer_eur": 10002,
-      "landed_import_eur": 10864,
+      "landed_import_eur": 11019,
       "demand": {
-        "sales_1y": 2774,
-        "days_on_market": 30.4
+        "sales_1y": 2792,
+        "days_on_market": 30.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/54382-rolex-134300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -1622,26 +1468,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7050,
-          "price_text": "7050 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m134300-0009",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.812,
-          "delta_pct": -18.8
-        },
-        "band_lo_eur": 7379.7,
-        "band_hi_eur": 9984.3,
+        "cheapest_listing": null,
+        "band_lo_eur": 7486.8,
+        "band_hi_eur": 10129.2,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -1651,27 +1484,27 @@
       "gender": "homem",
       "retail_pt_eur": null,
       "retail_source": null,
-      "market_eur": 8101,
-      "market_usd": 8876,
+      "market_eur": 8128,
+      "market_usd": 8779,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21827-rolex-oyster-perpetual-41-124300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado do modelo na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
       "premium_pct": null,
       "dealer_eur": 8772,
-      "landed_import_eur": 10150,
+      "landed_import_eur": 10183,
       "demand": {
-        "sales_1y": 2655,
-        "days_on_market": 31.0
+        "sales_1y": 2627,
+        "days_on_market": 32.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21827-rolex-oyster-perpetual-41-124300/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "—",
       "discontinued": true,
@@ -1732,11 +1565,11 @@
         "confirmed_by": 0,
         "confirming": [],
         "cheapest_listing": null,
-        "band_lo_eur": 6885.85,
-        "band_hi_eur": 9316.15,
+        "band_lo_eur": 6908.8,
+        "band_hi_eur": 9347.2,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -1752,27 +1585,27 @@
         "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m277200-0006/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 7434,
-      "market_usd": 8145,
+      "market_eur": 7494,
+      "market_usd": 8094,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21823-rolex-oyster-perpetual-31-277200/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da variação, publicado na página da família na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": 18.9,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 19.9,
       "dealer_eur": null,
-      "landed_import_eur": 9329,
+      "landed_import_eur": 9403,
       "demand": {
-        "sales_1y": 1548,
+        "sales_1y": 1535,
         "days_on_market": 42.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21823-rolex-oyster-perpetual-31-277200/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -1844,26 +1677,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6250,
-          "price_text": "6.250 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m277200-0006",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.841,
-          "delta_pct": -15.9
-        },
-        "band_lo_eur": 6318.9,
-        "band_hi_eur": 8549.1,
+        "cheapest_listing": null,
+        "band_lo_eur": 6369.9,
+        "band_hi_eur": 8618.1,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -1957,23 +1777,12 @@
         "status": "sem mercado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6250,
-          "price_text": "6250 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m277200-0014",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match"
-        },
+        "cheapest_listing": null,
         "band_lo_eur": null,
         "band_hi_eur": null,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem preço de mercado WatchCharts"
       }
     },
@@ -2068,23 +1877,12 @@
         "status": "sem mercado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6250,
-          "price_text": "6250 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m277200-0016",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match"
-        },
+        "cheapest_listing": null,
         "band_lo_eur": null,
         "band_hi_eur": null,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem preço de mercado WatchCharts"
       }
     },
@@ -2094,12 +1892,12 @@
       "ref": "126610LN",
       "gender": "homem",
       "retail_pt_eur": 11300,
-      "market_eur": 12262,
-      "premium_pct": 8.5,
+      "market_eur": 12391,
+      "premium_pct": 9.7,
       "dealer_eur": 13491,
-      "landed_import_eur": 15268,
+      "landed_import_eur": 15426,
       "demand": {
-        "sales_1y": 5185,
+        "sales_1y": 5193,
         "days_on_market": 17.0
       },
       "signal": "perto",
@@ -2139,12 +1937,15 @@
           "price_eur": 14999,
           "condition": "unworn, caixa e papéis, 2026",
           "url": "https://www.watchfinder.co.uk/watches/rolex/submariner/126610-ln/456946",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£12,495",
           "http": 200,
           "kind": "listing",
           "bracelet": null,
-          "bracelet_match": "unknown"
+          "bracelet_match": "unknown",
+          "status": "gone",
+          "gone_date": "2026-12-07",
+          "gone_note": "página já não existe (redirecciona para a listagem)"
         },
         {
           "seller": "Watchfinder",
@@ -2188,17 +1989,17 @@
       ],
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21817-rolex-submariner-date-126610/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21817-rolex-submariner-date-126610/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado do modelo na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
       "retail_source": {
         "name": "Torres Joalheiros",
         "label": "Torres · 18 nov",
@@ -2227,28 +2028,15 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Watchfinder / Kettle Club Watches",
-          "country": "GB",
-          "type": "marketplace",
-          "price_eur": 14999,
-          "price_text": "£12,495",
-          "url": "https://www.watchfinder.co.uk/watches/rolex/submariner/126610-ln/456946",
-          "seen": "2026-11-18",
-          "condition": "unworn, caixa e papéis, 2026",
-          "bracelet": null,
-          "bracelet_match": "unknown",
-          "ratio": 1.223,
-          "delta_pct": 22.3
-        },
-        "band_lo_eur": 10422.7,
-        "band_hi_eur": 14101.3,
+        "cheapest_listing": null,
+        "band_lo_eur": 10532.35,
+        "band_hi_eur": 14249.65,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       },
-      "market_usd": 13436,
+      "market_usd": 13384,
       "fx": {
         "usd_per_eur": 1.0957,
         "date": "2026-11-27",
@@ -2267,26 +2055,26 @@
         "url": "https://rolex.torres.pt/relogio/submariner/m124060-0001/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 11174,
-      "market_usd": 12243,
+      "market_eur": 11228,
+      "market_usd": 12127,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21813-rolex-submariner-124060/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
-      "premium_pct": 11.2,
+      "premium_pct": 11.7,
       "dealer_eur": 12310,
-      "landed_import_eur": 13930,
+      "landed_import_eur": 13996,
       "demand": {
-        "sales_1y": 3420,
-        "days_on_market": 16.6
+        "sales_1y": 3433,
+        "days_on_market": 16.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21813-rolex-submariner-124060/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "signal": "perto",
       "offers": [
@@ -2337,7 +2125,7 @@
           "price_eur": 13100,
           "condition": "CPO; verificar condição/papéis",
           "url": "https://www.kronos360.com/en/submariner/61752-124060-rolex-submariner-124060.html",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "price_text": "13.100 €",
           "http": 200,
           "kind": "listing",
@@ -2379,21 +2167,21 @@
           "price_eur": 13100,
           "price_text": "13.100 €",
           "url": "https://www.kronos360.com/en/submariner/61752-124060-rolex-submariner-124060.html",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "condition": "CPO; verificar condição/papéis",
           "bracelet": null,
           "bracelet_match": "unknown",
-          "ratio": 1.172,
-          "delta_pct": 17.2
+          "ratio": 1.167,
+          "delta_pct": 16.7
         },
-        "band_lo_eur": 9497.9,
-        "band_hi_eur": 12850.1,
+        "band_lo_eur": 9543.8,
+        "band_hi_eur": 12912.2,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
       },
-      "market_note": "Preço de mercado do modelo na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família."
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -2407,27 +2195,27 @@
         "url": "https://rolex.torres.pt/relogio/sea-dweller/m126600-0002/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 10678,
-      "market_usd": 11700,
+      "market_eur": 10911,
+      "market_usd": 11785,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1300-rolex-sea-dweller-126600/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Preço de mercado do modelo na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
-      "premium_pct": -26.1,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": -24.5,
       "dealer_eur": 11837,
-      "landed_import_eur": 13319,
+      "landed_import_eur": 13606,
       "demand": {
-        "sales_1y": 2498,
+        "sales_1y": 2479,
         "days_on_market": 23.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1300-rolex-sea-dweller-126600/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-06"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -2499,26 +2287,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 14450,
-          "price_text": "14.450 €",
-          "url": "https://rolex.torres.pt/relogio/sea-dweller/m126600-0002",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.353,
-          "delta_pct": 35.3
-        },
-        "band_lo_eur": 9076.3,
-        "band_hi_eur": 12279.7,
+        "cheapest_listing": null,
+        "band_lo_eur": 9274.35,
+        "band_hi_eur": 12547.65,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -2527,12 +2302,12 @@
       "ref": "126710BLRO",
       "gender": "homem",
       "retail_pt_eur": null,
-      "market_eur": 20343,
+      "market_eur": 20717,
       "premium_pct": null,
       "dealer_eur": 22529,
-      "landed_import_eur": 25207,
+      "landed_import_eur": 25667,
       "demand": {
-        "sales_1y": 3987,
+        "sales_1y": 3967,
         "days_on_market": 18.9
       },
       "signal": "prémio",
@@ -2558,7 +2333,7 @@
           "price_eur": 26949,
           "condition": "unworn, caixa e papéis, 2026",
           "url": "https://www.watchfinder.co.uk/watches/rolex/gmt-master-ii/126710-blro/454340",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£22,450",
           "http": 200,
           "kind": "listing",
@@ -2611,7 +2386,7 @@
           "price_eur": 19500,
           "condition": "CPO; verificar condição/papéis",
           "url": "https://www.kronos360.com/en/gmt-master-2/61837-126710blro-rolex-gmt-master-ii-126710blro-pepsi.html",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "price_text": "19.500 €",
           "http": 200,
           "kind": "listing",
@@ -2621,15 +2396,15 @@
       ],
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/733-rolex-gmt-master-ii-pepsi-126710blro/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-06"
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/733-rolex-gmt-master-ii-pepsi-126710blro/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-06"
       },
       "retail_source": null,
       "case_size_mm": 40,
@@ -2662,22 +2437,22 @@
           "price_eur": 19500,
           "price_text": "19.500 €",
           "url": "https://www.kronos360.com/en/gmt-master-2/61837-126710blro-rolex-gmt-master-ii-126710blro-pepsi.html",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "condition": "CPO; verificar condição/papéis",
           "bracelet": null,
           "bracelet_match": "unknown",
-          "ratio": 0.959,
-          "delta_pct": -4.1
+          "ratio": 0.941,
+          "delta_pct": -5.9
         },
-        "band_lo_eur": 17291.55,
-        "band_hi_eur": 23394.45,
+        "band_lo_eur": 17609.45,
+        "band_hi_eur": 23824.55,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
       },
-      "market_usd": 22290,
-      "market_note": "Preço de mercado do modelo na WatchCharts, 29 nov. 2026 (lido a 2026-11-30). Volume e dias são do modelo/família.",
+      "market_usd": 22376,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
       "fx": {
         "usd_per_eur": 1.0957,
         "date": "2026-11-27",
@@ -2696,27 +2471,27 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710blnr-0002/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 15672,
-      "market_usd": 17222,
+      "market_eur": 15817,
+      "market_usd": 17084,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1525-rolex-gmt-master-ii-batgirl-126710blnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Preço de mercado da família 126710BLNR; retalho e fotografia da configuração 0002 (bracelete Jubilee).",
-      "premium_pct": 31.1,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 32.4,
       "dealer_eur": 17201,
-      "landed_import_eur": 19462,
+      "landed_import_eur": 19640,
       "demand": {
-        "sales_1y": 5617,
-        "days_on_market": 20.0
+        "sales_1y": 5784,
+        "days_on_market": 19.6
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1525-rolex-gmt-master-ii-batgirl-126710blnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "signal": "prémio",
       "offers": [
@@ -2767,13 +2542,16 @@
           "price_eur": 15150,
           "condition": "CPO; verificar condição/papéis",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-batman-m126710blnr-0003-plx501808",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "price_text": "15.150,00 €",
           "http": 200,
           "kind": "listing",
           "note": "M126710BLNR-0003 (Batman)",
           "bracelet": "Oyster",
-          "bracelet_match": "mismatch"
+          "bracelet_match": "mismatch",
+          "status": "gone",
+          "gone_date": "2026-12-07",
+          "gone_note": "esgotado (OutOfStock) na página"
         },
         {
           "seller": "Uhrinstinkt",
@@ -2839,26 +2617,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 11950,
-          "price_text": "11.950 €",
-          "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710blnr-0002",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Jubilee",
-          "bracelet_match": "match",
-          "ratio": 0.763,
-          "delta_pct": -23.7
-        },
-        "band_lo_eur": 13321.2,
-        "band_hi_eur": 18022.8,
+        "cheapest_listing": null,
+        "band_lo_eur": 13444.45,
+        "band_hi_eur": 18189.55,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -2873,27 +2638,27 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710grnr-0003/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 18485,
-      "market_usd": 20313,
+      "market_eur": 18681,
+      "market_usd": 20177,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/49351-rolex-gmt-master-ii-bruce-wayne-126710grnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da família 126710GRNR; retalho e fotografia da configuração 0003.",
-      "premium_pct": 54.7,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 56.3,
       "dealer_eur": 20155,
-      "landed_import_eur": 22922,
+      "landed_import_eur": 23163,
       "demand": {
-        "sales_1y": 2989,
+        "sales_1y": 3114,
         "days_on_market": 15.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/49351-rolex-gmt-master-ii-bruce-wayne-126710grnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -2944,7 +2709,7 @@
           "price_eur": 19400,
           "condition": "CPO; verificar condição/papéis",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-bruce-wayne-m126710grnr-0003-plx501918",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "price_text": "19.400,00 €",
           "http": 200,
           "kind": "listing",
@@ -3004,12 +2769,12 @@
             "price_eur": 19400,
             "price_text": "19.400,00 €",
             "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-bruce-wayne-m126710grnr-0003-plx501918",
-            "seen": "2026-11-30",
+            "seen": "2026-12-07",
             "condition": "CPO; verificar condição/papéis",
             "bracelet": "Jubilee",
             "bracelet_match": "match",
-            "ratio": 1.049,
-            "delta_pct": 4.9
+            "ratio": 1.038,
+            "delta_pct": 3.8
           }
         ],
         "cheapest_listing": {
@@ -3019,18 +2784,18 @@
           "price_eur": 19400,
           "price_text": "19.400,00 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-bruce-wayne-m126710grnr-0003-plx501918",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "condition": "CPO; verificar condição/papéis",
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.049,
-          "delta_pct": 4.9
+          "ratio": 1.038,
+          "delta_pct": 3.8
         },
-        "band_lo_eur": 15712.25,
-        "band_hi_eur": 21257.75,
+        "band_lo_eur": 15878.85,
+        "band_hi_eur": 21483.15,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": null
       }
     },
@@ -3046,27 +2811,27 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126720vtnr-0001/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 14636,
-      "market_usd": 16084,
+      "market_eur": 14759,
+      "market_usd": 15941,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/36317-rolex-gmt-master-ii-sprite-126720/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Página WatchCharts da família 126720; retalho e fotografia da configuração 0001.",
-      "premium_pct": 19.5,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 20.5,
       "dealer_eur": 16226,
-      "landed_import_eur": 18188,
+      "landed_import_eur": 18339,
       "demand": {
-        "sales_1y": 3055,
+        "sales_1y": 3143,
         "days_on_market": 24.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/36317-rolex-gmt-master-ii-sprite-126720/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "signal": "prémio",
       "offers": [
@@ -3138,26 +2903,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 12250,
-          "price_text": "12.250 €",
-          "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126720vtnr-0001",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.837,
-          "delta_pct": -16.3
-        },
-        "band_lo_eur": 12440.6,
-        "band_hi_eur": 16831.4,
+        "cheapest_listing": null,
+        "band_lo_eur": 12545.15,
+        "band_hi_eur": 16972.85,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -3172,26 +2924,26 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126711chnr-0002/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 16974,
-      "market_usd": 18653,
+      "market_eur": 17120,
+      "market_usd": 18491,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/756-rolex-gmt-master-ii-root-beer-126711chnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
-      "premium_pct": -15.1,
+      "premium_pct": -14.4,
       "dealer_eur": 19020,
-      "landed_import_eur": 21064,
+      "landed_import_eur": 21243,
       "demand": {
-        "sales_1y": 2587,
+        "sales_1y": 2634,
         "days_on_market": 20.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/756-rolex-gmt-master-ii-root-beer-126711chnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -3263,27 +3015,15 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 20000,
-          "price_text": "20.000 €",
-          "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126711chnr-0002",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.178,
-          "delta_pct": 17.8
-        },
-        "band_lo_eur": 14427.9,
-        "band_hi_eur": 19520.1,
+        "cheapest_listing": null,
+        "band_lo_eur": 14552.0,
+        "band_hi_eur": 19688.0,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
-      }
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
+      },
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -3297,27 +3037,27 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126715chnr-0002/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 34842,
-      "market_usd": 38375,
+      "market_eur": 35346,
+      "market_usd": 38177,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 16 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1555-rolex-gmt-master-ii-126715/overview",
-        "as_of": "2026-11-16"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Preço de mercado da família 126715, 16 nov. 2026; retalho e fotografia da configuração 0002 (mostrador olho de ferro).",
-      "premium_pct": -39.2,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": -38.3,
       "dealer_eur": 39036,
-      "landed_import_eur": 43041,
+      "landed_import_eur": 43661,
       "demand": {
-        "sales_1y": 820,
-        "days_on_market": 29.0
+        "sales_1y": 844,
+        "days_on_market": 29.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 16 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1555-rolex-gmt-master-ii-126715/overview",
-        "as_of": "2026-11-16"
+        "as_of": "2026-12-06"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -3389,26 +3129,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 57300,
-          "price_text": "57.300 €",
-          "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126715chnr-0002",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.645,
-          "delta_pct": 64.5
-        },
-        "band_lo_eur": 29615.7,
-        "band_hi_eur": 40068.3,
+        "cheapest_listing": null,
+        "band_lo_eur": 30044.1,
+        "band_hi_eur": 40647.9,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -3423,27 +3150,27 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126713grnr-0001/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 18724,
-      "market_usd": 20694,
+      "market_eur": 19061,
+      "market_usd": 20588,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 13 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/46435-rolex-gmt-master-ii-126713/overview",
-        "as_of": "2026-11-13"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Página WatchCharts da família 126713, 13 nov. 2026; retalho e fotografia da configuração 0001 (GRNR).",
-      "premium_pct": -7.8,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": -6.1,
       "dealer_eur": 20642,
-      "landed_import_eur": 23216,
+      "landed_import_eur": 23631,
       "demand": {
-        "sales_1y": 1476,
+        "sales_1y": 1465,
         "days_on_market": 20.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 13 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/46435-rolex-gmt-master-ii-126713/overview",
-        "as_of": "2026-11-13"
+        "as_of": "2026-12-05"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -3515,26 +3242,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 20300,
-          "price_text": "20.300 €",
-          "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126713grnr-0001",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.084,
-          "delta_pct": 8.4
-        },
-        "band_lo_eur": 15915.4,
-        "band_hi_eur": 21532.6,
+        "cheapest_listing": null,
+        "band_lo_eur": 16201.85,
+        "band_hi_eur": 21920.15,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -3544,27 +3258,27 @@
       "gender": "homem",
       "retail_pt_eur": null,
       "retail_source": null,
-      "market_eur": 10894,
-      "market_usd": 11971,
+      "market_eur": 11213,
+      "market_usd": 12111,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/53-rolex-gmt-master-ii-116710/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Página WatchCharts titulada 116710; os anúncios visíveis são da variante LN (luneta preta).",
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
       "premium_pct": null,
       "dealer_eur": 12295,
-      "landed_import_eur": 13585,
+      "landed_import_eur": 13977,
       "demand": {
-        "sales_1y": 2874,
+        "sales_1y": 2939,
         "days_on_market": 22.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/53-rolex-gmt-master-ii-116710/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "signal": "—",
       "discontinued": true,
@@ -3625,11 +3339,11 @@
         "confirmed_by": 0,
         "confirming": [],
         "cheapest_listing": null,
-        "band_lo_eur": 9259.9,
-        "band_hi_eur": 12528.1,
+        "band_lo_eur": 9531.05,
+        "band_hi_eur": 12894.95,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -3640,26 +3354,26 @@
       "gender": "homem",
       "retail_pt_eur": null,
       "retail_source": null,
-      "market_eur": 12864,
-      "market_usd": 14136,
+      "market_eur": 12958,
+      "market_usd": 13996,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/739-rolex-gmt-master-ii-batman-116710blnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "premium_pct": null,
       "dealer_eur": 14569,
-      "landed_import_eur": 16008,
+      "landed_import_eur": 16124,
       "demand": {
-        "sales_1y": 1880,
+        "sales_1y": 1883,
         "days_on_market": 22.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/739-rolex-gmt-master-ii-batman-116710blnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "signal": "—",
       "discontinued": true,
@@ -3720,13 +3434,14 @@
         "confirmed_by": 0,
         "confirming": [],
         "cheapest_listing": null,
-        "band_lo_eur": 10934.4,
-        "band_hi_eur": 14793.6,
+        "band_lo_eur": 11014.3,
+        "band_hi_eur": 14901.7,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
-      }
+      },
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -3740,26 +3455,26 @@
         "url": "https://rolex.torres.pt/relogio/explorer/m224270-0001/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 7851,
-      "market_usd": 8628,
+      "market_eur": 7984,
+      "market_usd": 8624,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/46434-rolex-explorer-224270/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
-      "premium_pct": -6.0,
+      "premium_pct": -4.4,
       "dealer_eur": 8902,
-      "landed_import_eur": 9842,
+      "landed_import_eur": 10006,
       "demand": {
-        "sales_1y": 1751,
+        "sales_1y": 1804,
         "days_on_market": 15.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/46434-rolex-explorer-224270/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -3831,27 +3546,15 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 8350,
-          "price_text": "8.350 €",
-          "url": "https://rolex.torres.pt/relogio/explorer/m224270-0001",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.064,
-          "delta_pct": 6.4
-        },
-        "band_lo_eur": 6673.35,
-        "band_hi_eur": 9028.65,
+        "cheapest_listing": null,
+        "band_lo_eur": 6786.4,
+        "band_hi_eur": 9181.6,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
-      }
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
+      },
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -3865,27 +3568,27 @@
         "url": "https://rolex.torres.pt/relogio/explorer-ii/m226570-0001/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 9639,
-      "market_usd": 10592,
+      "market_eur": 9820,
+      "market_usd": 10607,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/33628-rolex-explorer-ii-226570/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da família 226570; o retalho e a fotografia são da configuração 0001 (mostrador branco).",
-      "premium_pct": -9.1,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": -7.4,
       "dealer_eur": 10687,
-      "landed_import_eur": 12041,
+      "landed_import_eur": 12264,
       "demand": {
-        "sales_1y": 2514,
+        "sales_1y": 2557,
         "days_on_market": 25.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/33628-rolex-explorer-ii-226570/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -3957,26 +3660,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 10600,
-          "price_text": "10.600 €",
-          "url": "https://rolex.torres.pt/relogio/explorer-ii/m226570-0001",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.1,
-          "delta_pct": 10.0
-        },
-        "band_lo_eur": 8193.15,
-        "band_hi_eur": 11084.85,
+        "cheapest_listing": null,
+        "band_lo_eur": 8347.0,
+        "band_hi_eur": 11293.0,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -3991,27 +3681,27 @@
         "url": "https://rolex.torres.pt/relogio/yacht-master/m126622-0001/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 12622,
-      "market_usd": 13870,
+      "market_eur": 12443,
+      "market_usd": 13440,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1156-rolex-yacht-master-126622/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Preço de mercado da família 126622; retalho e fotografia da configuração 0001 (mostrador cor de ardósia).",
-      "premium_pct": -4.0,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": -5.4,
       "dealer_eur": 13908,
-      "landed_import_eur": 15711,
+      "landed_import_eur": 15490,
       "demand": {
-        "sales_1y": 2084,
+        "sales_1y": 2129,
         "days_on_market": 25.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1156-rolex-yacht-master-126622/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -4083,26 +3773,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 13150,
-          "price_text": "13.150 €",
-          "url": "https://rolex.torres.pt/relogio/yacht-master/m126622-0001",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.042,
-          "delta_pct": 4.2
-        },
-        "band_lo_eur": 10728.7,
-        "band_hi_eur": 14515.3,
+        "cheapest_listing": null,
+        "band_lo_eur": 10576.55,
+        "band_hi_eur": 14309.45,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -4117,26 +3794,26 @@
         "url": "https://rolex.torres.pt/relogio/air-king/m126900-0001/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 7501,
-      "market_usd": 8243,
+      "market_eur": 7606,
+      "market_usd": 8215,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/36316-rolex-air-king-126900/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
-      "premium_pct": -7.4,
+      "premium_pct": -6.1,
       "dealer_eur": 8331,
-      "landed_import_eur": 9412,
+      "landed_import_eur": 9541,
       "demand": {
-        "sales_1y": 1541,
+        "sales_1y": 1599,
         "days_on_market": 20.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/36316-rolex-air-king-126900/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -4208,27 +3885,15 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 8100,
-          "price_text": "8.100 €",
-          "url": "https://rolex.torres.pt/relogio/air-king/m126900-0001",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.08,
-          "delta_pct": 8.0
-        },
-        "band_lo_eur": 6375.85,
-        "band_hi_eur": 8626.15,
+        "cheapest_listing": null,
+        "band_lo_eur": 6465.1,
+        "band_hi_eur": 8746.9,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
-      }
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
+      },
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -4237,27 +3902,27 @@
       "gender": "homem",
       "retail_pt_eur": null,
       "retail_source": {},
-      "market_eur": 9032,
-      "market_usd": 9906,
+      "market_eur": 9348,
+      "market_usd": 10097,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 18 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/649-rolex-milgauss-116400gv/overview",
-        "as_of": "2026-11-18"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Descontinuado. Preço de mercado da variação preta (116400GV-0001), publicado na página da família 116400GV na WatchCharts, 18 nov. 2026. Volume e dias são da família. Retalho PT: —.",
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
       "premium_pct": null,
       "dealer_eur": 11080,
-      "landed_import_eur": 11295,
+      "landed_import_eur": 11684,
       "demand": {
-        "sales_1y": 1932,
+        "sales_1y": 1988,
         "days_on_market": 27.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 18 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/649-rolex-milgauss-116400gv/overview",
-        "as_of": "2026-11-18"
+        "as_of": "2026-12-06"
       },
       "signal": "—",
       "offers": [
@@ -4318,11 +3983,11 @@
         "confirmed_by": 0,
         "confirming": [],
         "cheapest_listing": null,
-        "band_lo_eur": 7677.2,
-        "band_hi_eur": 10386.8,
+        "band_lo_eur": 7945.8,
+        "band_hi_eur": 10750.2,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -4333,27 +3998,27 @@
       "gender": "homem",
       "retail_pt_eur": null,
       "retail_source": {},
-      "market_eur": 11612,
-      "market_usd": 12736,
+      "market_eur": 12081,
+      "market_usd": 13049,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 18 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/649-rolex-milgauss-116400gv/overview",
-        "as_of": "2026-11-18"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Descontinuado. Preço de mercado da variação azul (116400GV-0002), publicado na página da família 116400GV na WatchCharts, 18 nov. 2026. Volume e dias são da família. Retalho PT: —.",
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
       "premium_pct": null,
       "dealer_eur": 11080,
-      "landed_import_eur": 14468,
+      "landed_import_eur": 15045,
       "demand": {
-        "sales_1y": 1932,
+        "sales_1y": 1988,
         "days_on_market": 27.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 18 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/649-rolex-milgauss-116400gv/overview",
-        "as_of": "2026-11-18"
+        "as_of": "2026-12-06"
       },
       "signal": "—",
       "offers": [
@@ -4414,11 +4079,11 @@
         "confirmed_by": 0,
         "confirming": [],
         "cheapest_listing": null,
-        "band_lo_eur": 9870.2,
-        "band_hi_eur": 13353.8,
+        "band_lo_eur": 10268.85,
+        "band_hi_eur": 13893.15,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -4429,27 +4094,27 @@
       "gender": "homem",
       "retail_pt_eur": null,
       "retail_source": {},
-      "market_eur": 7700,
-      "market_usd": 8445,
+      "market_eur": 8018,
+      "market_usd": 8660,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 18 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/736-rolex-milgauss-116400/overview",
-        "as_of": "2026-11-18"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Descontinuado (referência anterior à 116400GV). Preço de mercado da variação preta (116400-0001), publicado na página da família 116400 na WatchCharts, 18 nov. 2026. Volume e dias são da família. Retalho PT: —.",
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
       "premium_pct": null,
       "dealer_eur": 9459,
-      "landed_import_eur": 9656,
+      "landed_import_eur": 10048,
       "demand": {
-        "sales_1y": 816,
+        "sales_1y": 836,
         "days_on_market": 33.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 18 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/736-rolex-milgauss-116400/overview",
-        "as_of": "2026-11-18"
+        "as_of": "2026-12-06"
       },
       "signal": "—",
       "offers": [
@@ -4510,11 +4175,11 @@
         "confirmed_by": 0,
         "confirming": [],
         "cheapest_listing": null,
-        "band_lo_eur": 6545.0,
-        "band_hi_eur": 8855.0,
+        "band_lo_eur": 6815.3,
+        "band_hi_eur": 9220.7,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -4525,27 +4190,27 @@
       "gender": "homem",
       "retail_pt_eur": null,
       "retail_source": {},
-      "market_eur": 8696,
-      "market_usd": 9538,
+      "market_eur": 8799,
+      "market_usd": 9504,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 18 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/736-rolex-milgauss-116400/overview",
-        "as_of": "2026-11-18"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Descontinuado (referência anterior à 116400GV). Preço de mercado da variação branca (116400-0002), publicado na página da família 116400 na WatchCharts, 18 nov. 2026. Volume e dias são da família. Retalho PT: —.",
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
       "premium_pct": null,
       "dealer_eur": 9459,
-      "landed_import_eur": 10882,
+      "landed_import_eur": 11008,
       "demand": {
-        "sales_1y": 816,
+        "sales_1y": 836,
         "days_on_market": 33.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 18 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/736-rolex-milgauss-116400/overview",
-        "as_of": "2026-11-18"
+        "as_of": "2026-12-06"
       },
       "signal": "—",
       "offers": [
@@ -4606,11 +4271,11 @@
         "confirmed_by": 0,
         "confirming": [],
         "cheapest_listing": null,
-        "band_lo_eur": 7391.6,
-        "band_hi_eur": 10000.4,
+        "band_lo_eur": 7479.15,
+        "band_hi_eur": 10118.85,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -4620,12 +4285,12 @@
       "ref": "126500LN-0001",
       "gender": "homem",
       "retail_pt_eur": 16750,
-      "market_eur": 31843,
-      "premium_pct": 90.1,
+      "market_eur": 31831,
+      "premium_pct": 90.0,
       "dealer_eur": 35306,
-      "landed_import_eur": 39352,
+      "landed_import_eur": 39338,
       "demand": {
-        "sales_1y": 1960,
+        "sales_1y": 2019,
         "days_on_market": 12.0
       },
       "signal": "prémio",
@@ -4687,15 +4352,15 @@
       ],
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_variation/1456-rolex-cosmograph-daytona-126500ln-0001/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_variation/1456-rolex-cosmograph-daytona-126500ln-0001/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_source": {
         "name": "Torres Joalheiros",
@@ -4725,27 +4390,16 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 16750,
-          "price_text": "16.750 €",
-          "url": "https://rolex.torres.pt/en/watch/cosmograph-daytona/m126500ln-0001",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., mostrador branco, consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 0.526,
-          "delta_pct": -47.4
-        },
-        "band_lo_eur": 27066.55,
-        "band_hi_eur": 36619.45,
+        "cheapest_listing": null,
+        "band_lo_eur": 27056.35,
+        "band_hi_eur": 36605.65,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
-      }
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
+      },
+      "market_usd": 34381,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -4759,27 +4413,27 @@
         "url": "https://rolex.torres.pt/relogio/datejust/m126234-0015/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 11396,
-      "market_usd": 12523,
+      "market_eur": 11291,
+      "market_usd": 12195,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/15369-rolex-datejust-36-126234/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
-      "market_note": "Preço de mercado da família 126234 (vários mostradores); retalho e fotografia da configuração 0015 (mostrador preto vivo).",
-      "premium_pct": 12.8,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": 11.8,
       "dealer_eur": 12480,
-      "landed_import_eur": 14203,
+      "landed_import_eur": 14073,
       "demand": {
-        "sales_1y": 4992,
-        "days_on_market": 34.3
+        "sales_1y": 5064,
+        "days_on_market": 35.1
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/15369-rolex-datejust-36-126234/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "signal": "perto",
       "offers": [
@@ -4853,26 +4507,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 10100,
-          "price_text": "10.100 €",
-          "url": "https://rolex.torres.pt/relogio/datejust/m126234-0015",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Jubilee",
-          "bracelet_match": "match",
-          "ratio": 0.886,
-          "delta_pct": -11.4
-        },
-        "band_lo_eur": 9686.6,
-        "band_hi_eur": 13105.4,
+        "cheapest_listing": null,
+        "band_lo_eur": 9597.35,
+        "band_hi_eur": 12984.65,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -4881,13 +4522,13 @@
       "ref": "126334",
       "gender": "homem",
       "retail_pt_eur": 11650,
-      "market_eur": 12932,
-      "premium_pct": 11.0,
+      "market_eur": 12996,
+      "premium_pct": 11.6,
       "dealer_eur": 14353,
-      "landed_import_eur": 16092,
+      "landed_import_eur": 16171,
       "demand": {
-        "sales_1y": 10722,
-        "days_on_market": 30.0
+        "sales_1y": 11067,
+        "days_on_market": 29.5
       },
       "signal": "perto",
       "blurb": "Perto do retalho PT, com o aviso de que o mercado é uma média da referência.",
@@ -4913,7 +4554,7 @@
           "price_eur": 14705,
           "condition": "excellent, caixa e papéis, 2026, mostrador slate baton, Oyster",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-41/126334/453530",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£12,250",
           "http": 200,
           "kind": "listing",
@@ -4949,15 +4590,15 @@
       ],
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/727-rolex-datejust-41-126334/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/727-rolex-datejust-41-126334/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "retail_source": {
         "name": "Torres Joalheiros",
@@ -4996,12 +4637,12 @@
             "price_eur": 14705,
             "price_text": "£12,250",
             "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-41/126334/453530",
-            "seen": "2026-11-18",
+            "seen": "2026-12-07",
             "condition": "excellent, caixa e papéis, 2026, mostrador slate baton, Oyster",
             "bracelet": "Oyster",
             "bracelet_match": "match",
-            "ratio": 1.137,
-            "delta_pct": 13.7
+            "ratio": 1.132,
+            "delta_pct": 13.2
           }
         ],
         "cheapest_listing": {
@@ -5011,20 +4652,22 @@
           "price_eur": 14705,
           "price_text": "£12,250",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-41/126334/453530",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "excellent, caixa e papéis, 2026, mostrador slate baton, Oyster",
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.137,
-          "delta_pct": 13.7
+          "ratio": 1.132,
+          "delta_pct": 13.2
         },
-        "band_lo_eur": 10992.2,
-        "band_hi_eur": 14871.8,
+        "band_lo_eur": 11046.6,
+        "band_hi_eur": 14945.4,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": null
-      }
+      },
+      "market_usd": 14037,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -5032,13 +4675,13 @@
       "ref": "278274",
       "gender": "mulher",
       "retail_pt_eur": 9550,
-      "market_eur": 11460,
-      "premium_pct": 20.0,
+      "market_eur": 11281,
+      "premium_pct": 18.1,
       "dealer_eur": 12358,
-      "landed_import_eur": 14281,
+      "landed_import_eur": 14061,
       "demand": {
-        "sales_1y": 1456,
-        "days_on_market": 49.0
+        "sales_1y": 1463,
+        "days_on_market": 48.1
       },
       "signal": "prémio",
       "blurb": "Prémio visível vs este PVP PT; o número depende do mostrador.",
@@ -5064,7 +4707,7 @@
           "price_eur": 12784,
           "condition": "unworn, caixa e papéis, 2026, roman azul, Jubilee",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-31/278274/448820",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£10,650",
           "http": 200,
           "kind": "listing",
@@ -5100,15 +4743,15 @@
       ],
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21829-rolex-datejust-31-278274/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21829-rolex-datejust-31-278274/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_source": {
         "name": "Torres Joalheiros",
@@ -5147,12 +4790,12 @@
             "price_eur": 12784,
             "price_text": "£10,650",
             "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-31/278274/448820",
-            "seen": "2026-11-18",
+            "seen": "2026-12-07",
             "condition": "unworn, caixa e papéis, 2026, roman azul, Jubilee",
             "bracelet": "Jubilee",
             "bracelet_match": "match",
-            "ratio": 1.116,
-            "delta_pct": 11.6
+            "ratio": 1.133,
+            "delta_pct": 13.3
           }
         ],
         "cheapest_listing": {
@@ -5162,20 +4805,22 @@
           "price_eur": 12784,
           "price_text": "£10,650",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-31/278274/448820",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "unworn, caixa e papéis, 2026, roman azul, Jubilee",
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.116,
-          "delta_pct": 11.6
+          "ratio": 1.133,
+          "delta_pct": 13.3
         },
-        "band_lo_eur": 9741.0,
-        "band_hi_eur": 13179.0,
+        "band_lo_eur": 9588.85,
+        "band_hi_eur": 12973.15,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": null
-      }
+      },
+      "market_usd": 12185,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -5183,13 +4828,13 @@
       "ref": "279174",
       "gender": "mulher",
       "retail_pt_eur": 9100,
-      "market_eur": 9512,
-      "premium_pct": 4.5,
+      "market_eur": 9798,
+      "premium_pct": 7.7,
       "dealer_eur": 10197,
-      "landed_import_eur": 11886,
+      "landed_import_eur": 12237,
       "demand": {
-        "sales_1y": 754,
-        "days_on_market": 44.1
+        "sales_1y": 747,
+        "days_on_market": 44.0
       },
       "signal": "perto",
       "blurb": "Perto do retalho PT nesta configuração, com o aviso da média da referência.",
@@ -5215,7 +4860,7 @@
           "price_eur": 10143,
           "condition": "very good, caixa e papéis, 2025, mostrador cinzento, Oyster",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-28/279174/434799",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£8,450",
           "http": 200,
           "kind": "listing",
@@ -5229,7 +4874,7 @@
           "price_eur": 9603,
           "condition": "excellent, caixa e papéis, 2021, roman prata, Jubilee",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-28/279174/426275",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£8,000",
           "http": 200,
           "kind": "listing",
@@ -5265,15 +4910,15 @@
       ],
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/15339-rolex-lady-datejust-279174/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/15339-rolex-lady-datejust-279174/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_source": {
         "name": "Torres Joalheiros",
@@ -5312,12 +4957,12 @@
             "price_eur": 10143,
             "price_text": "£8,450",
             "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-28/279174/434799",
-            "seen": "2026-11-18",
+            "seen": "2026-12-07",
             "condition": "very good, caixa e papéis, 2025, mostrador cinzento, Oyster",
             "bracelet": "Oyster",
             "bracelet_match": "match",
-            "ratio": 1.066,
-            "delta_pct": 6.6
+            "ratio": 1.035,
+            "delta_pct": 3.5
           }
         ],
         "cheapest_listing": {
@@ -5327,20 +4972,22 @@
           "price_eur": 10143,
           "price_text": "£8,450",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-28/279174/434799",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "very good, caixa e papéis, 2025, mostrador cinzento, Oyster",
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.066,
-          "delta_pct": 6.6
+          "ratio": 1.035,
+          "delta_pct": 3.5
         },
-        "band_lo_eur": 8085.2,
-        "band_hi_eur": 10938.8,
+        "band_lo_eur": 8328.3,
+        "band_hi_eur": 11267.7,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": null
-      }
+      },
+      "market_usd": 10583,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Rolex",
@@ -5433,23 +5080,12 @@
         "status": "sem mercado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6150,
-          "price_text": "6150 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m276200-0008",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match"
-        },
+        "cheapest_listing": null,
         "band_lo_eur": null,
         "band_hi_eur": null,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem preço de mercado WatchCharts"
       }
     },
@@ -5544,23 +5180,12 @@
         "status": "sem mercado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6150,
-          "price_text": "6150 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m276200-0009",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match"
-        },
+        "cheapest_listing": null,
         "band_lo_eur": null,
         "band_hi_eur": null,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem preço de mercado WatchCharts"
       }
     },
@@ -5655,23 +5280,12 @@
         "status": "sem mercado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6150,
-          "price_text": "6150 €",
-          "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m276200-0010",
-          "seen": "2026-11-19",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "Oyster",
-          "bracelet_match": "match"
-        },
+        "cheapest_listing": null,
         "band_lo_eur": null,
         "band_hi_eur": null,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem preço de mercado WatchCharts"
       }
     },
@@ -5687,27 +5301,27 @@
         "url": "https://rolex.torres.pt/relogio/day-date/m228238-0042/",
         "as_of": "2026-11-18"
       },
-      "market_eur": 46201,
-      "market_usd": 50770,
+      "market_eur": 47142,
+      "market_usd": 50918,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/659-rolex-day-date-40-228238/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
-      "market_note": "Preço de mercado da família 228238; retalho e fotografia da configuração 0042 (mostrador branco, sem diamantes).",
-      "premium_pct": -8.0,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 6 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família.",
+      "premium_pct": -6.1,
       "dealer_eur": 50584,
-      "landed_import_eur": 57013,
+      "landed_import_eur": 58170,
       "demand": {
-        "sales_1y": 1301,
+        "sales_1y": 1353,
         "days_on_market": 39.0
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/659-rolex-day-date-40-228238/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "signal": "abaixo do retalho",
       "offers": [
@@ -5781,26 +5395,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Torres Joalheiros",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 50200,
-          "price_text": "50.200 €",
-          "url": "https://rolex.torres.pt/relogio/day-date/m228238-0042",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": "President",
-          "bracelet_match": "match",
-          "ratio": 1.087,
-          "delta_pct": 8.7
-        },
-        "band_lo_eur": 39270.85,
-        "band_hi_eur": 53131.15,
+        "cheapest_listing": null,
+        "band_lo_eur": 40070.7,
+        "band_hi_eur": 54213.3,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -5809,12 +5410,12 @@
       "ref": "310.30.42.50.01.001",
       "gender": "homem",
       "retail_pt_eur": 7800,
-      "market_eur": 4991,
-      "premium_pct": -36.0,
+      "market_eur": 5161,
+      "premium_pct": -33.8,
       "dealer_eur": 5557,
-      "landed_import_eur": 6325,
+      "landed_import_eur": 6534,
       "demand": {
-        "sales_1y": 1445,
+        "sales_1y": 1477,
         "days_on_market": 20.0
       },
       "signal": "abaixo do retalho",
@@ -5857,15 +5458,15 @@
       ],
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/30920-omega-speedmaster-professional-moonwatch-310-30-42-50-01-001/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "demand_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/30920-omega-speedmaster-professional-moonwatch-310-30-42-50-01-001/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_source": {
         "name": "Marcolino 1926",
@@ -5886,27 +5487,16 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Marcolino 1926",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7800,
-          "price_text": "7.800 €",
-          "url": "https://www.marcolino.pt/en/watches/omega/moonwatch-professional-co-axial-master-chronometer-chrono-31030425001001-8015",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., sem stock nesta consulta",
-          "bracelet": null,
-          "bracelet_match": null,
-          "ratio": 1.563,
-          "delta_pct": 56.3
-        },
-        "band_lo_eur": 4242.35,
-        "band_hi_eur": 5739.65,
+        "cheapest_listing": null,
+        "band_lo_eur": 4386.85,
+        "band_hi_eur": 5935.15,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
-      }
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
+      },
+      "market_usd": 5574,
+      "market_note": "Preço de mercado publicado na página WatchCharts, 5 dez. 2026 (lido a 2026-12-07); câmbio BCE 2026-12-04. Volume e dias são do modelo/família."
     },
     {
       "brand": "Omega",
@@ -5998,7 +5588,7 @@
         "band_hi_eur": 6860.9,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6078,7 +5668,7 @@
         "band_hi_eur": 7861.4,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6155,7 +5745,7 @@
         "band_hi_eur": 30293.3,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6232,7 +5822,7 @@
         "band_hi_eur": 7194.4,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6309,7 +5899,7 @@
         "band_hi_eur": 7553.2,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6400,7 +5990,7 @@
         "band_hi_eur": 4349.3,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6477,7 +6067,7 @@
         "band_hi_eur": 3136.05,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6575,26 +6165,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Marcolino 1926",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 6700,
-          "price_text": "6.700 €",
-          "url": "https://www.marcolino.pt/en/watches/omega/seamaster-diver-300m-co-axial-master-21030422001001-767",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., sem stock nesta consulta",
-          "bracelet": null,
-          "bracelet_match": null,
-          "ratio": 1.694,
-          "delta_pct": 69.4
-        },
+        "cheapest_listing": null,
         "band_lo_eur": 3361.75,
         "band_hi_eur": 4548.25,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -6675,7 +6252,7 @@
         "band_hi_eur": 4314.8,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6762,26 +6339,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Marcolino 1926",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7100,
-          "price_text": "7.100 €",
-          "url": "https://www.marcolino.pt/en/watches/omega/seamaster-aqua-terra-150m-co-axial-master-41mm-22010412101001-755",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., sem stock nesta consulta",
-          "bracelet": null,
-          "bracelet_match": null,
-          "ratio": 1.969,
-          "delta_pct": 96.9
-        },
+        "cheapest_listing": null,
         "band_lo_eur": 3064.25,
         "band_hi_eur": 4145.75,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -6856,23 +6420,12 @@
         "status": "sem mercado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Marcolino 1926",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7500,
-          "price_text": "7.500 €",
-          "url": "https://www.marcolino.pt/pt/relogios/omega/seamaster-aqua-terra-22010342001001-37369",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl.",
-          "bracelet": null,
-          "bracelet_match": null
-        },
+        "cheapest_listing": null,
         "band_lo_eur": null,
         "band_hi_eur": null,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem preço de mercado WatchCharts"
       }
     },
@@ -6947,7 +6500,7 @@
         "band_hi_eur": 4235.45,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -6987,7 +6540,7 @@
           "price_eur": 9597,
           "condition": "unworn, caixa e papéis, 2026",
           "url": "https://www.watchfinder.co.uk/watches/cartier/santos-de-cartier/wssa0018/445096",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "price_text": "£7,995",
           "http": 200,
           "kind": "listing"
@@ -7013,7 +6566,7 @@
           "currency": "EUR",
           "condition": "novo, nunca usado",
           "url": "https://www.montredo.com/products/cartier-santos-automatic-silvery-opaline-39-8-x-47-5mm-2-49964",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "http": 200,
           "kind": "listing",
           "import_flag": false,
@@ -7028,7 +6581,7 @@
           "currency": "EUR",
           "condition": "novo, caixa e papéis, 2026; prazo de entrega 4–6 semanas",
           "url": "https://www.horando.de/en/products/cartier-santos-de-cartier-wssa0018",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "http": 200,
           "kind": "listing",
           "import_flag": false,
@@ -7073,7 +6626,7 @@
           "price_eur": 8370,
           "price_text": "8.370 €",
           "url": "https://www.montredo.com/products/cartier-santos-automatic-silvery-opaline-39-8-x-47-5mm-2-49964",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "condition": "novo, nunca usado",
           "bracelet": null,
           "bracelet_match": null,
@@ -7084,7 +6637,7 @@
         "band_hi_eur": 7417.5,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
       }
     },
@@ -7124,7 +6677,7 @@
           "price_eur": 7900,
           "condition": "novo e por usar, caixa e papéis, 2026",
           "url": "https://www.montredo.com/products/cartier-santos-automatic-silver-42mm-49684",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "7.900 €",
           "http": 200,
           "kind": "listing"
@@ -7180,7 +6733,7 @@
           "price_eur": 7900,
           "price_text": "7.900 €",
           "url": "https://www.montredo.com/products/cartier-santos-automatic-silver-42mm-49684",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "novo e por usar, caixa e papéis, 2026",
           "bracelet": null,
           "bracelet_match": null,
@@ -7191,7 +6744,7 @@
         "band_hi_eur": 7178.3,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
       }
     },
@@ -7231,7 +6784,7 @@
           "price_eur": 7196,
           "condition": "unworn, caixa e papéis, 2026",
           "url": "https://www.watchfinder.co.uk/watches/cartier/santos-de-cartier/wssa0082/437426",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£5,995",
           "http": 200,
           "kind": "listing"
@@ -7265,7 +6818,7 @@
           "price_eur": 6700,
           "condition": "CPO; verificar condição/papéis",
           "url": "https://www.horando.de/en/products/cartier-santos-de-cartier-wssa0082",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "price_text": "6.700,00 €",
           "http": 200,
           "kind": "listing"
@@ -7300,7 +6853,7 @@
           "price_eur": 6700,
           "price_text": "6.700,00 €",
           "url": "https://www.horando.de/en/products/cartier-santos-de-cartier-wssa0082",
-          "seen": "2026-11-30",
+          "seen": "2026-12-07",
           "condition": "CPO; verificar condição/papéis",
           "bracelet": null,
           "bracelet_match": null,
@@ -7311,7 +6864,7 @@
         "band_hi_eur": 6191.6,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
       }
     },
@@ -7403,26 +6956,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Boutique dos Relógios",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 7900,
-          "price_text": "7.900 €",
-          "url": "https://boutiquedosrelogios.pt/pt/santos-dumont-cartier-wssa0032",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": null,
-          "bracelet_match": null,
-          "ratio": 1.508,
-          "delta_pct": 50.8
-        },
+        "cheapest_listing": null,
         "band_lo_eur": 4452.3,
         "band_hi_eur": 6023.7,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -7492,7 +7032,7 @@
         "band_hi_eur": 3808.8,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
@@ -7585,26 +7125,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Boutique dos Relógios",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 3800,
-          "price_text": "3.800 €",
-          "url": "https://boutiquedosrelogios.pt/pt/tank-must-cartier-wsta0042",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": null,
-          "bracelet_match": null,
-          "ratio": 1.448,
-          "delta_pct": 44.8
-        },
+        "cheapest_listing": null,
         "band_lo_eur": 2230.4,
         "band_hi_eur": 3017.6,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -7695,26 +7222,13 @@
         "status": "não validado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Boutique dos Relógios",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 12500,
-          "price_text": "12.500 €",
-          "url": "https://boutiquedosrelogios.pt/pt/tank-cartier-wgta0342",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": null,
-          "bracelet_match": null,
-          "ratio": 1.631,
-          "delta_pct": 63.1
-        },
+        "cheapest_listing": null,
         "band_lo_eur": 6516.1,
         "band_hi_eur": 8815.9,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
-        "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+        "as_of": "2026-12-07",
+        "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
       }
     },
     {
@@ -7753,7 +7267,7 @@
           "price_eur": 4130,
           "condition": "novo e por usar, caixa e papéis, 2026",
           "url": "https://www.montredo.com/products/cartier-tank-francaise-quartz-silver-25-7-x-21-2mm-49933",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "4.130 €",
           "http": 200,
           "kind": "listing"
@@ -7800,7 +7314,7 @@
           "price_eur": 4130,
           "price_text": "4.130 €",
           "url": "https://www.montredo.com/products/cartier-tank-francaise-quartz-silver-25-7-x-21-2mm-49933",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "novo e por usar, caixa e papéis, 2026",
           "bracelet": null,
           "bracelet_match": null,
@@ -7811,7 +7325,7 @@
         "band_hi_eur": 3792.7,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
       }
     },
@@ -7839,7 +7353,7 @@
           "price_eur": 5942,
           "condition": "very good, caixa e papéis, 2022, garantia oficial Cartier Pre-Owned",
           "url": "https://www.watchfinder.co.uk/watches/cartier/ballon-bleu/wsbb0062/431775",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£4,950",
           "http": 200,
           "kind": "listing"
@@ -7900,7 +7414,7 @@
           "price_eur": 5942,
           "price_text": "£4,950",
           "url": "https://www.watchfinder.co.uk/watches/cartier/ballon-bleu/wsbb0062/431775",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "very good, caixa e papéis, 2022, garantia oficial Cartier Pre-Owned",
           "bracelet": null,
           "bracelet_match": null,
@@ -7911,7 +7425,7 @@
         "band_hi_eur": 5407.3,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
       }
     },
@@ -7951,7 +7465,7 @@
           "price_eur": 4730,
           "condition": "novo e por usar, caixa e papéis, 2026",
           "url": "https://www.montredo.com/products/cartier-panth-re-quartz-silver-30mm-59063",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "4.730 €",
           "http": 200,
           "kind": "listing"
@@ -8007,7 +7521,7 @@
             "price_eur": 4730,
             "price_text": "4.730 €",
             "url": "https://www.montredo.com/products/cartier-panth-re-quartz-silver-30mm-59063",
-            "seen": "2026-11-18",
+            "seen": "2026-12-07",
             "condition": "novo e por usar, caixa e papéis, 2026",
             "bracelet": null,
             "bracelet_match": null,
@@ -8022,7 +7536,7 @@
           "price_eur": 4730,
           "price_text": "4.730 €",
           "url": "https://www.montredo.com/products/cartier-panth-re-quartz-silver-30mm-59063",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "novo e por usar, caixa e papéis, 2026",
           "bracelet": null,
           "bracelet_match": null,
@@ -8033,7 +7547,7 @@
         "band_hi_eur": 5424.55,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": null
       }
     },
@@ -8073,7 +7587,7 @@
           "price_eur": 7370,
           "condition": "novo e por usar, caixa e papéis, 2026, pulseira de pele cinzenta",
           "url": "https://www.montredo.com/products/panerai-luminor-automatic-white-44mm-38344",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "7.370 €",
           "http": 200,
           "kind": "listing"
@@ -8129,7 +7643,7 @@
           "price_eur": 7370,
           "price_text": "7.370 €",
           "url": "https://www.montredo.com/products/panerai-luminor-automatic-white-44mm-38344",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "novo e por usar, caixa e papéis, 2026, pulseira de pele cinzenta",
           "bracelet": null,
           "bracelet_match": null,
@@ -8140,7 +7654,7 @@
         "band_hi_eur": 5419.95,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
       }
     },
@@ -8168,7 +7682,7 @@
           "price_eur": 8037,
           "condition": "excellent, caixa e papéis, 2019, pulseira de borracha",
           "url": "https://www.watchfinder.co.uk/watches/panerai/submersible/pam00683/407836",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£6,695",
           "http": 200,
           "kind": "listing"
@@ -8229,7 +7743,7 @@
           "price_eur": 8037,
           "price_text": "£6,695",
           "url": "https://www.watchfinder.co.uk/watches/panerai/submersible/pam00683/407836",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "excellent, caixa e papéis, 2019, pulseira de borracha",
           "bracelet": null,
           "bracelet_match": null,
@@ -8240,7 +7754,7 @@
         "band_hi_eur": 6479.1,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
       }
     },
@@ -8280,7 +7794,7 @@
           "price_eur": 5342,
           "condition": "excellent, papéis sim, caixa não, 2022, mostrador azul, bracelete de aço",
           "url": "https://www.watchfinder.co.uk/watches/panerai/luminor-due/pam01123/456976",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "price_text": "£4,450",
           "http": 200,
           "kind": "listing"
@@ -8346,7 +7860,7 @@
             "price_eur": 5342,
             "price_text": "£4,450",
             "url": "https://www.watchfinder.co.uk/watches/panerai/luminor-due/pam01123/456976",
-            "seen": "2026-11-18",
+            "seen": "2026-12-07",
             "condition": "excellent, papéis sim, caixa não, 2022, mostrador azul, bracelete de aço",
             "bracelet": null,
             "bracelet_match": null,
@@ -8361,7 +7875,7 @@
           "price_eur": 5342,
           "price_text": "£4,450",
           "url": "https://www.watchfinder.co.uk/watches/panerai/luminor-due/pam01123/456976",
-          "seen": "2026-11-18",
+          "seen": "2026-12-07",
           "condition": "excellent, papéis sim, caixa não, 2022, mostrador azul, bracelete de aço",
           "bracelet": null,
           "bracelet_match": null,
@@ -8372,7 +7886,7 @@
         "band_hi_eur": 5469.4,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": null
       }
     },
@@ -8448,23 +7962,12 @@
         "status": "sem mercado",
         "confirmed_by": 0,
         "confirming": [],
-        "cheapest_listing": {
-          "seller": "Boutique dos Relógios",
-          "country": "PT",
-          "type": "AD",
-          "price_eur": 5000,
-          "price_text": "5.000 €",
-          "url": "https://boutiquedosrelogios.pt/pt/radiomir-panerai-pam00753",
-          "seen": "2026-11-18",
-          "condition": "novo, IVA incl., consultar disponibilidade",
-          "bracelet": null,
-          "bracelet_match": null
-        },
+        "cheapest_listing": null,
         "band_lo_eur": null,
         "band_hi_eur": null,
         "tolerance": 0.15,
         "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-        "as_of": "2026-11-30",
+        "as_of": "2026-12-07",
         "unvalidated_reason": "sem preço de mercado WatchCharts"
       }
     }
@@ -8475,17 +7978,17 @@
         "brand": "Rolex",
         "n_models": 46,
         "n_with_premium": 32,
-        "avg_premium_pct": 16.1,
-        "median_market_eur": 10346,
-        "total_sales_1y": 114132
+        "avg_premium_pct": 17.4,
+        "median_market_eur": 10534,
+        "total_sales_1y": 115556
       },
       {
         "brand": "Omega",
         "n_models": 13,
         "n_with_premium": 3,
-        "avg_premium_pct": -42.1,
-        "median_market_eur": 4473,
-        "total_sales_1y": 6927
+        "avg_premium_pct": -41.3,
+        "median_market_eur": 4558,
+        "total_sales_1y": 6959
       },
       {
         "brand": "Cartier",
@@ -8509,233 +8012,233 @@
         "ref": "126000-0006",
         "brand": "Rolex",
         "model": "Oyster Perpetual 36 azul-turquesa",
-        "premium_pct": 91.2,
-        "market_eur": 12808,
-        "sales_1y": 3721
+        "premium_pct": 95.1,
+        "market_eur": 13071,
+        "sales_1y": 3719
       },
       {
         "ref": "126500LN-0001",
         "brand": "Rolex",
         "model": "Cosmograph Daytona (branco)",
-        "premium_pct": 90.1,
-        "market_eur": 31843,
-        "sales_1y": 1960
+        "premium_pct": 90.0,
+        "market_eur": 31831,
+        "sales_1y": 2019
       },
       {
         "ref": "126710GRNR",
         "brand": "Rolex",
         "model": "GMT-Master II Bruce Wayne",
-        "premium_pct": 54.7,
-        "market_eur": 18485,
-        "sales_1y": 2989
+        "premium_pct": 56.3,
+        "market_eur": 18681,
+        "sales_1y": 3114
       },
       {
         "ref": "134300-0006",
         "brand": "Rolex",
         "model": "Oyster Perpetual 41 verde pistachio",
-        "premium_pct": 42.0,
-        "market_eur": 10013,
-        "sales_1y": 2774
+        "premium_pct": 44.1,
+        "market_eur": 10157,
+        "sales_1y": 2792
       },
       {
         "ref": "134300-0007",
         "brand": "Rolex",
         "model": "Oyster Perpetual 41 bege",
-        "premium_pct": 35.4,
-        "market_eur": 9543,
-        "sales_1y": 2774
+        "premium_pct": 37.3,
+        "market_eur": 9681,
+        "sales_1y": 2792
       },
       {
         "ref": "126710BLNR",
         "brand": "Rolex",
         "model": "GMT-Master II Batman",
-        "premium_pct": 31.1,
-        "market_eur": 15672,
-        "sales_1y": 5617
+        "premium_pct": 32.4,
+        "market_eur": 15817,
+        "sales_1y": 5784
       },
       {
         "ref": "126000-0008",
         "brand": "Rolex",
         "model": "Oyster Perpetual 36 rosa candy",
-        "premium_pct": 30.8,
-        "market_eur": 8761,
-        "sales_1y": 3721
+        "premium_pct": 32.0,
+        "market_eur": 8842,
+        "sales_1y": 3719
       },
       {
         "ref": "126000-0011",
         "brand": "Rolex",
         "model": "Oyster Perpetual 36 verde pistachio",
-        "premium_pct": 30.1,
-        "market_eur": 8720,
-        "sales_1y": 3721
+        "premium_pct": 32.0,
+        "market_eur": 8846,
+        "sales_1y": 3719
       },
       {
         "ref": "134300-0004",
         "brand": "Rolex",
         "model": "Oyster Perpetual 41 verde",
-        "premium_pct": 24.9,
-        "market_eur": 8806,
-        "sales_1y": 2774
+        "premium_pct": 26.7,
+        "market_eur": 8933,
+        "sales_1y": 2792
       },
       {
         "ref": "134300-0008",
         "brand": "Rolex",
         "model": "Oyster Perpetual 41 preto",
-        "premium_pct": 23.9,
-        "market_eur": 8737,
-        "sales_1y": 2774
+        "premium_pct": 25.7,
+        "market_eur": 8863,
+        "sales_1y": 2792
       },
       {
         "ref": "134300-0009",
         "brand": "Rolex",
         "model": "Oyster Perpetual 41 azul-mediterrâneo",
-        "premium_pct": 23.1,
-        "market_eur": 8682,
-        "sales_1y": 2774
+        "premium_pct": 24.9,
+        "market_eur": 8808,
+        "sales_1y": 2792
       },
       {
         "ref": "134300-0001",
         "brand": "Rolex",
         "model": "Oyster Perpetual 41 prateado",
-        "premium_pct": 21.8,
-        "market_eur": 8586,
-        "sales_1y": 2774
+        "premium_pct": 23.5,
+        "market_eur": 8710,
+        "sales_1y": 2792
       },
       {
         "ref": "126000-0012",
         "brand": "Rolex",
         "model": "Oyster Perpetual 36 bege",
-        "premium_pct": 20.9,
-        "market_eur": 8103,
-        "sales_1y": 3721
-      },
-      {
-        "ref": "278274",
-        "brand": "Rolex",
-        "model": "Datejust 31",
-        "premium_pct": 20.0,
-        "market_eur": 11460,
-        "sales_1y": 1456
+        "premium_pct": 22.7,
+        "market_eur": 8220,
+        "sales_1y": 3719
       },
       {
         "ref": "126720VTNR",
         "brand": "Rolex",
         "model": "GMT-Master II Sprite",
-        "premium_pct": 19.5,
-        "market_eur": 14636,
-        "sales_1y": 3055
+        "premium_pct": 20.5,
+        "market_eur": 14759,
+        "sales_1y": 3143
       },
       {
         "ref": "277200-0006",
         "brand": "Rolex",
         "model": "Oyster Perpetual 31 verde",
-        "premium_pct": 18.9,
-        "market_eur": 7434,
-        "sales_1y": 1548
+        "premium_pct": 19.9,
+        "market_eur": 7494,
+        "sales_1y": 1535
+      },
+      {
+        "ref": "278274",
+        "brand": "Rolex",
+        "model": "Datejust 31",
+        "premium_pct": 18.1,
+        "market_eur": 11281,
+        "sales_1y": 1463
       },
       {
         "ref": "126234",
         "brand": "Rolex",
         "model": "Datejust 36",
-        "premium_pct": 12.8,
-        "market_eur": 11396,
-        "sales_1y": 4992
+        "premium_pct": 11.8,
+        "market_eur": 11291,
+        "sales_1y": 5064
       },
       {
         "ref": "124060",
         "brand": "Rolex",
         "model": "Submariner sem data",
-        "premium_pct": 11.2,
-        "market_eur": 11174,
-        "sales_1y": 3420
+        "premium_pct": 11.7,
+        "market_eur": 11228,
+        "sales_1y": 3433
       },
       {
         "ref": "126334",
         "brand": "Rolex",
         "model": "Datejust 41",
-        "premium_pct": 11.0,
-        "market_eur": 12932,
-        "sales_1y": 10722
+        "premium_pct": 11.6,
+        "market_eur": 12996,
+        "sales_1y": 11067
       },
       {
         "ref": "126610LN",
         "brand": "Rolex",
         "model": "Submariner Date",
-        "premium_pct": 8.5,
-        "market_eur": 12262,
-        "sales_1y": 5185
+        "premium_pct": 9.7,
+        "market_eur": 12391,
+        "sales_1y": 5193
       },
       {
         "ref": "126000-0015",
         "brand": "Rolex",
         "model": "Oyster Perpetual 36 azul-mediterrâneo",
-        "premium_pct": 7.4,
-        "market_eur": 7199,
-        "sales_1y": 3721
-      },
-      {
-        "ref": "126000-0001",
-        "brand": "Rolex",
-        "model": "Oyster Perpetual 36 prateado",
-        "premium_pct": 5.6,
-        "market_eur": 7076,
-        "sales_1y": 3721
+        "premium_pct": 9.1,
+        "market_eur": 7312,
+        "sales_1y": 3719
       },
       {
         "ref": "279174",
         "brand": "Rolex",
         "model": "Lady-Datejust 28",
-        "premium_pct": 4.5,
-        "market_eur": 9512,
-        "sales_1y": 754
+        "premium_pct": 7.7,
+        "market_eur": 9798,
+        "sales_1y": 747
       },
       {
-        "ref": "126622",
+        "ref": "126000-0001",
         "brand": "Rolex",
-        "model": "Yacht-Master 40",
-        "premium_pct": -4.0,
-        "market_eur": 12622,
-        "sales_1y": 2084
+        "model": "Oyster Perpetual 36 prateado",
+        "premium_pct": 5.7,
+        "market_eur": 7084,
+        "sales_1y": 3719
       },
       {
         "ref": "224270",
         "brand": "Rolex",
         "model": "Explorer 40",
-        "premium_pct": -6.0,
-        "market_eur": 7851,
-        "sales_1y": 1751
+        "premium_pct": -4.4,
+        "market_eur": 7984,
+        "sales_1y": 1804
       },
       {
-        "ref": "126900",
+        "ref": "126622",
         "brand": "Rolex",
-        "model": "Air-King",
-        "premium_pct": -7.4,
-        "market_eur": 7501,
-        "sales_1y": 1541
+        "model": "Yacht-Master 40",
+        "premium_pct": -5.4,
+        "market_eur": 12443,
+        "sales_1y": 2129
       },
       {
         "ref": "126713GRNR",
         "brand": "Rolex",
         "model": "GMT-Master II Rolesor amarelo",
-        "premium_pct": -7.8,
-        "market_eur": 18724,
-        "sales_1y": 1476
+        "premium_pct": -6.1,
+        "market_eur": 19061,
+        "sales_1y": 1465
+      },
+      {
+        "ref": "126900",
+        "brand": "Rolex",
+        "model": "Air-King",
+        "premium_pct": -6.1,
+        "market_eur": 7606,
+        "sales_1y": 1599
       },
       {
         "ref": "228238",
         "brand": "Rolex",
         "model": "Day-Date 40",
-        "premium_pct": -8.0,
-        "market_eur": 46201,
-        "sales_1y": 1301
+        "premium_pct": -6.1,
+        "market_eur": 47142,
+        "sales_1y": 1353
       },
       {
         "ref": "226570",
         "brand": "Rolex",
         "model": "Explorer II",
-        "premium_pct": -9.1,
-        "market_eur": 9639,
-        "sales_1y": 2514
+        "premium_pct": -7.4,
+        "market_eur": 9820,
+        "sales_1y": 2557
       },
       {
         "ref": "WSPN0013",
@@ -8749,9 +8252,9 @@
         "ref": "126711CHNR",
         "brand": "Rolex",
         "model": "GMT-Master II Root Beer",
-        "premium_pct": -15.1,
-        "market_eur": 16974,
-        "sales_1y": 2587
+        "premium_pct": -14.4,
+        "market_eur": 17120,
+        "sales_1y": 2634
       },
       {
         "ref": "WSSA0082",
@@ -8765,9 +8268,9 @@
         "ref": "126600",
         "brand": "Rolex",
         "model": "Sea-Dweller",
-        "premium_pct": -26.1,
-        "market_eur": 10678,
-        "sales_1y": 2498
+        "premium_pct": -24.5,
+        "market_eur": 10911,
+        "sales_1y": 2479
       },
       {
         "ref": "WSSA0029",
@@ -8813,9 +8316,17 @@
         "ref": "310.30.42.50.01.001",
         "brand": "Omega",
         "model": "Speedmaster Moonwatch Professional",
-        "premium_pct": -36.0,
-        "market_eur": 4991,
-        "sales_1y": 1445
+        "premium_pct": -33.8,
+        "market_eur": 5161,
+        "sales_1y": 1477
+      },
+      {
+        "ref": "126715CHNR",
+        "brand": "Rolex",
+        "model": "GMT-Master II Root Beer Everose",
+        "premium_pct": -38.3,
+        "market_eur": 35346,
+        "sales_1y": 844
       },
       {
         "ref": "WGTA0342",
@@ -8832,14 +8343,6 @@
         "premium_pct": -39.0,
         "market_eur": 4756,
         "sales_1y": 52
-      },
-      {
-        "ref": "126715CHNR",
-        "brand": "Rolex",
-        "model": "GMT-Master II Root Beer Everose",
-        "premium_pct": -39.2,
-        "market_eur": 34842,
-        "sales_1y": 820
       },
       {
         "ref": "210.30.42.20.01.001",

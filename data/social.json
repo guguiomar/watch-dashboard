@@ -1,58 +1,58 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "timezone": "Europe/Lisbon",
   "note": "Contagens X: API get_posts_counts_recent (janela de 7 dias, totais exactos da API). As pesquisas de 30 dias, quando existirem, estão limitadas a 25 resultados e não são um total. Consultas ruidosas (Omega isolado; Dark Side of the Moon sem Omega) ficam registadas mas não entram no buzz apresentado. Instagram: só ligações, sem recolha.",
   "x": {
-    "as_of": "2026-11-30 09:20 Europe/Lisbon",
+    "as_of": "2026-12-07 09:13 Europe/Lisbon",
     "window": "7d",
     "api": "get_posts_counts_recent",
     "queries": [
       {
         "id": "rolex",
         "query": "Rolex",
-        "total": 27341,
+        "total": 45504,
         "use_for_brand": "Rolex",
         "noisy": null,
         "note": "consulta de marca ampla",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 2292,
+            "date": "2026-11-30",
+            "count": 3342,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 2982,
+            "date": "2026-12-01",
+            "count": 5663,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 3242,
+            "date": "2026-12-02",
+            "count": 7784,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 3112,
+            "date": "2026-12-03",
+            "count": 9034,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 4044,
+            "date": "2026-12-04",
+            "count": 5820,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 4729,
+            "date": "2026-12-05",
+            "count": 4772,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 4803,
+            "date": "2026-12-06",
+            "count": 7339,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 2137,
+            "date": "2026-12-07",
+            "count": 1750,
             "partial": true
           }
         ]
@@ -60,49 +60,49 @@
       {
         "id": "omega-raw",
         "query": "Omega",
-        "total": 177413,
+        "total": 184638,
         "use_for_brand": null,
         "noisy": true,
         "note": "demasiado genérico (Omega fora de relógios); não usado no buzz de marca",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 15819,
+            "date": "2026-11-30",
+            "count": 22889,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 25676,
+            "date": "2026-12-01",
+            "count": 27380,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 24486,
+            "date": "2026-12-02",
+            "count": 22619,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 25693,
+            "date": "2026-12-03",
+            "count": 23860,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 22757,
+            "date": "2026-12-04",
+            "count": 23633,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 25250,
+            "date": "2026-12-05",
+            "count": 27311,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 26277,
+            "date": "2026-12-06",
+            "count": 27143,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 11455,
+            "date": "2026-12-07",
+            "count": 9803,
             "partial": true
           }
         ]
@@ -110,49 +110,49 @@
       {
         "id": "cartier",
         "query": "Cartier",
-        "total": 183886,
+        "total": 309701,
         "use_for_brand": "Cartier",
         "noisy": null,
         "note": "pode incluir joalharia Cartier",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 4087,
+            "date": "2026-11-30",
+            "count": 9929,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 2934,
+            "date": "2026-12-01",
+            "count": 197581,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 106078,
+            "date": "2026-12-02",
+            "count": 31951,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 22537,
+            "date": "2026-12-03",
+            "count": 20391,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 13274,
+            "date": "2026-12-04",
+            "count": 18339,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 9597,
+            "date": "2026-12-05",
+            "count": 15978,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 18398,
+            "date": "2026-12-06",
+            "count": 3838,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 6981,
+            "date": "2026-12-07",
+            "count": 11694,
             "partial": true
           }
         ]
@@ -160,49 +160,49 @@
       {
         "id": "panerai",
         "query": "Panerai",
-        "total": 146,
+        "total": 178,
         "use_for_brand": "Panerai",
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 6,
+            "date": "2026-11-30",
+            "count": 32,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 18,
+            "date": "2026-12-01",
+            "count": 28,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 37,
+            "date": "2026-12-02",
+            "count": 8,
             "partial": false
           },
           {
-            "date": "2026-11-26",
+            "date": "2026-12-03",
+            "count": 40,
+            "partial": false
+          },
+          {
+            "date": "2026-12-04",
+            "count": 16,
+            "partial": false
+          },
+          {
+            "date": "2026-12-05",
+            "count": 19,
+            "partial": false
+          },
+          {
+            "date": "2026-12-06",
             "count": 23,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 23,
-            "partial": false
-          },
-          {
-            "date": "2026-11-28",
-            "count": 13,
-            "partial": false
-          },
-          {
-            "date": "2026-11-29",
-            "count": 22,
-            "partial": false
-          },
-          {
-            "date": "2026-11-30",
-            "count": 4,
+            "date": "2026-12-07",
+            "count": 12,
             "partial": true
           }
         ]
@@ -210,49 +210,49 @@
       {
         "id": "pepsi",
         "query": "\"Rolex Pepsi\" OR 126710BLRO OR \"GMT Pepsi\"",
-        "total": 182,
+        "total": 139,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 4,
+            "date": "2026-11-30",
+            "count": 0,
             "partial": true
           },
           {
-            "date": "2026-11-24",
+            "date": "2026-12-01",
             "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 147,
-            "partial": false
-          },
-          {
-            "date": "2026-11-26",
-            "count": 7,
-            "partial": false
-          },
-          {
-            "date": "2026-11-27",
+            "date": "2026-12-02",
             "count": 4,
             "partial": false
           },
           {
-            "date": "2026-11-28",
+            "date": "2026-12-03",
+            "count": 6,
+            "partial": false
+          },
+          {
+            "date": "2026-12-04",
+            "count": 56,
+            "partial": false
+          },
+          {
+            "date": "2026-12-05",
+            "count": 13,
+            "partial": false
+          },
+          {
+            "date": "2026-12-06",
             "count": 14,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-30",
-            "count": 3,
+            "date": "2026-12-07",
+            "count": 43,
             "partial": true
           }
         ]
@@ -260,49 +260,49 @@
       {
         "id": "batman",
         "query": "\"Rolex Batman\" OR 126710BLNR",
-        "total": 15,
+        "total": 22,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 1,
+            "date": "2026-11-30",
+            "count": 0,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 2,
+            "date": "2026-12-01",
+            "count": 5,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-26",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-27",
+            "date": "2026-12-02",
             "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-29",
+            "date": "2026-12-03",
             "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 0,
+            "date": "2026-12-04",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-12-05",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-12-06",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-12-07",
+            "count": 3,
             "partial": true
           }
         ]
@@ -310,49 +310,49 @@
       {
         "id": "bruce",
         "query": "\"Bruce Wayne\" Rolex OR 126710GRNR",
-        "total": 18,
+        "total": 26,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 2,
+            "date": "2026-11-30",
+            "count": 3,
             "partial": true
           },
           {
-            "date": "2026-11-24",
+            "date": "2026-12-01",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-12-02",
+            "count": 11,
+            "partial": false
+          },
+          {
+            "date": "2026-12-03",
             "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 9,
+            "date": "2026-12-04",
+            "count": 1,
             "partial": false
           },
           {
-            "date": "2026-11-26",
+            "date": "2026-12-05",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-12-06",
             "count": 4,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-28",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-29",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-30",
-            "count": 0,
+            "date": "2026-12-07",
+            "count": 2,
             "partial": true
           }
         ]
@@ -360,48 +360,48 @@
       {
         "id": "sprite",
         "query": "\"Rolex Sprite\" OR 126710GRNR OR 126720VTNR",
-        "total": 7,
+        "total": 23,
         "use_for_brand": null,
         "noisy": null,
         "note": "sobreposição com Bruce Wayne via 126710GRNR; não atribuído a um modelo do catálogo",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 0,
+            "date": "2026-11-30",
+            "count": 4,
             "partial": true
           },
           {
-            "date": "2026-11-24",
+            "date": "2026-12-01",
             "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 1,
+            "date": "2026-12-02",
+            "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-26",
+            "date": "2026-12-03",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-12-04",
             "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 0,
+            "date": "2026-12-05",
+            "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 0,
+            "date": "2026-12-06",
+            "count": 4,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-30",
+            "date": "2026-12-07",
             "count": 1,
             "partial": true
           }
@@ -410,49 +410,49 @@
       {
         "id": "submariner",
         "query": "Rolex Submariner",
-        "total": 207,
+        "total": 196,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 16,
+            "date": "2026-11-30",
+            "count": 20,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 22,
+            "date": "2026-12-01",
+            "count": 20,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 17,
+            "date": "2026-12-02",
+            "count": 26,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 47,
+            "date": "2026-12-03",
+            "count": 44,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 29,
+            "date": "2026-12-04",
+            "count": 28,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 33,
+            "date": "2026-12-05",
+            "count": 20,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 35,
+            "date": "2026-12-06",
+            "count": 28,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 8,
+            "date": "2026-12-07",
+            "count": 10,
             "partial": true
           }
         ]
@@ -460,49 +460,49 @@
       {
         "id": "daytona",
         "query": "Rolex Daytona",
-        "total": 1792,
+        "total": 6083,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 95,
+            "date": "2026-11-30",
+            "count": 229,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 82,
+            "date": "2026-12-01",
+            "count": 1425,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 118,
+            "date": "2026-12-02",
+            "count": 2207,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 112,
+            "date": "2026-12-03",
+            "count": 880,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 263,
+            "date": "2026-12-04",
+            "count": 855,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 158,
+            "date": "2026-12-05",
+            "count": 335,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 306,
+            "date": "2026-12-06",
+            "count": 113,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 658,
+            "date": "2026-12-07",
+            "count": 39,
             "partial": true
           }
         ]
@@ -510,49 +510,49 @@
       {
         "id": "explorer",
         "query": "Rolex Explorer",
-        "total": 92,
+        "total": 55,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
+            "date": "2026-11-30",
             "count": 4,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 39,
+            "date": "2026-12-01",
+            "count": 5,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 16,
+            "date": "2026-12-02",
+            "count": 6,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 7,
-            "partial": false
-          },
-          {
-            "date": "2026-11-27",
+            "date": "2026-12-03",
             "count": 9,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 8,
+            "date": "2026-12-04",
+            "count": 14,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 9,
+            "date": "2026-12-05",
+            "count": 11,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 0,
+            "date": "2026-12-06",
+            "count": 3,
+            "partial": false
+          },
+          {
+            "date": "2026-12-07",
+            "count": 3,
             "partial": true
           }
         ]
@@ -560,49 +560,49 @@
       {
         "id": "yachtmaster",
         "query": "Rolex \"Yacht-Master\" OR \"Yacht Master\"",
-        "total": 132,
+        "total": 35,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 8,
+            "date": "2026-11-30",
+            "count": 1,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 3,
+            "date": "2026-12-01",
+            "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 24,
+            "date": "2026-12-02",
+            "count": 1,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 12,
+            "date": "2026-12-03",
+            "count": 6,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 25,
-            "partial": false
-          },
-          {
-            "date": "2026-11-28",
-            "count": 39,
-            "partial": false
-          },
-          {
-            "date": "2026-11-29",
-            "count": 13,
-            "partial": false
-          },
-          {
-            "date": "2026-11-30",
+            "date": "2026-12-04",
             "count": 8,
+            "partial": false
+          },
+          {
+            "date": "2026-12-05",
+            "count": 7,
+            "partial": false
+          },
+          {
+            "date": "2026-12-06",
+            "count": 9,
+            "partial": false
+          },
+          {
+            "date": "2026-12-07",
+            "count": 1,
             "partial": true
           }
         ]
@@ -610,48 +610,48 @@
       {
         "id": "airking",
         "query": "Rolex \"Air-King\" OR \"Air King\"",
-        "total": 35,
+        "total": 14,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 4,
+            "date": "2026-11-30",
+            "count": 2,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 10,
-            "partial": false
-          },
-          {
-            "date": "2026-11-25",
-            "count": 4,
-            "partial": false
-          },
-          {
-            "date": "2026-11-26",
-            "count": 12,
-            "partial": false
-          },
-          {
-            "date": "2026-11-27",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-28",
-            "count": 0,
-            "partial": false
-          },
-          {
-            "date": "2026-11-29",
+            "date": "2026-12-01",
             "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-02",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-12-03",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-12-04",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-12-05",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-12-06",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-12-07",
             "count": 0,
             "partial": true
           }
@@ -660,48 +660,48 @@
       {
         "id": "milgauss",
         "query": "Milgauss",
-        "total": 36,
+        "total": 29,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 2,
+            "date": "2026-11-30",
+            "count": 0,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 4,
+            "date": "2026-12-01",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 6,
+            "date": "2026-12-02",
+            "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 11,
+            "date": "2026-12-03",
+            "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-27",
+            "date": "2026-12-04",
             "count": 7,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 2,
+            "date": "2026-12-05",
+            "count": 11,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 4,
+            "date": "2026-12-06",
+            "count": 6,
             "partial": false
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-07",
             "count": 0,
             "partial": true
           }
@@ -710,49 +710,49 @@
       {
         "id": "datejust",
         "query": "Rolex Datejust",
-        "total": 596,
+        "total": 3206,
         "use_for_brand": null,
         "noisy": null,
         "note": "pico nos dias 16–17 nov (1 634 e 2 187 posts)",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 100,
+            "date": "2026-11-30",
+            "count": 34,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 107,
+            "date": "2026-12-01",
+            "count": 116,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 58,
+            "date": "2026-12-02",
+            "count": 184,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 59,
+            "date": "2026-12-03",
+            "count": 79,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 71,
+            "date": "2026-12-04",
+            "count": 1176,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 104,
+            "date": "2026-12-05",
+            "count": 1074,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 72,
+            "date": "2026-12-06",
+            "count": 511,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 25,
+            "date": "2026-12-07",
+            "count": 32,
             "partial": true
           }
         ]
@@ -760,49 +760,49 @@
       {
         "id": "daydate",
         "query": "Rolex \"Day-Date\" OR DayDate",
-        "total": 900,
+        "total": 1182,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 83,
+            "date": "2026-11-30",
+            "count": 95,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 263,
+            "date": "2026-12-01",
+            "count": 130,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 143,
+            "date": "2026-12-02",
+            "count": 269,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 99,
+            "date": "2026-12-03",
+            "count": 72,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 75,
+            "date": "2026-12-04",
+            "count": 121,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 87,
+            "date": "2026-12-05",
+            "count": 255,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 105,
+            "date": "2026-12-06",
+            "count": 203,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 45,
+            "date": "2026-12-07",
+            "count": 37,
             "partial": true
           }
         ]
@@ -810,49 +810,49 @@
       {
         "id": "op",
         "query": "\"Oyster Perpetual\"",
-        "total": 1001,
+        "total": 250,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 21,
+            "date": "2026-11-30",
+            "count": 7,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 38,
+            "date": "2026-12-01",
+            "count": 82,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 21,
+            "date": "2026-12-02",
+            "count": 17,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 22,
+            "date": "2026-12-03",
+            "count": 58,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 520,
+            "date": "2026-12-04",
+            "count": 27,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 312,
+            "date": "2026-12-05",
+            "count": 31,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 63,
+            "date": "2026-12-06",
+            "count": 20,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 4,
+            "date": "2026-12-07",
+            "count": 8,
             "partial": true
           }
         ]
@@ -860,48 +860,48 @@
       {
         "id": "pistachio",
         "query": "pistachio Rolex OR pistache Rolex OR \"134300-0006\"",
-        "total": 11,
+        "total": 0,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
+            "date": "2026-11-30",
             "count": 0,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-25",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-26",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-27",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-28",
-            "count": 3,
-            "partial": false
-          },
-          {
-            "date": "2026-11-29",
+            "date": "2026-12-01",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-02",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-12-03",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-12-04",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-12-05",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-12-06",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-12-07",
             "count": 0,
             "partial": true
           }
@@ -910,49 +910,49 @@
       {
         "id": "speedmaster-moonwatch-raw",
         "query": "\"Omega Speedmaster\" OR Moonwatch",
-        "total": 303,
+        "total": 1737,
         "use_for_brand": null,
         "noisy": true,
         "note": "Moonwatch é demasiado genérico; usar a consulta refinada",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 24,
+            "date": "2026-11-30",
+            "count": 10,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 93,
+            "date": "2026-12-01",
+            "count": 98,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 121,
+            "date": "2026-12-02",
+            "count": 142,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 12,
+            "date": "2026-12-03",
+            "count": 1073,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 15,
+            "date": "2026-12-04",
+            "count": 141,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 18,
+            "date": "2026-12-05",
+            "count": 179,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 16,
+            "date": "2026-12-06",
+            "count": 47,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 4,
+            "date": "2026-12-07",
+            "count": 47,
             "partial": true
           }
         ]
@@ -960,49 +960,49 @@
       {
         "id": "dsotm-raw",
         "query": "\"Dark Side of the Moon\" OR DSOTM",
-        "total": 1529,
+        "total": 1448,
         "use_for_brand": null,
         "noisy": true,
         "note": "colide com Pink Floyd; não usado. Ver consulta refinada.",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 174,
+            "date": "2026-11-30",
+            "count": 137,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 182,
+            "date": "2026-12-01",
+            "count": 253,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 171,
+            "date": "2026-12-02",
+            "count": 244,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 169,
+            "date": "2026-12-03",
+            "count": 168,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 274,
+            "date": "2026-12-04",
+            "count": 167,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 233,
+            "date": "2026-12-05",
+            "count": 179,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 258,
+            "date": "2026-12-06",
+            "count": 234,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 68,
+            "date": "2026-12-07",
+            "count": 66,
             "partial": true
           }
         ]
@@ -1010,48 +1010,48 @@
       {
         "id": "speedmaster57",
         "query": "\"Speedmaster '57\" OR \"Speedmaster 57\" OR \"Speedmaster Broad Arrow\"",
-        "total": 1,
+        "total": 4,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
+            "date": "2026-11-30",
             "count": 0,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-25",
+            "date": "2026-12-01",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-26",
+            "date": "2026-12-02",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-27",
+            "date": "2026-12-03",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-12-04",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-28",
+            "date": "2026-12-05",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-29",
+            "date": "2026-12-06",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-07",
             "count": 0,
             "partial": true
           }
@@ -1060,49 +1060,49 @@
       {
         "id": "santos",
         "query": "\"Cartier Santos\"",
-        "total": 648,
+        "total": 281,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 42,
+            "date": "2026-11-30",
+            "count": 71,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 17,
+            "date": "2026-12-01",
+            "count": 38,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 19,
+            "date": "2026-12-02",
+            "count": 77,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 18,
+            "date": "2026-12-03",
+            "count": 47,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 41,
+            "date": "2026-12-04",
+            "count": 13,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 426,
+            "date": "2026-12-05",
+            "count": 11,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 76,
+            "date": "2026-12-06",
+            "count": 16,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 9,
+            "date": "2026-12-07",
+            "count": 8,
             "partial": true
           }
         ]
@@ -1110,49 +1110,49 @@
       {
         "id": "tank",
         "query": "\"Cartier Tank\"",
-        "total": 198,
+        "total": 422,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 8,
+            "date": "2026-11-30",
+            "count": 240,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 11,
+            "date": "2026-12-01",
+            "count": 72,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 17,
+            "date": "2026-12-02",
+            "count": 18,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 24,
+            "date": "2026-12-03",
+            "count": 18,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 27,
+            "date": "2026-12-04",
+            "count": 45,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 16,
-            "partial": false
-          },
-          {
-            "date": "2026-11-29",
+            "date": "2026-12-05",
             "count": 7,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 88,
+            "date": "2026-12-06",
+            "count": 14,
+            "partial": false
+          },
+          {
+            "date": "2026-12-07",
+            "count": 8,
             "partial": true
           }
         ]
@@ -1160,49 +1160,49 @@
       {
         "id": "ballon",
         "query": "\"Ballon Bleu\"",
-        "total": 22,
+        "total": 9,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
+            "date": "2026-11-30",
             "count": 1,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 2,
+            "date": "2026-12-01",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-25",
+            "date": "2026-12-02",
+            "count": 1,
+            "partial": false
+          },
+          {
+            "date": "2026-12-03",
             "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 6,
+            "date": "2026-12-04",
+            "count": 1,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 6,
-            "partial": false
-          },
-          {
-            "date": "2026-11-28",
+            "date": "2026-12-05",
             "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 2,
-            "partial": false
-          },
-          {
-            "date": "2026-11-30",
+            "date": "2026-12-06",
             "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-12-07",
+            "count": 1,
             "partial": true
           }
         ]
@@ -1210,49 +1210,49 @@
       {
         "id": "luminor",
         "query": "Panerai Luminor OR PAM01314 OR PAM01123",
-        "total": 39,
+        "total": 25,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 1,
+            "date": "2026-11-30",
+            "count": 4,
             "partial": true
           },
           {
-            "date": "2026-11-24",
+            "date": "2026-12-01",
+            "count": 5,
+            "partial": false
+          },
+          {
+            "date": "2026-12-02",
             "count": 3,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 15,
+            "date": "2026-12-03",
+            "count": 5,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 8,
+            "date": "2026-12-04",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 9,
+            "date": "2026-12-05",
+            "count": 5,
             "partial": false
           },
           {
-            "date": "2026-11-28",
+            "date": "2026-12-06",
             "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-29",
+            "date": "2026-12-07",
             "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-30",
-            "count": 0,
             "partial": true
           }
         ]
@@ -1260,48 +1260,48 @@
       {
         "id": "rootbeer",
         "query": "\"Root Beer\" Rolex OR 126711CHNR OR 126715CHNR",
-        "total": 19,
+        "total": 2,
         "use_for_brand": null,
         "noisy": null,
         "note": "família GMT; 126711CHNR pode não estar no catálogo",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 1,
+            "date": "2026-11-30",
+            "count": 0,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-25",
-            "count": 4,
-            "partial": false
-          },
-          {
-            "date": "2026-11-26",
+            "date": "2026-12-01",
             "count": 2,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 2,
+            "date": "2026-12-02",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 4,
+            "date": "2026-12-03",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 5,
+            "date": "2026-12-04",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-12-05",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-12-06",
+            "count": 0,
+            "partial": false
+          },
+          {
+            "date": "2026-12-07",
             "count": 0,
             "partial": true
           }
@@ -1310,49 +1310,49 @@
       {
         "id": "speedmaster",
         "query": "\"Omega Speedmaster\"",
-        "total": 280,
+        "total": 1712,
         "use_for_brand": "Omega",
         "noisy": null,
         "note": "pico a 19 nov 2026: 21 016 posts nesse dia; os outros 6 dias somam cerca de 153. O total de 7 dias é dominado por esse pico.",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 18,
+            "date": "2026-11-30",
+            "count": 7,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 90,
+            "date": "2026-12-01",
+            "count": 93,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 119,
+            "date": "2026-12-02",
+            "count": 137,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 8,
+            "date": "2026-12-03",
+            "count": 1071,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 13,
+            "date": "2026-12-04",
+            "count": 137,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 17,
+            "date": "2026-12-05",
+            "count": 177,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 13,
+            "date": "2026-12-06",
+            "count": 44,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 2,
+            "date": "2026-12-07",
+            "count": 46,
             "partial": true
           }
         ]
@@ -1360,48 +1360,48 @@
       {
         "id": "dsotm",
         "query": "Omega (\"Dark Side of the Moon\" OR DSOTM)",
-        "total": 10,
+        "total": 13,
         "use_for_brand": null,
         "noisy": null,
         "note": null,
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 2,
+            "date": "2026-11-30",
+            "count": 1,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-25",
+            "date": "2026-12-01",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-26",
+            "date": "2026-12-02",
+            "count": 4,
+            "partial": false
+          },
+          {
+            "date": "2026-12-03",
+            "count": 6,
+            "partial": false
+          },
+          {
+            "date": "2026-12-04",
+            "count": 2,
+            "partial": false
+          },
+          {
+            "date": "2026-12-05",
             "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 1,
+            "date": "2026-12-06",
+            "count": 0,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 5,
-            "partial": false
-          },
-          {
-            "date": "2026-11-29",
-            "count": 1,
-            "partial": false
-          },
-          {
-            "date": "2026-11-30",
+            "date": "2026-12-07",
             "count": 0,
             "partial": true
           }
@@ -1410,49 +1410,49 @@
       {
         "id": "omega-refined",
         "query": "\"Omega watch\" OR \"Omega watches\" OR \"Omega Speedmaster\" OR \"Omega Seamaster\" OR @omega",
-        "total": 439,
+        "total": 2135,
         "use_for_brand": "Omega",
         "noisy": null,
         "note": "consulta refinada de marca; o total é dominado pelo pico Speedmaster de 19 nov (21 098 nesse dia). Não usar a consulta 'Omega' isolada.",
         "daily": [
           {
-            "date": "2026-11-23",
-            "count": 34,
+            "date": "2026-11-30",
+            "count": 135,
             "partial": true
           },
           {
-            "date": "2026-11-24",
-            "count": 122,
+            "date": "2026-12-01",
+            "count": 155,
             "partial": false
           },
           {
-            "date": "2026-11-25",
-            "count": 146,
+            "date": "2026-12-02",
+            "count": 200,
             "partial": false
           },
           {
-            "date": "2026-11-26",
-            "count": 39,
+            "date": "2026-12-03",
+            "count": 1103,
             "partial": false
           },
           {
-            "date": "2026-11-27",
-            "count": 30,
+            "date": "2026-12-04",
+            "count": 157,
             "partial": false
           },
           {
-            "date": "2026-11-28",
-            "count": 30,
+            "date": "2026-12-05",
+            "count": 255,
             "partial": false
           },
           {
-            "date": "2026-11-29",
-            "count": 27,
+            "date": "2026-12-06",
+            "count": 80,
             "partial": false
           },
           {
-            "date": "2026-11-30",
-            "count": 11,
+            "date": "2026-12-07",
+            "count": 50,
             "partial": true
           }
         ]

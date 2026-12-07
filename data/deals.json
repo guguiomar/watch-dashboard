@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "timezone": "Europe/Lisbon",
   "note": "Uma oportunidade é um anúncio exacto, com preço e URL de ficha (não pesquisa, não AD), cujo preço comparável (landed se a origem for extra-UE) está pelo menos 5 % abaixo da estimativa WatchCharts de mercado, ou — só para modelos a prémio / com prémio ≥ 15 % — no máximo 5 % acima do PVP PT. O limiar de 5 % abaixo do mercado justifica-se porque o número WatchCharts é uma estimativa de venda entre particulares e os dealers costumam pedir esse valor ou mais; um desconto de 5 % ou superior face a essa estimativa pública não se explica só por câmbio ou arredondamento. Sempre com fontes e datas. Se nenhum anúncio cumprir o limiar, a lista fica vazia — não inventamos ofertas. Um preço de mercado só é usado para Comprar/Perto se estiver validado por pelo menos um anúncio exacto no intervalo ±15 % (preço pedido em EUR, sem custo de importação; AD excluídos; pulseira correspondente nos Rolex).",
   "thresholds": {
@@ -32,13 +32,13 @@
       "compare_eur": 18634.25,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
-      "market_eur": 12262,
+      "seen": "2026-12-07",
+      "market_eur": 12391,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21817-rolex-submariner-date-126610/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "retail_pt_eur": 11300,
       "retail_source": {
@@ -47,7 +47,7 @@
         "url": "https://rolex.torres.pt/relogio/submariner/m126610ln-0001/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 52.0,
+      "gap_vs_market_pct": 50.4,
       "gap_vs_retail_pct": 64.9,
       "hard_to_get": false,
       "qualifies": false,
@@ -69,13 +69,13 @@
       "compare_eur": 13100,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-30",
-      "market_eur": 11174,
+      "seen": "2026-12-07",
+      "market_eur": 11228,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21813-rolex-submariner-124060/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-05"
       },
       "retail_pt_eur": 10050,
       "retail_source": {
@@ -84,7 +84,7 @@
         "url": "https://rolex.torres.pt/relogio/submariner/m124060-0001/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 17.2,
+      "gap_vs_market_pct": 16.7,
       "gap_vs_retail_pct": 30.3,
       "hard_to_get": false,
       "qualifies": false,
@@ -106,17 +106,17 @@
       "compare_eur": 33332.75,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
-      "market_eur": 20343,
+      "seen": "2026-12-07",
+      "market_eur": 20717,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/733-rolex-gmt-master-ii-pepsi-126710blro/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-06"
       },
       "retail_pt_eur": null,
       "retail_source": null,
-      "gap_vs_market_pct": 63.9,
+      "gap_vs_market_pct": 60.9,
       "gap_vs_retail_pct": null,
       "hard_to_get": true,
       "qualifies": false,
@@ -138,17 +138,17 @@
       "compare_eur": 19500,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-30",
-      "market_eur": 20343,
+      "seen": "2026-12-07",
+      "market_eur": 20717,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 29 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/733-rolex-gmt-master-ii-pepsi-126710blro/overview",
-        "as_of": "2026-11-29"
+        "as_of": "2026-12-06"
       },
       "retail_pt_eur": null,
       "retail_source": null,
-      "gap_vs_market_pct": -4.1,
+      "gap_vs_market_pct": -5.9,
       "gap_vs_retail_pct": null,
       "hard_to_get": true,
       "qualifies": false,
@@ -157,6 +157,7 @@
       "bracelet_mismatch": null,
       "caveat": "Verificar condição e papéis no anúncio: o Radar não confirma o estado da peça. Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP.",
       "market_validated": false,
+      "disqualified_reason": "market",
       "unvalidated_market": true
     },
     {
@@ -170,13 +171,13 @@
       "compare_eur": 15150,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-30",
-      "market_eur": 15672,
+      "seen": "2026-12-07",
+      "market_eur": 15817,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1525-rolex-gmt-master-ii-batgirl-126710blnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "retail_pt_eur": 11950,
       "retail_source": {
@@ -185,7 +186,7 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710blnr-0002/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": -3.3,
+      "gap_vs_market_pct": -4.2,
       "gap_vs_retail_pct": 26.8,
       "hard_to_get": true,
       "qualifies": false,
@@ -208,12 +209,12 @@
       "compare_as": "listing_eur",
       "import_flag": false,
       "seen": "2026-11-19",
-      "market_eur": 15672,
+      "market_eur": 15817,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1525-rolex-gmt-master-ii-batgirl-126710blnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "retail_pt_eur": 11950,
       "retail_source": {
@@ -222,7 +223,7 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710blnr-0002/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 4.6,
+      "gap_vs_market_pct": 3.7,
       "gap_vs_retail_pct": 37.2,
       "hard_to_get": true,
       "qualifies": false,
@@ -245,12 +246,12 @@
       "compare_as": "listing_eur",
       "import_flag": false,
       "seen": "2026-11-19",
-      "market_eur": 15672,
+      "market_eur": 15817,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/1525-rolex-gmt-master-ii-batgirl-126710blnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "retail_pt_eur": 11950,
       "retail_source": {
@@ -259,7 +260,7 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710blnr-0002/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 21.2,
+      "gap_vs_market_pct": 20.1,
       "gap_vs_retail_pct": 59.0,
       "hard_to_get": true,
       "qualifies": false,
@@ -281,13 +282,13 @@
       "compare_eur": 19400,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-30",
-      "market_eur": 18485,
+      "seen": "2026-12-07",
+      "market_eur": 18681,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/49351-rolex-gmt-master-ii-bruce-wayne-126710grnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_pt_eur": 11950,
       "retail_source": {
@@ -296,7 +297,7 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710grnr-0003/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 4.9,
+      "gap_vs_market_pct": 3.8,
       "gap_vs_retail_pct": 62.3,
       "hard_to_get": true,
       "qualifies": false,
@@ -318,12 +319,12 @@
       "compare_as": "listing_eur",
       "import_flag": false,
       "seen": "2026-11-19",
-      "market_eur": 18485,
+      "market_eur": 18681,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/49351-rolex-gmt-master-ii-bruce-wayne-126710grnr/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_pt_eur": 11950,
       "retail_source": {
@@ -332,7 +333,7 @@
         "url": "https://rolex.torres.pt/relogio/gmt-master-ii/m126710grnr-0003/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 10.9,
+      "gap_vs_market_pct": 9.7,
       "gap_vs_retail_pct": 71.5,
       "hard_to_get": true,
       "qualifies": false,
@@ -353,13 +354,13 @@
       "compare_eur": 18272.63,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
-      "market_eur": 12932,
+      "seen": "2026-12-07",
+      "market_eur": 12996,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 6 dez",
         "url": "https://watchcharts.com/watch_model/727-rolex-datejust-41-126334/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-06"
       },
       "retail_pt_eur": 11650,
       "retail_source": {
@@ -368,7 +369,7 @@
         "url": "https://rolex.torres.pt/relogio/datejust/m126334-0033/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 41.3,
+      "gap_vs_market_pct": 40.6,
       "gap_vs_retail_pct": 56.8,
       "hard_to_get": false,
       "qualifies": false,
@@ -389,13 +390,13 @@
       "compare_eur": 15909.8,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
-      "market_eur": 11460,
+      "seen": "2026-12-07",
+      "market_eur": 11281,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/21829-rolex-datejust-31-278274/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_pt_eur": 9550,
       "retail_source": {
@@ -404,7 +405,7 @@
         "url": "https://rolex.torres.pt/relogio/datejust/m278274-0018/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 38.8,
+      "gap_vs_market_pct": 41.0,
       "gap_vs_retail_pct": 66.6,
       "hard_to_get": true,
       "qualifies": false,
@@ -425,13 +426,13 @@
       "compare_eur": 12661.37,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
-      "market_eur": 9512,
+      "seen": "2026-12-07",
+      "market_eur": 9798,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/15339-rolex-lady-datejust-279174/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_pt_eur": 9100,
       "retail_source": {
@@ -440,7 +441,7 @@
         "url": "https://rolex.torres.pt/relogio/lady-datejust/m279174-0020/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 33.1,
+      "gap_vs_market_pct": 29.2,
       "gap_vs_retail_pct": 39.1,
       "hard_to_get": false,
       "qualifies": false,
@@ -461,13 +462,13 @@
       "compare_eur": 11997.17,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
-      "market_eur": 9512,
+      "seen": "2026-12-07",
+      "market_eur": 9798,
       "market_source": {
         "name": "WatchCharts",
-        "label": "WatchCharts · 17 nov",
+        "label": "WatchCharts · 5 dez",
         "url": "https://watchcharts.com/watch_model/15339-rolex-lady-datejust-279174/overview",
-        "as_of": "2026-11-17"
+        "as_of": "2026-12-05"
       },
       "retail_pt_eur": 9100,
       "retail_source": {
@@ -476,7 +477,7 @@
         "url": "https://rolex.torres.pt/relogio/lady-datejust/m279174-0020/",
         "as_of": "2026-11-18"
       },
-      "gap_vs_market_pct": 26.1,
+      "gap_vs_market_pct": 22.4,
       "gap_vs_retail_pct": 31.8,
       "hard_to_get": false,
       "qualifies": false,
@@ -561,7 +562,7 @@
       "compare_eur": 11989.79,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-22",
+      "seen": "2026-12-07",
       "market_eur": 6450,
       "market_source": {
         "name": "WatchCharts",
@@ -598,7 +599,7 @@
       "compare_eur": 8370,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-30",
+      "seen": "2026-12-07",
       "market_eur": 6450,
       "market_source": {
         "name": "WatchCharts",
@@ -635,7 +636,7 @@
       "compare_eur": 9000,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-30",
+      "seen": "2026-12-07",
       "market_eur": 6450,
       "market_source": {
         "name": "WatchCharts",
@@ -672,7 +673,7 @@
       "compare_eur": 7900,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-18",
+      "seen": "2026-12-07",
       "market_eur": 6242,
       "market_source": {
         "name": "WatchCharts",
@@ -709,7 +710,7 @@
       "compare_eur": 9036.56,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
+      "seen": "2026-12-07",
       "market_eur": 5384,
       "market_source": {
         "name": "WatchCharts",
@@ -746,7 +747,7 @@
       "compare_eur": 6700,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-30",
+      "seen": "2026-12-07",
       "market_eur": 5384,
       "market_source": {
         "name": "WatchCharts",
@@ -783,7 +784,7 @@
       "compare_eur": 4130,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-18",
+      "seen": "2026-12-07",
       "market_eur": 3298,
       "market_source": {
         "name": "WatchCharts",
@@ -820,7 +821,7 @@
       "compare_eur": 7494.14,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
+      "seen": "2026-12-07",
       "market_eur": 4702,
       "market_source": {
         "name": "WatchCharts",
@@ -852,7 +853,7 @@
       "compare_eur": 4730,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-18",
+      "seen": "2026-12-07",
       "market_eur": 4717,
       "market_source": {
         "name": "WatchCharts",
@@ -888,7 +889,7 @@
       "compare_eur": 7370,
       "compare_as": "listing_eur",
       "import_flag": false,
-      "seen": "2026-11-18",
+      "seen": "2026-12-07",
       "market_eur": 4713,
       "market_source": {
         "name": "WatchCharts",
@@ -925,7 +926,7 @@
       "compare_eur": 10070.99,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
+      "seen": "2026-12-07",
       "market_eur": 5634,
       "market_source": {
         "name": "WatchCharts",
@@ -957,7 +958,7 @@
       "compare_eur": 6756.14,
       "compare_as": "landed_eur",
       "import_flag": true,
-      "seen": "2026-11-18",
+      "seen": "2026-12-07",
       "market_eur": 4756,
       "market_source": {
         "name": "WatchCharts",
