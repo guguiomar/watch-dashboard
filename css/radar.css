@@ -771,3 +771,8 @@ p{margin:0;}
 @media (max-width:720px){
   .filters-close{display:inline-block;}
 }
+
+.offer-count{margin:6px 0 0;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);}
+.offer-excluded{opacity:.78;}
+.excluded-note{font-style:italic;}
+.offer-list .tag-flag{display:inline-block;margin-top:2px;}

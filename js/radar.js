@@ -73,6 +73,51 @@
     if (!w || (w.brand || "") !== "Rolex") return true;
     return o.bracelet_match !== "mismatch";
   }
+  function offerIsListingPage(o) {
+    return !!(o && o.kind === "listing" && o.url && !offerIsSearch(o));
+  }
+  function offerLooksLikeSearch(o) {
+    if (!o) return true;
+    if (o.kind === "listing") return false;
+    return offerIsSearch(o);
+  }
+  function offerExcludedFromBest(o) {
+    if (!o) return true;
+    if ((o.status || "").toLowerCase() === "gone") return true;
+    if (o.exclude_from_best_offer) return true;
+    if (o.shipping_unavailable) return true;
+    if (o.suspicious) return true;
+    if (o.availability_unconfirmed) return true;
+    if (o.dial_match === "mismatch" || o.dial_match === "unknown") return true;
+    return false;
+  }
+  function offerCountry(o) {
+    return (o && (o.country_label || o.country)) || "";
+  }
+  function offerSellerLine(o) {
+    const bits = [];
+    if (o.source === "Chrono24") {
+      if (o.seller_type === "private") bits.push("Chrono24 · particular");
+      else bits.push("Chrono24 · " + (o.seller || "dealer"));
+    } else {
+      bits.push(shortSeller(o.seller));
+    }
+    return bits.join("");
+  }
+  function offerFlagTags(o, w) {
+    const tags = [];
+    if (o.bracelet_match === "mismatch") tags.push(`<span class="tag-flag mismatch">pulseira diferente</span>`);
+    else if (o.bracelet_match === "unknown" && w && w.bracelet) tags.push(`<span class="tag-flag">pulseira por confirmar</span>`);
+    else if (o.bracelet && o.source !== "Chrono24") tags.push(`<span class="tag-flag">${escapeHtml(o.bracelet)}</span>`);
+    if (o.dial_match === "mismatch") tags.push(`<span class="tag-flag mismatch">${escapeHtml(o.dial_note || "mostrador diferente")}</span>`);
+    else if (o.dial_match === "unknown") tags.push(`<span class="tag-flag">${escapeHtml(o.dial_note || "mostrador por confirmar")}</span>`);
+    if (o.shipping_unavailable) tags.push(`<span class="tag-flag mismatch">envio indisponível para Portugal</span>`);
+    if (o.suspicious) tags.push(`<span class="tag-flag mismatch">preço suspeito</span>`);
+    if (o.availability_unconfirmed) tags.push(`<span class="tag-flag">disponibilidade por confirmar</span>`);
+    if ((o.status || "").toLowerCase() === "gone") tags.push(`<span class="tag-flag">provavelmente vendido</span>`);
+    if (o.year_note) tags.push(`<span class="tag-flag">${escapeHtml(o.year_note)}</span>`);
+    return tags.join("");
+  }
   function marketValidation(w) {
     return (w && w.market_validation) || null;
   }
@@ -127,9 +172,12 @@
     return `<p class="landed-line">custo final c/ IVA e portes ≈ <strong>${money(compareEur(o))}</strong>
       <span class="info-icon" tabindex="0" title="${formula.replace(/"/g, "&quot;")}">ⓘ</span></p>`;
   }
+  function pricedOfferCount(w) {
+    return (w.offers || []).filter((o) => isPricedListing(o) && (o.status || "").toLowerCase() !== "gone").length;
+  }
   function bestDirectOffer(w) {
     const priced = (w.offers || []).filter(isPricedListing);
-    const dealers = priced.filter((o) => o.type !== "AD" && braceletOk(o, w));
+    const dealers = priced.filter((o) => o.type !== "AD" && braceletOk(o, w) && !offerExcludedFromBest(o));
     const pool = dealers.length ? dealers.slice() : [];
     pool.sort((a, b) => compareEur(a) - compareEur(b));
     return pool[0] || null;
@@ -625,12 +673,12 @@
 
   function offerButtons(w, limit) {
     const all = rankedOffers(w.offers);
-    const direct = all.filter((o) => !isSearch(o) && !/chrono24/i.test(o.seller));
+    const direct = all.filter((o) => !offerLooksLikeSearch(o));
     let shown = direct.slice(0, limit);
     if (!shown.length && all.length) shown = all.slice(0, 1);
     const rest = all.length - shown.length;
     const links = shown.map((o) => {
-      const search = offerIsSearch(o) || /chrono24/i.test(o.seller);
+      const search = offerLooksLikeSearch(o);
       const isAD = !search && o.type === "AD" && w.retail_pt_eur != null && o.price_eur === w.retail_pt_eur;
       const label = isAD ? "AD · " + shortSeller(o.seller) : shortSeller(o.seller);
       const priced = !search && o.price_eur != null;
@@ -656,7 +704,7 @@
   }
 
   function modelDealStatus(w) {
-    const ev = ((DEALS && DEALS.evaluated) || []).filter((e) => e.ref === w.ref && !e.bracelet_mismatch);
+    const ev = ((DEALS && DEALS.evaluated) || []).filter((e) => e.ref === w.ref && !e.bracelet_mismatch && !e.excluded_from_best_offer && !e.suspicious && !e.shipping_unavailable);
     if (!ev.length) return null;
     if (!marketIsValidated(w)) return "esperar";
     const th = (DEALS && DEALS.thresholds) || {};
@@ -682,6 +730,7 @@
       <div class="price-block">
         <p class="price${marketIsValidated(w) || w.market_eur == null ? "" : " market-dim"}"><span>Mercado ${money(w.market_eur)}</span>${sourceHTML(w.market_source)}${marketStatusHTML(w, true)}</p>
         ${w.retail_pt_eur != null ? `<p class="retail-line"><span>PVP PT ${money(w.retail_pt_eur)}</span>${sourceHTML(w.retail_source)}</p>` : ""}
+        ${pricedOfferCount(w) ? `<p class="offer-count">${pricedOfferCount(w)} ${pricedOfferCount(w) === 1 ? "anúncio" : "anúncios"}</p>` : ""}
       </div>
     </article>`;
   }
@@ -871,34 +920,53 @@
     const marketBadge = (marketIsValidated(w) && w.signal && w.signal !== "—")
       ? `<span class="pill ${signalClass(w.signal)}">${escapeHtml(w.signal)}${w.premium_pct != null ? " · " + pct(w.premium_pct) : ""}</span>`
       : "";
-    const offers = rankedOffers(w.offers)
+    const ranked = rankedOffers(w.offers);
+    const pricedN = pricedOfferCount(w);
+    const offers = ranked
       .map((o) => {
-        const search = offerIsSearch(o) || /chrono24/i.test(o.seller);
-        const flag = search
-          ? `<span class="tag-search">pesquisa</span>`
-          : (o.bracelet_match === "mismatch"
-            ? `<span class="tag-flag mismatch">pulseira diferente</span>`
-            : (o.bracelet_match === "unknown" && w.bracelet ? `<span class="tag-flag">pulseira por confirmar</span>` : (o.bracelet ? `<span class="tag-flag">${escapeHtml(o.bracelet)}</span>` : "")));
+        const search = offerLooksLikeSearch(o);
+        const flag = search ? `<span class="tag-search">pesquisa</span>` : offerFlagTags(o, w);
         const cond = o.condition ? escapeHtml(o.condition) : "";
-        const seen = o.seen ? formatSeen(o.seen) : "";
-        const meta = [typeLabel(o.type), o.country, cond, seen].filter(Boolean).join(" · ");
+        const seen = o.seen ? "visto em " + formatSeen(o.seen) : "";
+        let sourceBit = "";
+        let sellerType = typeLabel(o.type);
+        if (o.source === "Chrono24") {
+          sourceBit = "Chrono24";
+          sellerType = o.seller_type === "private" ? "particular" : (o.seller_type === "dealer" ? "dealer" : "");
+        }
+        const meta = [sourceBit, sellerType, offerCountry(o), cond, seen].filter(Boolean).join(" · ");
         const cmp = !search ? compareEur(o) : null;
         const priceTxt = !search && o.price_eur != null ? money(o.price_eur) : (search ? "pesquisa" : "abrir");
-        const landed = !search && isImportOffer(o) && cmp != null ? `<p class="offer-meta">custo final c/ IVA e portes ≈ ${money(cmp)}</p>` : "";
-        const badges = !search && o.type !== "AD" ? offerBadgesHTML(o, w) : "";
-        return `<li>
+        let landed = "";
+        if (!search && isImportOffer(o) && cmp != null) {
+          landed = `<p class="offer-meta">custo final c/ IVA e portes ≈ ${money(cmp)}</p>`;
+        }
+        let ship = "";
+        if (!search && o.shipping && !o.shipping_unavailable) {
+          ship = `<p class="offer-meta">${escapeHtml(String(o.shipping).replace(/\u00a0/g, " "))}</p>`;
+        }
+        const excluded = !search && o.type !== "AD" && offerExcludedFromBest(o);
+        const excludedNote = excluded ? `<p class="offer-meta excluded-note">fora da melhor oferta</p>` : "";
+        const badges = !search && o.type !== "AD" && !excluded ? offerBadgesHTML(o, w) : "";
+        const sellerName = (o.source === "Chrono24" && o.seller_type === "private") ? "Particular" : shortSeller(o.seller);
+        return `<li class="${excluded ? "offer-excluded" : ""}">
           <a href="${o.url}" target="_blank" rel="noopener noreferrer">
             <div class="offer-top">
-              <span class="offer-seller">${escapeHtml(shortSeller(o.seller))}${flag}</span>
+              <span class="offer-seller">${escapeHtml(sellerName)}${flag}</span>
               <span class="offer-price">${priceTxt}</span>
             </div>
             <p class="offer-meta">${meta}</p>
             ${landed}
+            ${ship}
+            ${excludedNote}
             ${badges}
           </a>
         </li>`;
       })
       .join("");
+    const offersLabel = pricedN
+      ? `Onde comprar · ${pricedN} ${pricedN === 1 ? "anúncio" : "anúncios"}`
+      : "Onde comprar";
     root.innerHTML = `
       <nav class="crumb" aria-label="Navegação">
         <a href="#/">Início</a>
@@ -941,8 +1009,8 @@
           </dl>
           ${w.demand_source ? `<p class="market-note">${sourceHTML(w.demand_source)}</p>` : ""}
           ${drawerBuzzHTML(w)}
-          <p class="onde-label">Onde comprar</p>
-          <ul class="offer-list">${offers}</ul>
+          <p class="onde-label">${offersLabel}</p>
+          <ul class="offer-list offer-list-pdp">${offers}</ul>
         </div>
       </article>
     `;
@@ -1402,7 +1470,7 @@
 
     const models = Object.keys(byRef).map((ref) => {
       const items = byRef[ref];
-      const comparable = items.filter((e) => !e.bracelet_mismatch);
+      const comparable = items.filter((e) => !e.bracelet_mismatch && !e.excluded_from_best_offer && !e.suspicious && !e.shipping_unavailable);
       const pool = comparable.length ? comparable : items;
       const sorted = pool.slice().sort((a, b) => {
         if (a.gap_vs_market_pct != null && b.gap_vs_market_pct != null) return a.gap_vs_market_pct - b.gap_vs_market_pct;
@@ -1758,7 +1826,7 @@
             <li>Tendências: RSS públicos + contagens X de 7 dias (API)${failedBits ? ". Falharam: " + escapeHtml(failedBits) : ""}.</li>
             <li>Instagram: ${escapeHtml(ig || "só ligação, sem recolha")}.</li>
             <li>Oportunidades: anúncios exactos ≤ mercado − 5 %, ou ≤ PVP PT + 5 % em modelos a prémio — só com mercado confirmado por pelo menos um anúncio no intervalo ±15 % (preço pedido em EUR, sem custo de importação). Lista vazia se nenhum cumprir.</li>
-            <li>Ligações Chrono24 são pesquisas, não anúncios.</li>
+            <li>Anúncios Chrono24 com página própria (recolhidos no browser) mostram preço, tipo de vendedor (particular ou dealer) e país. As ligações de pesquisa Chrono24 continuam a ser pesquisas, sem preço.</li>
             <li>Importação estimada: 1,23 × (preço + 150,80 €).</li>
           </ul>
           ${creditBlock}

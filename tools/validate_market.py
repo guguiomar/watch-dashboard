@@ -251,6 +251,13 @@ def candidate_ok(watch: dict, o: dict, as_of: date, *, for_confirm: bool) -> boo
         return False
     if comparable_eur(o) is None:
         return False
+    # Chrono24 / dealer flags set by integrate_offers
+    if o.get("exclude_from_validation") or o.get("suspicious") or o.get("availability_unconfirmed"):
+        return False
+    if o.get("dial_match") in ("mismatch", "unknown"):
+        return False
+    # shipping_unavailable: still allowed for validation (asking price),
+    # but excluded from best-offer in the UI.
     return True
 
 

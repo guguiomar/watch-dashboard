@@ -441,6 +441,8 @@ def compute_deals(watches, listings, dealers):
                 continue
             if o.get("type") == "AD":
                 continue
+            if (o.get("status") or "").lower() in {"gone", "sold", "inactive", "removed"}:
+                continue
             pool.append({"watch": w, "offer": o})
     # listings file may already be merged; skip dups
     seen = {(p["offer"].get("url") or "").rstrip("/") for p in pool}
@@ -489,10 +491,40 @@ def compute_deals(watches, listings, dealers):
             bracelet_mismatch = None
             caveat += " Pulseira não confirmada no anúncio; pode não corresponder à configuração PVP."
 
+        # Extra exclusions (Chrono24 / dial / shipping / suspicious / sold)
+        if (o.get("status") or "").lower() in {"gone", "sold", "inactive", "removed"}:
+            reason = None
+            caveat += " Anúncio marcado como vendido/indisponível."
+        if o.get("exclude_from_best_offer") or o.get("shipping_unavailable"):
+            reason = None
+            if o.get("shipping_unavailable"):
+                caveat += " Envio indisponível para Portugal."
+        if o.get("suspicious") or o.get("exclude_from_validation"):
+            reason = None
+            if o.get("suspicious"):
+                caveat += " Preço atípico — excluído da validação."
+        if o.get("dial_match") in ("mismatch", "unknown"):
+            reason = None
+            caveat += " Mostrador diferente ou por confirmar face ao modelo do catálogo."
+
+        excluded_best = bool(
+            o.get("exclude_from_best_offer")
+            or o.get("shipping_unavailable")
+            or o.get("suspicious")
+            or o.get("availability_unconfirmed")
+            or o.get("dial_match") in ("mismatch", "unknown")
+            or (o.get("status") or "").lower() in {"gone", "sold", "inactive", "removed"}
+        )
         rec = {
             "ref": w["ref"],
             "brand": w["brand"],
             "model": w.get("model"),
+            "excluded_from_best_offer": excluded_best,
+            "suspicious": bool(o.get("suspicious")),
+            "shipping_unavailable": bool(o.get("shipping_unavailable")),
+            "dial_match": o.get("dial_match"),
+            "source": o.get("source"),
+            "seller_type": o.get("seller_type"),
             "seller": o.get("seller"),
             "country": o.get("country"),
             "url": o.get("url"),
