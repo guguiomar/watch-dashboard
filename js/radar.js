@@ -172,6 +172,11 @@
     return `<p class="landed-line">custo final c/ IVA e portes ≈ <strong>${money(compareEur(o))}</strong>
       <span class="info-icon" tabindex="0" title="${formula.replace(/"/g, "&quot;")}">ⓘ</span></p>`;
   }
+  function promoLineHTML(o) {
+    if (!o || !o.promo_code || o.list_price_eur == null) return "";
+    const until = o.promo_until ? " até " + formatSeenShort(o.promo_until) : "";
+    return `<p class="offer-meta promo-line">preço HORANDO com código ${escapeHtml(o.promo_code)}${until} · preço sem código ${money(o.list_price_eur)}</p>`;
+  }
   function pricedOfferCount(w) {
     return (w.offers || []).filter((o) => isPricedListing(o) && (o.status || "").toLowerCase() !== "gone").length;
   }
@@ -191,6 +196,7 @@
       <span class="price-label">Melhor oferta</span>
       <a class="best-link" href="${o.url}" target="_blank" rel="noopener noreferrer" data-stop="1">${money(o.price_eur)}</a>${fx}
       ${sourceHTML({ label: who, url: o.url })}
+      ${promoLineHTML(o)}
       ${landedLineHTML(o)}
       ${offerBadgesHTML(o, w)}
       <a class="pdp-cta" href="${o.url}" target="_blank" rel="noopener noreferrer" data-stop="1">Ver anúncio ↗ ${escapeHtml(shortSeller(o.seller))}</a>
@@ -286,7 +292,7 @@
         const gap = d.gap_vs_market_pct != null ? pct(d.gap_vs_market_pct) + " vs mercado" : "";
         const why = d.reason === "retail_allocated" ? "perto do PVP PT num modelo a prémio" : "abaixo da estimativa WatchCharts";
         const srcM = d.market_source ? sourceHTML(d.market_source) : "";
-        return `<p class="drawer-row"><span class="chip deal">Oportunidade</span> ${money(d.compare_eur)} <span class="src">${escapeHtml(shortSeller(d.seller))}${d.seen ? " · " + formatSeenShort(d.seen) : ""}</span> <span class="gap-pill down">${escapeHtml(gap)}</span> <span class="info-icon" tabindex="0" title="${escapeHtml(why + (d.caveat ? ". " + d.caveat : ""))}">ⓘ</span> ${srcM}</p>`;
+        return `<p class="drawer-row"><span class="chip deal">Oportunidade</span> ${money(d.listing_eur != null ? d.listing_eur : d.compare_eur)}${d.import_flag && d.compare_eur != null ? ` <span class="src">custo final c/ IVA e portes ≈ ${money(d.compare_eur)}</span>` : ""} <span class="src">${escapeHtml(shortSeller(d.seller))}${d.seen ? " · " + formatSeenShort(d.seen) : ""}</span> <span class="gap-pill down">${escapeHtml(gap)}</span> <span class="info-icon" tabindex="0" title="${escapeHtml(why + (d.caveat ? ". " + d.caveat : ""))}">ⓘ</span> ${srcM}</p>`;
       }).join(""));
     }
     if (buzz.magazine_30d || buzz.x_7d != null) {
@@ -956,6 +962,7 @@
               <span class="offer-price">${priceTxt}</span>
             </div>
             <p class="offer-meta">${meta}</p>
+            ${!search ? promoLineHTML(o) : ""}
             ${landed}
             ${ship}
             ${excludedNote}

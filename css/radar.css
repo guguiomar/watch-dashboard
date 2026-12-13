@@ -776,3 +776,5 @@ p{margin:0;}
 .offer-excluded{opacity:.78;}
 .excluded-note{font-style:italic;}
 .offer-list .tag-flag{display:inline-block;margin-top:2px;}
+
+.promo-line{color:var(--ink, inherit);}
