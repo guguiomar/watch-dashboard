@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "timezone": "Europe/Lisbon",
   "rule": {
     "tolerance": 0.15,
@@ -48,7 +48,7 @@
     "210.30.42.20.01.001",
     "215.30.44.21.01.001",
     "WSSA0018",
-    "WSSA0082",
+    "WSSA0032",
     "WSPN0013",
     "PAM01123"
   ],
@@ -75,7 +75,7 @@
     "220.10.41.21.01.001",
     "131.10.29.20.55.001",
     "WSSA0029",
-    "WSSA0032",
+    "WSSA0082",
     "WSTA0108",
     "WSTA0042",
     "WGTA0342",
@@ -98,7 +98,7 @@
     "126000-0001": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 36 prateado",
-      "market_eur": 7084,
+      "market_eur": 7060,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -109,24 +109,24 @@
         "price_eur": 8750,
         "price_text": "8.750 €",
         "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-silver-36mm-49546",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.235,
-        "delta_pct": 23.5
+        "ratio": 1.239,
+        "delta_pct": 23.9
       },
-      "band_lo_eur": 6021.4,
-      "band_hi_eur": 8146.6,
+      "band_lo_eur": 6001.0,
+      "band_hi_eur": 8119.0,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "126000-0006": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 36 azul-turquesa",
-      "market_eur": 13071,
+      "market_eur": 12907,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -137,12 +137,12 @@
           "price_eur": 12950,
           "price_text": "12.950 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0006-z100219",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 0.991,
-          "delta_pct": -0.9
+          "ratio": 1.003,
+          "delta_pct": 0.3
         },
         {
           "seller": "Montredo",
@@ -151,12 +151,12 @@
           "price_eur": 13490,
           "price_text": "13.490 €",
           "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-tiffany-36mm-49549",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.032,
-          "delta_pct": 3.2
+          "ratio": 1.045,
+          "delta_pct": 4.5
         }
       ],
       "cheapest_listing": {
@@ -166,26 +166,26 @@
         "price_eur": 12950,
         "price_text": "12.950 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0006-z100219",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 0.991,
-        "delta_pct": -0.9
+        "ratio": 1.003,
+        "delta_pct": 0.3
       },
-      "band_lo_eur": 11110.35,
-      "band_hi_eur": 15031.65,
+      "band_lo_eur": 10970.95,
+      "band_hi_eur": 14843.05,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126000-0008": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 36 rosa candy",
-      "market_eur": 8842,
+      "market_eur": 8762,
       "status": "validado",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "confirming": [
         {
           "seller": "Uhrinstinkt",
@@ -194,12 +194,26 @@
           "price_eur": 9500,
           "price_text": "9.500 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0008-z100220",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.074,
-          "delta_pct": 7.4
+          "ratio": 1.084,
+          "delta_pct": 8.4
+        },
+        {
+          "seller": "Montredo",
+          "country": "DE",
+          "type": "dealer",
+          "price_eur": 9900,
+          "price_text": "9.900 €",
+          "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-pink-36mm-49550",
+          "seen": "2026-12-14",
+          "condition": "novo, nunca usado, caixa e papéis (conjunto completo)",
+          "bracelet": "Oyster",
+          "bracelet_match": "match",
+          "ratio": 1.13,
+          "delta_pct": 13.0
         }
       ],
       "cheapest_listing": {
@@ -209,24 +223,24 @@
         "price_eur": 9500,
         "price_text": "9.500 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0008-z100220",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.074,
-        "delta_pct": 7.4
+        "ratio": 1.084,
+        "delta_pct": 8.4
       },
-      "band_lo_eur": 7515.7,
-      "band_hi_eur": 10168.3,
+      "band_lo_eur": 7447.7,
+      "band_hi_eur": 10076.3,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126000-0011": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 36 verde pistachio",
-      "market_eur": 8846,
+      "market_eur": 8774,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -237,12 +251,12 @@
           "price_eur": 9500,
           "price_text": "9.500 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0011-z101706",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.074,
-          "delta_pct": 7.4
+          "ratio": 1.083,
+          "delta_pct": 8.3
         },
         {
           "seller": "Montredo",
@@ -251,12 +265,12 @@
           "price_eur": 9900,
           "price_text": "9.900 €",
           "url": "https://www.montredo.com/products/rolex-oyster-perpetual-36-automatic-pistachio-36mm-49551",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.119,
-          "delta_pct": 11.9
+          "ratio": 1.128,
+          "delta_pct": 12.8
         }
       ],
       "cheapest_listing": {
@@ -266,24 +280,24 @@
         "price_eur": 9500,
         "price_text": "9.500 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0011-z101706",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.074,
-        "delta_pct": 7.4
+        "ratio": 1.083,
+        "delta_pct": 8.3
       },
-      "band_lo_eur": 7519.1,
-      "band_hi_eur": 10172.9,
+      "band_lo_eur": 7457.9,
+      "band_hi_eur": 10090.1,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126000-0012": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 36 bege",
-      "market_eur": 8220,
+      "market_eur": 8205,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -294,12 +308,12 @@
           "price_eur": 8950,
           "price_text": "8.950 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0012-z101707",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.089,
-          "delta_pct": 8.9
+          "ratio": 1.091,
+          "delta_pct": 9.1
         }
       ],
       "cheapest_listing": {
@@ -309,18 +323,18 @@
         "price_eur": 8950,
         "price_text": "8.950 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0012-z101707",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.089,
-        "delta_pct": 8.9
+        "ratio": 1.091,
+        "delta_pct": 9.1
       },
-      "band_lo_eur": 6987.0,
-      "band_hi_eur": 9453.0,
+      "band_lo_eur": 6974.25,
+      "band_hi_eur": 9435.75,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126000-0014": {
@@ -337,7 +351,7 @@
         "price_eur": 9050,
         "price_text": "9.050 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0014-z101704",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match"
@@ -346,13 +360,13 @@
       "band_hi_eur": null,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem preço de mercado WatchCharts"
     },
     "126000-0015": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 36 azul-mediterrâneo",
-      "market_eur": 7312,
+      "market_eur": 7301,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -363,24 +377,24 @@
         "price_eur": 8850,
         "price_text": "8.850 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-36-m126000-0015-plx501797",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.21,
-        "delta_pct": 21.0
+        "ratio": 1.212,
+        "delta_pct": 21.2
       },
-      "band_lo_eur": 6215.2,
-      "band_hi_eur": 8408.8,
+      "band_lo_eur": 6205.85,
+      "band_hi_eur": 8396.15,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "134300-0006": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 41 verde pistachio",
-      "market_eur": 10157,
+      "market_eur": 9919,
       "status": "validado",
       "confirmed_by": 3,
       "confirming": [
@@ -391,12 +405,12 @@
           "price_eur": 9600,
           "price_text": "9.600 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0006-z101708",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 0.945,
-          "delta_pct": -5.5
+          "ratio": 0.968,
+          "delta_pct": -3.2
         },
         {
           "seller": "Montredo",
@@ -405,12 +419,12 @@
           "price_eur": 9880,
           "price_text": "9.880 €",
           "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-pistachio-41mm-49544",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 0.973,
-          "delta_pct": -2.7
+          "ratio": 0.996,
+          "delta_pct": -0.4
         },
         {
           "seller": "HORANDO",
@@ -419,12 +433,12 @@
           "price_eur": 10240,
           "price_text": "10.240 €",
           "url": "https://www.horando.de/en/products/rolex-oyster-perpetual-41-1343000006",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.008,
-          "delta_pct": 0.8
+          "ratio": 1.032,
+          "delta_pct": 3.2
         }
       ],
       "cheapest_listing": {
@@ -434,24 +448,24 @@
         "price_eur": 9600,
         "price_text": "9.600 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0006-z101708",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 0.945,
-        "delta_pct": -5.5
+        "ratio": 0.968,
+        "delta_pct": -3.2
       },
-      "band_lo_eur": 8633.45,
-      "band_hi_eur": 11680.55,
+      "band_lo_eur": 8431.15,
+      "band_hi_eur": 11406.85,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "134300-0001": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 41 prateado",
-      "market_eur": 8710,
+      "market_eur": 8695,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -462,12 +476,12 @@
           "price_eur": 8900,
           "price_text": "8.900 €",
           "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-silver-41-60065",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.022,
-          "delta_pct": 2.2
+          "ratio": 1.024,
+          "delta_pct": 2.4
         },
         {
           "seller": "Uhrinstinkt",
@@ -476,12 +490,12 @@
           "price_eur": 9250,
           "price_text": "9.250 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0001-z101712",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.062,
-          "delta_pct": 6.2
+          "ratio": 1.064,
+          "delta_pct": 6.4
         }
       ],
       "cheapest_listing": {
@@ -495,20 +509,20 @@
         "condition": "Usado (Bom) · Com caixa e documentos originais",
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 0.917,
-        "delta_pct": -8.3
+        "ratio": 0.919,
+        "delta_pct": -8.1
       },
-      "band_lo_eur": 7403.5,
-      "band_hi_eur": 10016.5,
+      "band_lo_eur": 7390.75,
+      "band_hi_eur": 9999.25,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "134300-0004": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 41 verde",
-      "market_eur": 8933,
+      "market_eur": 9188,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -519,12 +533,12 @@
           "price_eur": 9600,
           "price_text": "9.600 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0004-z101711",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.075,
-          "delta_pct": 7.5
+          "ratio": 1.045,
+          "delta_pct": 4.5
         },
         {
           "seller": "Montredo",
@@ -533,12 +547,12 @@
           "price_eur": 9880,
           "price_text": "9.880 €",
           "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-green-41mm-49543",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.106,
-          "delta_pct": 10.6
+          "ratio": 1.075,
+          "delta_pct": 7.5
         }
       ],
       "cheapest_listing": {
@@ -548,26 +562,26 @@
         "price_eur": 9600,
         "price_text": "9.600 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0004-z101711",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.075,
-        "delta_pct": 7.5
+        "ratio": 1.045,
+        "delta_pct": 4.5
       },
-      "band_lo_eur": 7593.05,
-      "band_hi_eur": 10272.95,
+      "band_lo_eur": 7809.8,
+      "band_hi_eur": 10566.2,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "134300-0007": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 41 bege",
-      "market_eur": 9681,
+      "market_eur": 9664,
       "status": "validado",
-      "confirmed_by": 2,
+      "confirmed_by": 3,
       "confirming": [
         {
           "seller": "Uhrinstinkt",
@@ -576,12 +590,26 @@
           "price_eur": 9350,
           "price_text": "9.350 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0007-z101713",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 0.966,
-          "delta_pct": -3.4
+          "ratio": 0.968,
+          "delta_pct": -3.2
+        },
+        {
+          "seller": "Montredo",
+          "country": "DE",
+          "type": "dealer",
+          "price_eur": 9490,
+          "price_text": "9.490 €",
+          "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-beige-41mm-49545",
+          "seen": "2026-12-14",
+          "condition": "novo, nunca usado, caixa e papéis (conjunto completo)",
+          "bracelet": "Oyster",
+          "bracelet_match": "match",
+          "ratio": 0.982,
+          "delta_pct": -1.8
         },
         {
           "seller": "HORANDO",
@@ -590,12 +618,12 @@
           "price_eur": 10240,
           "price_text": "10.240 €",
           "url": "https://www.horando.de/en/products/rolex-oyster-perpetual-41-1343000007",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.058,
-          "delta_pct": 5.8
+          "ratio": 1.06,
+          "delta_pct": 6.0
         }
       ],
       "cheapest_listing": {
@@ -605,27 +633,41 @@
         "price_eur": 9350,
         "price_text": "9.350 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0007-z101713",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 0.966,
-        "delta_pct": -3.4
+        "ratio": 0.968,
+        "delta_pct": -3.2
       },
-      "band_lo_eur": 8228.85,
-      "band_hi_eur": 11133.15,
+      "band_lo_eur": 8214.4,
+      "band_hi_eur": 11113.6,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "134300-0008": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 41 preto",
-      "market_eur": 8863,
+      "market_eur": 8848,
       "status": "validado",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "confirming": [
+        {
+          "seller": "Montredo",
+          "country": "DE",
+          "type": "dealer",
+          "price_eur": 8990,
+          "price_text": "8.990 €",
+          "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-black-41mm-49541",
+          "seen": "2026-12-14",
+          "condition": "novo, nunca usado, caixa e papéis (conjunto completo)",
+          "bracelet": "Oyster",
+          "bracelet_match": "match",
+          "ratio": 1.016,
+          "delta_pct": 1.6
+        },
         {
           "seller": "Uhrinstinkt",
           "country": "DE",
@@ -633,12 +675,12 @@
           "price_eur": 9250,
           "price_text": "9.250 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0008-z101709",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.044,
-          "delta_pct": 4.4
+          "ratio": 1.045,
+          "delta_pct": 4.5
         }
       ],
       "cheapest_listing": {
@@ -652,22 +694,22 @@
         "condition": "Usado (Muito bom) · 2026 · Com caixa e documentos originais",
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 0.874,
-        "delta_pct": -12.6
+        "ratio": 0.876,
+        "delta_pct": -12.4
       },
-      "band_lo_eur": 7533.55,
-      "band_hi_eur": 10192.45,
+      "band_lo_eur": 7520.8,
+      "band_hi_eur": 10175.2,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "134300-0009": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 41 azul-mediterrâneo",
-      "market_eur": 8808,
+      "market_eur": 8792,
       "status": "validado",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "confirming": [
         {
           "seller": "Uhrinstinkt",
@@ -676,12 +718,26 @@
           "price_eur": 9250,
           "price_text": "9.250 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0009-z101710",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.05,
-          "delta_pct": 5.0
+          "ratio": 1.052,
+          "delta_pct": 5.2
+        },
+        {
+          "seller": "Montredo",
+          "country": "DE",
+          "type": "dealer",
+          "price_eur": 9490,
+          "price_text": "9.490 €",
+          "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-blue-41mm-2-49542",
+          "seen": "2026-12-14",
+          "condition": "novo, nunca usado, caixa e papéis (conjunto completo)",
+          "bracelet": "Oyster",
+          "bracelet_match": "match",
+          "ratio": 1.079,
+          "delta_pct": 7.9
         }
       ],
       "cheapest_listing": {
@@ -691,26 +747,26 @@
         "price_eur": 9250,
         "price_text": "9.250 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-41-m134300-0009-z101710",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.05,
-        "delta_pct": 5.0
+        "ratio": 1.052,
+        "delta_pct": 5.2
       },
-      "band_lo_eur": 7486.8,
-      "band_hi_eur": 10129.2,
+      "band_lo_eur": 7473.2,
+      "band_hi_eur": 10110.8,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "124300": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 41",
-      "market_eur": 8128,
+      "market_eur": 7862,
       "status": "validado",
-      "confirmed_by": 3,
+      "confirmed_by": 2,
       "confirming": [
         {
           "seller": "Kronos 360",
@@ -719,12 +775,12 @@
           "price_eur": 8640,
           "price_text": "8.640 €",
           "url": "https://www.kronos360.com/en/oyster-perpertual/58005-58005-rolex-oyster-perpetual-124300-124300-0003-864000-58005864000.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.063,
-          "delta_pct": 6.3
+          "ratio": 1.099,
+          "delta_pct": 9.9
         },
         {
           "seller": "Montredo",
@@ -733,26 +789,12 @@
           "price_eur": 8990,
           "price_text": "8.990 €",
           "url": "https://www.montredo.com/products/rolex-oyster-perpetual-automatic-silver-41mm-49540",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.106,
-          "delta_pct": 10.6
-        },
-        {
-          "seller": "Kronos 360",
-          "country": "FR",
-          "type": "dealer",
-          "price_eur": 9200,
-          "price_text": "9.200 €",
-          "url": "https://www.kronos360.com/en/oyster-perpertual/60522-124300-rolex-oyster-perpetual-124300-124300-41mm-124300-rolex-oyster-perpertual.html",
-          "seen": "2026-12-13",
-          "condition": null,
-          "bracelet": "Oyster",
-          "bracelet_match": "match",
-          "ratio": 1.132,
-          "delta_pct": 13.2
+          "ratio": 1.143,
+          "delta_pct": 14.3
         }
       ],
       "cheapest_listing": {
@@ -762,26 +804,26 @@
         "price_eur": 8640,
         "price_text": "8.640 €",
         "url": "https://www.kronos360.com/en/oyster-perpertual/58005-58005-rolex-oyster-perpetual-124300-124300-0003-864000-58005864000.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.063,
-        "delta_pct": 6.3
+        "ratio": 1.099,
+        "delta_pct": 9.9
       },
-      "band_lo_eur": 6908.8,
-      "band_hi_eur": 9347.2,
+      "band_lo_eur": 6682.7,
+      "band_hi_eur": 9041.3,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "277200-0006": {
       "brand": "Rolex",
       "model": "Oyster Perpetual 31 verde",
-      "market_eur": 7494,
+      "market_eur": 7508,
       "status": "validado",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "confirming": [
         {
           "seller": "Uhrinstinkt",
@@ -790,12 +832,26 @@
           "price_eur": 8150,
           "price_text": "8.150 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-31-m277200-0006-z100344",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.088,
-          "delta_pct": 8.8
+          "ratio": 1.086,
+          "delta_pct": 8.6
+        },
+        {
+          "seller": "Montredo",
+          "country": "DE",
+          "type": "dealer",
+          "price_eur": 8300,
+          "price_text": "8.300 €",
+          "url": "https://www.montredo.com/products/rolex-oyster-perpetual-green-31mm-49795",
+          "seen": "2026-12-14",
+          "condition": "novo, nunca usado, caixa e papéis (conjunto completo)",
+          "bracelet": "Oyster",
+          "bracelet_match": "match",
+          "ratio": 1.105,
+          "delta_pct": 10.5
         }
       ],
       "cheapest_listing": {
@@ -805,18 +861,18 @@
         "price_eur": 8150,
         "price_text": "8.150 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-31-m277200-0006-z100344",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.088,
-        "delta_pct": 8.8
+        "ratio": 1.086,
+        "delta_pct": 8.6
       },
-      "band_lo_eur": 6369.9,
-      "band_hi_eur": 8618.1,
+      "band_lo_eur": 6381.8,
+      "band_hi_eur": 8634.2,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "277200-0014": {
@@ -833,7 +889,7 @@
         "price_eur": 8350,
         "price_text": "8.350 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-31-m277200-0014-z101693",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match"
@@ -842,7 +898,7 @@
       "band_hi_eur": null,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem preço de mercado WatchCharts"
     },
     "277200-0016": {
@@ -853,14 +909,14 @@
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": {
-        "seller": "Torres Joalheiros",
-        "country": "PT",
-        "type": "AD",
-        "price_eur": 6250,
-        "price_text": "6250 €",
-        "url": "https://rolex.torres.pt/relogio/oyster-perpetual/m277200-0016",
-        "seen": "2026-12-13",
-        "condition": "novo, IVA incl., consultar disponibilidade",
+        "seller": "Montredo",
+        "country": "DE",
+        "type": "dealer",
+        "price_eur": 8250,
+        "price_text": "8.250 €",
+        "url": "https://www.montredo.com/products/rolex-oyster-perpetual-31-automatic-black-31-52885",
+        "seen": "2026-12-14",
+        "condition": "novo, nunca usado, caixa e papéis (conjunto completo)",
         "bracelet": "Oyster",
         "bracelet_match": "match"
       },
@@ -868,13 +924,13 @@
       "band_hi_eur": null,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem preço de mercado WatchCharts"
     },
     "126610LN": {
       "brand": "Rolex",
       "model": "Submariner Date",
-      "market_eur": 12391,
+      "market_eur": 12273,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -885,12 +941,12 @@
           "price_eur": 13750,
           "price_text": "13.750 €",
           "url": "https://www.montredo.com/products/rolex-submariner-automatic-black-41mm-5-45515",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.11,
-          "delta_pct": 11.0
+          "ratio": 1.12,
+          "delta_pct": 12.0
         },
         {
           "seller": "Uhrinstinkt",
@@ -899,12 +955,12 @@
           "price_eur": 13750,
           "price_text": "13.750 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-submariner-date-m126610ln-0001-z101799",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.11,
-          "delta_pct": 11.0
+          "ratio": 1.12,
+          "delta_pct": 12.0
         }
       ],
       "cheapest_listing": {
@@ -918,20 +974,20 @@
         "condition": "Usado (Bom) · Sem caixa e sem documentos originais",
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 0.845,
-        "delta_pct": -15.5
+        "ratio": 0.853,
+        "delta_pct": -14.7
       },
-      "band_lo_eur": 10532.35,
-      "band_hi_eur": 14249.65,
+      "band_lo_eur": 10432.05,
+      "band_hi_eur": 14113.95,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "124060": {
       "brand": "Rolex",
       "model": "Submariner sem data",
-      "market_eur": 11228,
+      "market_eur": 11119,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -942,12 +998,12 @@
           "price_eur": 12450,
           "price_text": "12.450 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-submariner-m124060-0001-z100037",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.109,
-          "delta_pct": 10.9
+          "ratio": 1.12,
+          "delta_pct": 12.0
         },
         {
           "seller": "Montredo",
@@ -956,12 +1012,12 @@
           "price_eur": 12500,
           "price_text": "12.500 €",
           "url": "https://www.montredo.com/products/rolex-submariner-automatic-black-41mm-6-45514",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.113,
-          "delta_pct": 11.3
+          "ratio": 1.124,
+          "delta_pct": 12.4
         }
       ],
       "cheapest_listing": {
@@ -971,24 +1027,24 @@
         "price_eur": 12450,
         "price_text": "12.450 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-submariner-m124060-0001-z100037",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.109,
-        "delta_pct": 10.9
+        "ratio": 1.12,
+        "delta_pct": 12.0
       },
-      "band_lo_eur": 9543.8,
-      "band_hi_eur": 12912.2,
+      "band_lo_eur": 9451.15,
+      "band_hi_eur": 12786.85,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126600": {
       "brand": "Rolex",
       "model": "Sea-Dweller",
-      "market_eur": 10911,
+      "market_eur": 10909,
       "status": "validado",
       "confirmed_by": 3,
       "confirming": [
@@ -999,7 +1055,7 @@
           "price_eur": 11000,
           "price_text": "11.000 €",
           "url": "https://www.kronos360.com/en/sea-dweller/61497-126600-rolex-sea-dweller-126600.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
@@ -1013,7 +1069,7 @@
           "price_eur": 11900,
           "price_text": "11.900 €",
           "url": "https://www.kronos360.com/en/sea-dweller/58236-126600-rolex-sea-dweller-126600-126600-126600rolex-sea-dweller.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
@@ -1027,7 +1083,7 @@
           "price_eur": 12500,
           "price_text": "12.500 €",
           "url": "https://www.kronos360.com/en/sea-dweller/51058-126600-rolex-sea-dweller-4000-126600-126600rolex-sea-dweller.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
@@ -1042,24 +1098,24 @@
         "price_eur": 11000,
         "price_text": "11.000 €",
         "url": "https://www.kronos360.com/en/sea-dweller/61497-126600-rolex-sea-dweller-126600.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
         "ratio": 1.008,
         "delta_pct": 0.8
       },
-      "band_lo_eur": 9274.35,
-      "band_hi_eur": 12547.65,
+      "band_lo_eur": 9272.65,
+      "band_hi_eur": 12545.35,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126710BLRO": {
       "brand": "Rolex",
       "model": "GMT-Master II Pepsi",
-      "market_eur": 20717,
+      "market_eur": 20588,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -1070,12 +1126,12 @@
           "price_eur": 22750,
           "price_text": "22.750 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-pepsi-m126710blro-0001-plx501795",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.098,
-          "delta_pct": 9.8
+          "ratio": 1.105,
+          "delta_pct": 10.5
         }
       ],
       "cheapest_listing": {
@@ -1085,24 +1141,24 @@
         "price_eur": 19500,
         "price_text": "19.500 €",
         "url": "https://www.kronos360.com/en/gmt-master-2/61837-126710blro-rolex-gmt-master-ii-126710blro-pepsi.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": "CPO; verificar condição/papéis",
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 0.941,
-        "delta_pct": -5.9
+        "ratio": 0.947,
+        "delta_pct": -5.3
       },
-      "band_lo_eur": 17609.45,
-      "band_hi_eur": 23824.55,
+      "band_lo_eur": 17499.8,
+      "band_hi_eur": 23676.2,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126710BLNR": {
       "brand": "Rolex",
       "model": "GMT-Master II Batman",
-      "market_eur": 15817,
+      "market_eur": 15613,
       "status": "validado",
       "confirmed_by": 5,
       "confirming": [
@@ -1117,8 +1173,8 @@
           "condition": "Usado (Bom) · 2019 · Com caixa original, sem documentos originais",
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 0.852,
-          "delta_pct": -14.8
+          "ratio": 0.863,
+          "delta_pct": -13.7
         },
         {
           "seller": "Particular",
@@ -1131,8 +1187,8 @@
           "condition": "Usado (Bom) · 2021 (Ano aproximado) · Sem caixa e sem documentos originais",
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 0.896,
-          "delta_pct": -10.4
+          "ratio": 0.908,
+          "delta_pct": -9.2
         },
         {
           "seller": "Kronos 360",
@@ -1141,12 +1197,12 @@
           "price_eur": 17300,
           "price_text": "17.300 €",
           "url": "https://www.kronos360.com/en/gmt-master-2/61212-126710blnr-rolex-gmt-master-ii-126710blnr-batgirl-2019.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.094,
-          "delta_pct": 9.4
+          "ratio": 1.108,
+          "delta_pct": 10.8
         },
         {
           "seller": "Montredo",
@@ -1155,12 +1211,12 @@
           "price_eur": 17690,
           "price_text": "17.690 €",
           "url": "https://www.montredo.com/products/rolex-gmt-master-ii-automatic-black-40mm-9-45524",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.118,
-          "delta_pct": 11.8
+          "ratio": 1.133,
+          "delta_pct": 13.3
         },
         {
           "seller": "Uhrinstinkt",
@@ -1169,12 +1225,12 @@
           "price_eur": 17950,
           "price_text": "17.950 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-batgirl-m126710blnr-0002-z101800",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.135,
-          "delta_pct": 13.5
+          "ratio": 1.15,
+          "delta_pct": 15.0
         }
       ],
       "cheapest_listing": {
@@ -1188,20 +1244,20 @@
         "condition": "Usado (Bom) · 2019 · Com caixa original, sem documentos originais",
         "bracelet": "Jubilee",
         "bracelet_match": "match",
-        "ratio": 0.852,
-        "delta_pct": -14.8
+        "ratio": 0.863,
+        "delta_pct": -13.7
       },
-      "band_lo_eur": 13444.45,
-      "band_hi_eur": 18189.55,
+      "band_lo_eur": 13271.05,
+      "band_hi_eur": 17954.95,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126710GRNR": {
       "brand": "Rolex",
       "model": "GMT-Master II Bruce Wayne",
-      "market_eur": 18681,
+      "market_eur": 18348,
       "status": "validado",
       "confirmed_by": 5,
       "confirming": [
@@ -1212,26 +1268,26 @@
           "price_eur": 18990,
           "price_text": "18.990 €",
           "url": "https://www.montredo.com/products/rolex-gmt-master-ii-automatic-black-40mm-6-45527",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.017,
-          "delta_pct": 1.7
+          "ratio": 1.035,
+          "delta_pct": 3.5
         },
         {
           "seller": "Uhrinstinkt",
           "country": "DE",
           "type": "dealer",
           "price_eur": 19400,
-          "price_text": "19.400,00 €",
+          "price_text": "19.400 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-bruce-wayne-m126710grnr-0003-plx501918",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": "CPO; verificar condição/papéis",
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.038,
-          "delta_pct": 3.8
+          "ratio": 1.057,
+          "delta_pct": 5.7
         },
         {
           "seller": "HORANDO",
@@ -1240,12 +1296,12 @@
           "price_eur": 19740,
           "price_text": "19.740 €",
           "url": "https://www.horando.de/en/products/rolex-gmt-master-ii-126710grnr0003",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.057,
-          "delta_pct": 5.7
+          "ratio": 1.076,
+          "delta_pct": 7.6
         },
         {
           "seller": "Uhrinstinkt",
@@ -1254,12 +1310,12 @@
           "price_eur": 19850,
           "price_text": "19.850 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-bruce-wayne-m126710grnr-0003-plx501909",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.063,
-          "delta_pct": 6.3
+          "ratio": 1.082,
+          "delta_pct": 8.2
         },
         {
           "seller": "Uhrinstinkt",
@@ -1268,12 +1324,12 @@
           "price_eur": 19950,
           "price_text": "19.950 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-bruce-wayne-m126710grnr-0003-z100293",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.068,
-          "delta_pct": 6.8
+          "ratio": 1.087,
+          "delta_pct": 8.7
         }
       ],
       "cheapest_listing": {
@@ -1283,24 +1339,24 @@
         "price_eur": 18250,
         "price_text": "18.250 €",
         "url": "https://www.montredo.com/products/rolex-gmt-master-ii-automatic-black-40mm-7-45526",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 0.977,
-        "delta_pct": -2.3
+        "ratio": 0.995,
+        "delta_pct": -0.5
       },
-      "band_lo_eur": 15878.85,
-      "band_hi_eur": 21483.15,
+      "band_lo_eur": 15595.8,
+      "band_hi_eur": 21100.2,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126720VTNR": {
       "brand": "Rolex",
       "model": "GMT-Master II Sprite",
-      "market_eur": 14759,
+      "market_eur": 14658,
       "status": "validado",
       "confirmed_by": 3,
       "confirming": [
@@ -1311,12 +1367,12 @@
           "price_eur": 15700,
           "price_text": "15.700 €",
           "url": "https://www.montredo.com/products/rolex-gmt-master-ii-automatic-black-40mm-10-45523",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.064,
-          "delta_pct": 6.4
+          "ratio": 1.071,
+          "delta_pct": 7.1
         },
         {
           "seller": "HORANDO",
@@ -1325,12 +1381,12 @@
           "price_eur": 15740,
           "price_text": "15.740 €",
           "url": "https://www.horando.de/en/products/rolex-gmt-master-ii-126720vtnr-20705",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.066,
-          "delta_pct": 6.6
+          "ratio": 1.074,
+          "delta_pct": 7.4
         },
         {
           "seller": "Uhrinstinkt",
@@ -1339,12 +1395,12 @@
           "price_eur": 15900,
           "price_text": "15.900 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-sprite-m126720vtnr-0001-z100017",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.077,
-          "delta_pct": 7.7
+          "ratio": 1.085,
+          "delta_pct": 8.5
         }
       ],
       "cheapest_listing": {
@@ -1354,24 +1410,24 @@
         "price_eur": 15700,
         "price_text": "15.700 €",
         "url": "https://www.montredo.com/products/rolex-gmt-master-ii-automatic-black-40mm-10-45523",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.064,
-        "delta_pct": 6.4
+        "ratio": 1.071,
+        "delta_pct": 7.1
       },
-      "band_lo_eur": 12545.15,
-      "band_hi_eur": 16972.85,
+      "band_lo_eur": 12459.3,
+      "band_hi_eur": 16856.7,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126711CHNR": {
       "brand": "Rolex",
       "model": "GMT-Master II Root Beer",
-      "market_eur": 17120,
+      "market_eur": 16853,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -1382,52 +1438,52 @@
         "price_eur": 19800,
         "price_text": "19.800 €",
         "url": "https://www.kronos360.com/en/gmt-master-2/61756-126711chnr-rolex-gmt-master-ii-126711chnr.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 1.157,
-        "delta_pct": 15.7
+        "ratio": 1.175,
+        "delta_pct": 17.5
       },
-      "band_lo_eur": 14552.0,
-      "band_hi_eur": 19688.0,
+      "band_lo_eur": 14325.05,
+      "band_hi_eur": 19380.95,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "126715CHNR": {
       "brand": "Rolex",
       "model": "GMT-Master II Root Beer Everose",
-      "market_eur": 35346,
+      "market_eur": 35250,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": {
-        "seller": "Uhrinstinkt",
+        "seller": "Montredo",
         "country": "DE",
         "type": "dealer",
-        "price_eur": 47000,
-        "price_text": "47.000 €",
-        "url": "https://www.uhrinstinkt.de/en/products/rolex-gmt-master-ii-root-beer-m126715chnr-0001-z100296",
-        "seen": "2026-12-13",
-        "condition": null,
+        "price_eur": 45900,
+        "price_text": "45.900 €",
+        "url": "https://www.montredo.com/products/rolex-gmt-master-ii-automatic-black-40mm-2-45532",
+        "seen": "2026-12-14",
+        "condition": "novo, nunca usado, caixa e papéis (conjunto completo)",
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.33,
-        "delta_pct": 33.0
+        "ratio": 1.302,
+        "delta_pct": 30.2
       },
-      "band_lo_eur": 30044.1,
-      "band_hi_eur": 40647.9,
+      "band_lo_eur": 29962.5,
+      "band_hi_eur": 40537.5,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "126713GRNR": {
       "brand": "Rolex",
       "model": "GMT-Master II Rolesor amarelo",
-      "market_eur": 19061,
+      "market_eur": 18912,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -1438,24 +1494,24 @@
         "price_eur": 20800,
         "price_text": "20.800 €",
         "url": "https://www.kronos360.com/en/gmt-master-2/61625-126713grnr-rolex-gmt-master-ii-zombie.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 1.091,
-        "delta_pct": 9.1
+        "ratio": 1.1,
+        "delta_pct": 10.0
       },
-      "band_lo_eur": 16201.85,
-      "band_hi_eur": 21920.15,
+      "band_lo_eur": 16075.2,
+      "band_hi_eur": 21748.8,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
     },
     "116710LN": {
       "brand": "Rolex",
       "model": "GMT-Master II 116710LN",
-      "market_eur": 11213,
+      "market_eur": 11151,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -1466,24 +1522,24 @@
         "price_eur": 11700,
         "price_text": "11.700 €",
         "url": "https://www.montredo.com/products/rolex-gmt-master-ii-automatic-black-40mm-15-49879",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 1.043,
-        "delta_pct": 4.3
+        "ratio": 1.049,
+        "delta_pct": 4.9
       },
-      "band_lo_eur": 9531.05,
-      "band_hi_eur": 12894.95,
+      "band_lo_eur": 9478.35,
+      "band_hi_eur": 12823.65,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
     },
     "116710BLNR": {
       "brand": "Rolex",
       "model": "GMT-Master II Batman 116710BLNR",
-      "market_eur": 12958,
+      "market_eur": 12948,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -1494,24 +1550,24 @@
         "price_eur": 14900,
         "price_text": "14.900 €",
         "url": "https://www.montredo.com/products/rolex-gmt-master-ii-automatic-black-40mm-12-49832",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 1.15,
-        "delta_pct": 15.0
+        "ratio": 1.151,
+        "delta_pct": 15.1
       },
-      "band_lo_eur": 11014.3,
-      "band_hi_eur": 14901.7,
+      "band_lo_eur": 11005.8,
+      "band_hi_eur": 14890.2,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
     },
     "224270": {
       "brand": "Rolex",
       "model": "Explorer 40",
-      "market_eur": 7984,
+      "market_eur": 7842,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -1522,24 +1578,24 @@
         "price_eur": 9500,
         "price_text": "9.500 €",
         "url": "https://www.kronos360.com/en/explorer/56634-224270-rolex-explorer-new-2023-224270-950000-224270950000.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.19,
-        "delta_pct": 19.0
+        "ratio": 1.211,
+        "delta_pct": 21.1
       },
-      "band_lo_eur": 6786.4,
-      "band_hi_eur": 9181.6,
+      "band_lo_eur": 6665.7,
+      "band_hi_eur": 9018.3,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "226570": {
       "brand": "Rolex",
       "model": "Explorer II",
-      "market_eur": 9820,
+      "market_eur": 9768,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -1550,12 +1606,12 @@
           "price_eur": 9800,
           "price_text": "9.800 €",
           "url": "https://www.kronos360.com/en/explorer-2/61243-226570-rolex-explorer-ii.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 0.998,
-          "delta_pct": -0.2
+          "ratio": 1.003,
+          "delta_pct": 0.3
         },
         {
           "seller": "Kronos 360",
@@ -1564,12 +1620,12 @@
           "price_eur": 10500,
           "price_text": "10.500 €",
           "url": "https://www.kronos360.com/en/explorer-2/60150-226570-rolex-explorer-ii-226570-226570rolex-explorer-ii.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.069,
-          "delta_pct": 6.9
+          "ratio": 1.075,
+          "delta_pct": 7.5
         }
       ],
       "cheapest_listing": {
@@ -1579,24 +1635,24 @@
         "price_eur": 9800,
         "price_text": "9.800 €",
         "url": "https://www.kronos360.com/en/explorer-2/61243-226570-rolex-explorer-ii.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 0.998,
-        "delta_pct": -0.2
+        "ratio": 1.003,
+        "delta_pct": 0.3
       },
-      "band_lo_eur": 8347.0,
-      "band_hi_eur": 11293.0,
+      "band_lo_eur": 8302.8,
+      "band_hi_eur": 11233.2,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126622": {
       "brand": "Rolex",
       "model": "Yacht-Master 40",
-      "market_eur": 12443,
+      "market_eur": 12486,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -1607,12 +1663,12 @@
           "price_eur": 12450,
           "price_text": "12.450 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-yacht-master-m126622-0001-plx501833",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.001,
-          "delta_pct": 0.1
+          "ratio": 0.997,
+          "delta_pct": -0.3
         }
       ],
       "cheapest_listing": {
@@ -1622,24 +1678,24 @@
         "price_eur": 12450,
         "price_text": "12.450 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-yacht-master-m126622-0001-plx501833",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.001,
-        "delta_pct": 0.1
+        "ratio": 0.997,
+        "delta_pct": -0.3
       },
-      "band_lo_eur": 10576.55,
-      "band_hi_eur": 14309.45,
+      "band_lo_eur": 10613.1,
+      "band_hi_eur": 14358.9,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126900": {
       "brand": "Rolex",
       "model": "Air-King",
-      "market_eur": 7606,
+      "market_eur": 7598,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -1650,12 +1706,12 @@
           "price_eur": 8500,
           "price_text": "8.500 €",
           "url": "https://www.kronos360.com/en/rolex-air-king/61589-126900-rolex-air-king-new.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.118,
-          "delta_pct": 11.8
+          "ratio": 1.119,
+          "delta_pct": 11.9
         },
         {
           "seller": "Kronos 360",
@@ -1664,12 +1720,12 @@
           "price_eur": 8500,
           "price_text": "8.500 €",
           "url": "https://www.kronos360.com/en/rolex-air-king/61795-126900-rolex-air-king.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.118,
-          "delta_pct": 11.8
+          "ratio": 1.119,
+          "delta_pct": 11.9
         }
       ],
       "cheapest_listing": {
@@ -1679,84 +1735,84 @@
         "price_eur": 8500,
         "price_text": "8.500 €",
         "url": "https://www.kronos360.com/en/rolex-air-king/61589-126900-rolex-air-king-new.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.118,
-        "delta_pct": 11.8
+        "ratio": 1.119,
+        "delta_pct": 11.9
       },
-      "band_lo_eur": 6465.1,
-      "band_hi_eur": 8746.9,
+      "band_lo_eur": 6458.3,
+      "band_hi_eur": 8737.7,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "116400GV-0001": {
       "brand": "Rolex",
       "model": "Milgauss 116400GV preto",
-      "market_eur": 9348,
+      "market_eur": 9255,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": null,
-      "band_lo_eur": 7945.8,
-      "band_hi_eur": 10750.2,
+      "band_lo_eur": 7866.75,
+      "band_hi_eur": 10643.25,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
     },
     "116400GV-0002": {
       "brand": "Rolex",
       "model": "Milgauss 116400GV Z-blue",
-      "market_eur": 12081,
+      "market_eur": 12256,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": null,
-      "band_lo_eur": 10268.85,
-      "band_hi_eur": 13893.15,
+      "band_lo_eur": 10417.6,
+      "band_hi_eur": 14094.4,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
     },
     "116400-0001": {
       "brand": "Rolex",
       "model": "Milgauss 116400 preto",
-      "market_eur": 8018,
+      "market_eur": 7995,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": null,
-      "band_lo_eur": 6815.3,
-      "band_hi_eur": 9220.7,
+      "band_lo_eur": 6795.75,
+      "band_hi_eur": 9194.25,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
     },
     "116400-0002": {
       "brand": "Rolex",
       "model": "Milgauss 116400 branco",
-      "market_eur": 8799,
+      "market_eur": 8897,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": null,
-      "band_lo_eur": 7479.15,
-      "band_hi_eur": 10118.85,
+      "band_lo_eur": 7562.45,
+      "band_hi_eur": 10231.55,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
     },
     "126500LN-0001": {
       "brand": "Rolex",
       "model": "Cosmograph Daytona (branco)",
-      "market_eur": 31831,
+      "market_eur": 31481,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -1767,12 +1823,12 @@
           "price_eur": 33490,
           "price_text": "33.490 €",
           "url": "https://www.montredo.com/products/rolex-cosmograph-daytona-automatic-white-40mm-49908",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.052,
-          "delta_pct": 5.2
+          "ratio": 1.064,
+          "delta_pct": 6.4
         },
         {
           "seller": "Uhrinstinkt",
@@ -1781,12 +1837,12 @@
           "price_eur": 33990,
           "price_text": "33.990 €",
           "url": "https://www.uhrinstinkt.de/en/products/rolex-cosmograph-daytona-panda-m126500ln-0001-z101801",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.068,
-          "delta_pct": 6.8
+          "ratio": 1.08,
+          "delta_pct": 8.0
         }
       ],
       "cheapest_listing": {
@@ -1796,24 +1852,24 @@
         "price_eur": 33490,
         "price_text": "33.490 €",
         "url": "https://www.montredo.com/products/rolex-cosmograph-daytona-automatic-white-40mm-49908",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match",
-        "ratio": 1.052,
-        "delta_pct": 5.2
+        "ratio": 1.064,
+        "delta_pct": 6.4
       },
-      "band_lo_eur": 27056.35,
-      "band_hi_eur": 36605.65,
+      "band_lo_eur": 26758.85,
+      "band_hi_eur": 36203.15,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "126234": {
       "brand": "Rolex",
       "model": "Datejust 36",
-      "market_eur": 11291,
+      "market_eur": 11246,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -1824,24 +1880,24 @@
         "price_eur": 9600,
         "price_text": "9.600 €",
         "url": "https://www.kronos360.com/en/datejust/56465-126234-rolex-datejust-126234-126234-960000-126234960000.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 0.85,
-        "delta_pct": -15.0
+        "ratio": 0.854,
+        "delta_pct": -14.6
       },
-      "band_lo_eur": 9597.35,
-      "band_hi_eur": 12984.65,
+      "band_lo_eur": 9559.1,
+      "band_hi_eur": 12932.9,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "126334": {
       "brand": "Rolex",
       "model": "Datejust 41",
-      "market_eur": 12996,
+      "market_eur": 12871,
       "status": "validado",
       "confirmed_by": 2,
       "confirming": [
@@ -1852,12 +1908,12 @@
           "price_eur": 13240,
           "price_text": "13.240 €",
           "url": "https://www.horando.de/en/products/rolex-datejust-41-1263340003",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.019,
-          "delta_pct": 1.9
+          "ratio": 1.029,
+          "delta_pct": 2.9
         },
         {
           "seller": "Watchfinder / BQ Watches",
@@ -1866,12 +1922,12 @@
           "price_eur": 14670,
           "price_text": "£12,250",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-41/126334/453530",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": "excellent, caixa e papéis, 2026, mostrador slate baton, Oyster",
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.129,
-          "delta_pct": 12.9
+          "ratio": 1.14,
+          "delta_pct": 14.0
         }
       ],
       "cheapest_listing": {
@@ -1881,24 +1937,24 @@
         "price_eur": 12990,
         "price_text": "12.990 €",
         "url": "https://www.kronos360.com/en/datejust/61797-126334-rolex-datejust-126334.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 1.0,
-        "delta_pct": -0.0
+        "ratio": 1.009,
+        "delta_pct": 0.9
       },
-      "band_lo_eur": 11046.6,
-      "band_hi_eur": 14945.4,
+      "band_lo_eur": 10940.35,
+      "band_hi_eur": 14801.65,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "278274": {
       "brand": "Rolex",
       "model": "Datejust 31",
-      "market_eur": 11281,
+      "market_eur": 11329,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -1909,12 +1965,12 @@
           "price_eur": 12754,
           "price_text": "£10,650",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-31/278274/448820",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": "unworn, caixa e papéis, 2026, roman azul, Jubilee",
           "bracelet": "Jubilee",
           "bracelet_match": "match",
-          "ratio": 1.131,
-          "delta_pct": 13.1
+          "ratio": 1.126,
+          "delta_pct": 12.6
         }
       ],
       "cheapest_listing": {
@@ -1924,24 +1980,24 @@
         "price_eur": 11500,
         "price_text": "11.500 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-datejust-31-278274-z100572",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 1.019,
-        "delta_pct": 1.9
+        "ratio": 1.015,
+        "delta_pct": 1.5
       },
-      "band_lo_eur": 9588.85,
-      "band_hi_eur": 12973.15,
+      "band_lo_eur": 9629.65,
+      "band_hi_eur": 13028.35,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "279174": {
       "brand": "Rolex",
       "model": "Lady-Datejust 28",
-      "market_eur": 9798,
+      "market_eur": 9926,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -1952,12 +2008,12 @@
           "price_eur": 9999,
           "price_text": "£8,350",
           "url": "https://www.watchfinder.co.uk/watches/rolex/datejust-lady-28/279174/434799",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": "very good, caixa e papéis, 2025, mostrador cinzento, Oyster",
           "bracelet": "Oyster",
           "bracelet_match": "match",
-          "ratio": 1.021,
-          "delta_pct": 2.1
+          "ratio": 1.007,
+          "delta_pct": 0.7
         }
       ],
       "cheapest_listing": {
@@ -1967,18 +2023,18 @@
         "price_eur": 7990,
         "price_text": "7.990 €",
         "url": "https://www.kronos360.com/en/datejust/60391-279174-rolex-datejust-lady-279174-279174rolex-datejust.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 0.815,
-        "delta_pct": -18.5
+        "ratio": 0.805,
+        "delta_pct": -19.5
       },
-      "band_lo_eur": 8328.3,
-      "band_hi_eur": 11267.7,
+      "band_lo_eur": 8437.1,
+      "band_hi_eur": 11414.9,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "276200-0008": {
@@ -1995,7 +2051,7 @@
         "price_eur": 8150,
         "price_text": "8.150 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-28-m276200-0008-z101685",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match"
@@ -2004,7 +2060,7 @@
       "band_hi_eur": null,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem preço de mercado WatchCharts"
     },
     "276200-0009": {
@@ -2021,7 +2077,7 @@
         "price_eur": 8150,
         "price_text": "8.150 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-28-m276200-0009-z101686",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match"
@@ -2030,7 +2086,7 @@
       "band_hi_eur": null,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem preço de mercado WatchCharts"
     },
     "276200-0010": {
@@ -2047,7 +2103,7 @@
         "price_eur": 8150,
         "price_text": "8.150 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-oyster-perpetual-28-m276200-0010-z100340",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": "Oyster",
         "bracelet_match": "match"
@@ -2056,13 +2112,13 @@
       "band_hi_eur": null,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem preço de mercado WatchCharts"
     },
     "228238": {
       "brand": "Rolex",
       "model": "Day-Date 40",
-      "market_eur": 47142,
+      "market_eur": 46435,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2073,24 +2129,24 @@
         "price_eur": 44500,
         "price_text": "44.500 €",
         "url": "https://www.uhrinstinkt.de/en/products/rolex-day-date-40-228238-z100968",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": "unknown",
-        "ratio": 0.944,
-        "delta_pct": -5.6
+        "ratio": 0.958,
+        "delta_pct": -4.2
       },
-      "band_lo_eur": 40070.7,
-      "band_hi_eur": 54213.3,
+      "band_lo_eur": 39469.75,
+      "band_hi_eur": 53400.25,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
-      "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
+      "as_of": "2026-12-14",
+      "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "310.30.42.50.01.001": {
       "brand": "Omega",
       "model": "Speedmaster Moonwatch Professional",
-      "market_eur": 5161,
+      "market_eur": 5105,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2101,24 +2157,24 @@
         "price_eur": 6250,
         "price_text": "6.250 €",
         "url": "https://www.montredo.com/products/omega-speedmaster-moonwatch-manual-winding-black-42mm-33916",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.211,
-        "delta_pct": 21.1
+        "ratio": 1.224,
+        "delta_pct": 22.4
       },
-      "band_lo_eur": 4386.85,
-      "band_hi_eur": 5935.15,
+      "band_lo_eur": 4339.25,
+      "band_hi_eur": 5870.75,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "310.30.42.50.01.002": {
       "brand": "Omega",
       "model": "Speedmaster Moonwatch Professional (safira)",
-      "market_eur": 5966,
+      "market_eur": 5984,
       "status": "validado",
       "confirmed_by": 8,
       "confirming": [
@@ -2133,8 +2189,8 @@
           "condition": "Usado (Muito bom) · Sem caixa e sem documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.885,
-          "delta_pct": -11.5
+          "ratio": 0.883,
+          "delta_pct": -11.7
         },
         {
           "seller": "Particular",
@@ -2147,8 +2203,8 @@
           "condition": "Usado (Muito bom) · 2021 · Com caixa e documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.929,
-          "delta_pct": -7.1
+          "ratio": 0.926,
+          "delta_pct": -7.4
         },
         {
           "seller": "Uhrencenter Berlin",
@@ -2161,8 +2217,8 @@
           "condition": "Usado (Muito bom) · 2022 · Sem caixa e sem documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.939,
-          "delta_pct": -6.1
+          "ratio": 0.936,
+          "delta_pct": -6.4
         },
         {
           "seller": "Particular",
@@ -2175,8 +2231,8 @@
           "condition": "Usado (Muito bom) · 2023 · Com caixa e documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.943,
-          "delta_pct": -5.7
+          "ratio": 0.94,
+          "delta_pct": -6.0
         },
         {
           "seller": "Particular",
@@ -2189,8 +2245,8 @@
           "condition": "Usado (Muito bom) · 2023 · Com caixa e documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.955,
-          "delta_pct": -4.5
+          "ratio": 0.953,
+          "delta_pct": -4.7
         },
         {
           "seller": "Komehyo Co.,Ltd.",
@@ -2203,8 +2259,8 @@
           "condition": "Usado (Bom) · Com caixa e documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.959,
-          "delta_pct": -4.1
+          "ratio": 0.956,
+          "delta_pct": -4.4
         },
         {
           "seller": "Gallery Rare",
@@ -2217,8 +2273,8 @@
           "condition": "Usado (Bom) · Sem caixa e sem documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.96,
-          "delta_pct": -4.0
+          "ratio": 0.957,
+          "delta_pct": -4.3
         },
         {
           "seller": "Particular",
@@ -2231,8 +2287,8 @@
           "condition": "Usado (Muito bom) · 2021 · Com caixa e documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.969,
-          "delta_pct": -3.1
+          "ratio": 0.966,
+          "delta_pct": -3.4
         }
       ],
       "cheapest_listing": {
@@ -2246,20 +2302,20 @@
         "condition": "Usado (Muito bom) · Sem caixa e sem documentos originais",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 0.885,
-        "delta_pct": -11.5
+        "ratio": 0.883,
+        "delta_pct": -11.7
       },
-      "band_lo_eur": 5071.1,
-      "band_hi_eur": 6860.9,
+      "band_lo_eur": 5086.4,
+      "band_hi_eur": 6881.6,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "310.30.42.50.04.001": {
       "brand": "Omega",
       "model": "Speedmaster Moonwatch Professional branco",
-      "market_eur": 6836,
+      "market_eur": 6908,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -2270,12 +2326,12 @@
           "price_eur": 7700,
           "price_text": "7.700 €",
           "url": "https://www.uhrinstinkt.de/en/products/omega-speedmaster-moonwatch-professional-co-axial-master-chronometer-chronograph-42-mm-white-310-30-42-50-04-001",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.126,
-          "delta_pct": 12.6
+          "ratio": 1.115,
+          "delta_pct": 11.5
         }
       ],
       "cheapest_listing": {
@@ -2285,39 +2341,39 @@
         "price_eur": 7700,
         "price_text": "7.700 €",
         "url": "https://www.uhrinstinkt.de/en/products/omega-speedmaster-moonwatch-professional-co-axial-master-chronometer-chronograph-42-mm-white-310-30-42-50-04-001",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.126,
-        "delta_pct": 12.6
+        "ratio": 1.115,
+        "delta_pct": 11.5
       },
-      "band_lo_eur": 5810.6,
-      "band_hi_eur": 7861.4,
+      "band_lo_eur": 5871.8,
+      "band_hi_eur": 7944.2,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "310.60.42.50.02.001": {
       "brand": "Omega",
       "model": "Speedmaster Moonwatch Professional Canopus Gold",
-      "market_eur": 26342,
+      "market_eur": 27404,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": null,
-      "band_lo_eur": 22390.7,
-      "band_hi_eur": 30293.3,
+      "band_lo_eur": 23293.4,
+      "band_hi_eur": 31514.6,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
     },
     "332.10.41.51.03.001": {
       "brand": "Omega",
       "model": "Speedmaster '57 azul",
-      "market_eur": 6256,
+      "market_eur": 6353,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2328,24 +2384,24 @@
         "price_eur": 7930,
         "price_text": "7.930 €",
         "url": "https://www.uhrinstinkt.de/en/products/omega-speedmaster-57-332-10-41-51-03-001",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.268,
-        "delta_pct": 26.8
+        "ratio": 1.248,
+        "delta_pct": 24.8
       },
-      "band_lo_eur": 5317.6,
-      "band_hi_eur": 7194.4,
+      "band_lo_eur": 5400.05,
+      "band_hi_eur": 7305.95,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "311.92.44.51.01.007": {
       "brand": "Omega",
       "model": "Speedmaster Dark Side of the Moon",
-      "market_eur": 6568,
+      "market_eur": 6643,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2356,41 +2412,41 @@
         "price_eur": 11400,
         "price_text": "11.400 €",
         "url": "https://www.uhrinstinkt.de/en/products/omega-speedmaster-moonwatch-dark-side-of-the-moon-311-92-44-51-01-007",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.736,
-        "delta_pct": 73.6
+        "ratio": 1.716,
+        "delta_pct": 71.6
       },
-      "band_lo_eur": 5582.8,
-      "band_hi_eur": 7553.2,
+      "band_lo_eur": 5646.55,
+      "band_hi_eur": 7639.45,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "324.30.38.50.01.001": {
       "brand": "Omega",
       "model": "Speedmaster 38",
-      "market_eur": 3782,
+      "market_eur": 3715,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": null,
-      "band_lo_eur": 3214.7,
-      "band_hi_eur": 4349.3,
+      "band_lo_eur": 3157.75,
+      "band_hi_eur": 4272.25,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
     },
     "3510.50": {
       "brand": "Omega",
       "model": "Speedmaster Reduced",
-      "market_eur": 2727,
+      "market_eur": 2793,
       "status": "validado",
-      "confirmed_by": 2,
+      "confirmed_by": 4,
       "confirming": [
         {
           "seller": "Montredo",
@@ -2399,12 +2455,12 @@
           "price_eur": 3120,
           "price_text": "3.120 €",
           "url": "https://www.montredo.com/products/omega-speedmaster-automatic-black-39-71781",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.144,
-          "delta_pct": 14.4
+          "ratio": 1.117,
+          "delta_pct": 11.7
         },
         {
           "seller": "Montredo",
@@ -2413,12 +2469,40 @@
           "price_eur": 3130,
           "price_text": "3.130 €",
           "url": "https://www.montredo.com/products/omega-speedmaster-automatic-black-39-70081",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.148,
-          "delta_pct": 14.8
+          "ratio": 1.121,
+          "delta_pct": 12.1
+        },
+        {
+          "seller": "Montredo",
+          "country": "DE",
+          "type": "dealer",
+          "price_eur": 3200,
+          "price_text": "3.200 €",
+          "url": "https://www.montredo.com/products/omega-speedmaster-automatic-black-39mm-49884",
+          "seen": "2026-12-14",
+          "condition": null,
+          "bracelet": null,
+          "bracelet_match": null,
+          "ratio": 1.146,
+          "delta_pct": 14.6
+        },
+        {
+          "seller": "Montredo",
+          "country": "DE",
+          "type": "dealer",
+          "price_eur": 3210,
+          "price_text": "3.210 €",
+          "url": "https://www.montredo.com/products/omega-speedmaster-automatic-black-39-70308",
+          "seen": "2026-12-14",
+          "condition": null,
+          "bracelet": null,
+          "bracelet_match": null,
+          "ratio": 1.149,
+          "delta_pct": 14.9
         }
       ],
       "cheapest_listing": {
@@ -2428,24 +2512,24 @@
         "price_eur": 3120,
         "price_text": "3.120 €",
         "url": "https://www.montredo.com/products/omega-speedmaster-automatic-black-39-71781",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.144,
-        "delta_pct": 14.4
+        "ratio": 1.117,
+        "delta_pct": 11.7
       },
-      "band_lo_eur": 2317.95,
-      "band_hi_eur": 3136.05,
+      "band_lo_eur": 2374.05,
+      "band_hi_eur": 3211.95,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "210.30.42.20.01.001": {
       "brand": "Omega",
       "model": "Seamaster Diver 300M",
-      "market_eur": 3955,
+      "market_eur": 4031,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -2456,12 +2540,12 @@
           "price_eur": 4500,
           "price_text": "4.500 €",
           "url": "https://www.kronos360.com/en/omega-seamaster/60201-21030422001001-omega-seamaster-21030422-21030422-21030422omega-seamaster.html",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.138,
-          "delta_pct": 13.8
+          "ratio": 1.116,
+          "delta_pct": 11.6
         }
       ],
       "cheapest_listing": {
@@ -2471,24 +2555,24 @@
         "price_eur": 4500,
         "price_text": "4.500 €",
         "url": "https://www.kronos360.com/en/omega-seamaster/60201-21030422001001-omega-seamaster-21030422-21030422-21030422omega-seamaster.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.138,
-        "delta_pct": 13.8
+        "ratio": 1.116,
+        "delta_pct": 11.6
       },
-      "band_lo_eur": 3361.75,
-      "band_hi_eur": 4548.25,
+      "band_lo_eur": 3426.35,
+      "band_hi_eur": 4635.65,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "215.30.44.21.01.001": {
       "brand": "Omega",
       "model": "Seamaster Planet Ocean 600M 43,5 mm",
-      "market_eur": 3752,
+      "market_eur": 3723,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -2499,12 +2583,12 @@
           "price_eur": 4140,
           "price_text": "4.140 €",
           "url": "https://www.montredo.com/products/omega-seamaster-automatic-black-44-70073",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.103,
-          "delta_pct": 10.3
+          "ratio": 1.112,
+          "delta_pct": 11.2
         }
       ],
       "cheapest_listing": {
@@ -2514,24 +2598,24 @@
         "price_eur": 4140,
         "price_text": "4.140 €",
         "url": "https://www.montredo.com/products/omega-seamaster-automatic-black-44-70073",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.103,
-        "delta_pct": 10.3
+        "ratio": 1.112,
+        "delta_pct": 11.2
       },
-      "band_lo_eur": 3189.2,
-      "band_hi_eur": 4314.8,
+      "band_lo_eur": 3164.55,
+      "band_hi_eur": 4281.45,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "220.10.41.21.01.001": {
       "brand": "Omega",
       "model": "Aqua Terra 150M 41 mm",
-      "market_eur": 3605,
+      "market_eur": 3659,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2542,18 +2626,18 @@
         "price_eur": 5780,
         "price_text": "5.780 €",
         "url": "https://www.uhrinstinkt.de/en/products/omega-seamaster-aqua-terra-150m-co-axial-master-chronometer-41mm-220-10-41-21-01-001",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.603,
-        "delta_pct": 60.3
+        "ratio": 1.58,
+        "delta_pct": 58.0
       },
-      "band_lo_eur": 3064.25,
-      "band_hi_eur": 4145.75,
+      "band_lo_eur": 3110.15,
+      "band_hi_eur": 4207.85,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "220.10.34.20.01.001": {
@@ -2570,7 +2654,7 @@
         "price_eur": 5800,
         "price_text": "5.800 €",
         "url": "https://www.horando.de/en/products/omega-seamaster-aqua-terra-150-m-22010342001001",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null
@@ -2579,28 +2663,28 @@
       "band_hi_eur": null,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem preço de mercado WatchCharts"
     },
     "131.10.29.20.55.001": {
       "brand": "Omega",
       "model": "Constellation 29 mm",
-      "market_eur": 3683,
+      "market_eur": 3774,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
       "cheapest_listing": null,
-      "band_lo_eur": 3130.55,
-      "band_hi_eur": 4235.45,
+      "band_lo_eur": 3207.9,
+      "band_hi_eur": 4340.1,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem anúncios exactos com preço visível nos últimos 14 dias"
     },
     "WSSA0018": {
       "brand": "Cartier",
       "model": "Santos de Cartier grande",
-      "market_eur": 6450,
+      "market_eur": 6416,
       "status": "validado",
       "confirmed_by": 8,
       "confirming": [
@@ -2615,8 +2699,8 @@
           "condition": "Usado (Bom) · 2020 (Ano aproximado) · Com caixa original, sem documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.891,
-          "delta_pct": -10.9
+          "ratio": 0.896,
+          "delta_pct": -10.4
         },
         {
           "seller": "Particular",
@@ -2629,8 +2713,8 @@
           "condition": "Usado (Bom) · 2023 · Sem caixa e sem documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.951,
-          "delta_pct": -4.9
+          "ratio": 0.956,
+          "delta_pct": -4.4
         },
         {
           "seller": "Particular",
@@ -2643,8 +2727,8 @@
           "condition": "Usado (Bom) · 2022 · Com caixa e documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.959,
-          "delta_pct": -4.1
+          "ratio": 0.964,
+          "delta_pct": -3.6
         },
         {
           "seller": "OKURA CO.,LTD",
@@ -2657,8 +2741,8 @@
           "condition": "Usado (Muito bom) · Sem caixa e sem documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.969,
-          "delta_pct": -3.1
+          "ratio": 0.975,
+          "delta_pct": -2.5
         },
         {
           "seller": "Particular",
@@ -2671,8 +2755,8 @@
           "condition": "Usado (Muito bom) · 2023 · Com caixa e documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.974,
-          "delta_pct": -2.6
+          "ratio": 0.979,
+          "delta_pct": -2.1
         },
         {
           "seller": "CLEOPATRA WATCHES & JEWELLERY L.L.C",
@@ -2685,8 +2769,8 @@
           "condition": "Usado (Muito bom) · Sem caixa e sem documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 0.979,
-          "delta_pct": -2.1
+          "ratio": 0.984,
+          "delta_pct": -1.6
         },
         {
           "seller": "Particular",
@@ -2699,8 +2783,8 @@
           "condition": "Usado (Bom) · 2021 · Com caixa e documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.0,
-          "delta_pct": 0.0
+          "ratio": 1.005,
+          "delta_pct": 0.5
         },
         {
           "seller": "VC Watches",
@@ -2713,8 +2797,8 @@
           "condition": "Usado (Muito bom) · 2020 (Ano aproximado) · Sem caixa e sem documentos originais",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.003,
-          "delta_pct": 0.3
+          "ratio": 1.008,
+          "delta_pct": 0.8
         }
       ],
       "cheapest_listing": {
@@ -2728,20 +2812,20 @@
         "condition": "Usado (Bom) · 2020 (Ano aproximado) · Com caixa original, sem documentos originais",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 0.891,
-        "delta_pct": -10.9
+        "ratio": 0.896,
+        "delta_pct": -10.4
       },
-      "band_lo_eur": 5482.5,
-      "band_hi_eur": 7417.5,
+      "band_lo_eur": 5453.6,
+      "band_hi_eur": 7378.4,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "WSSA0029": {
       "brand": "Cartier",
       "model": "Santos de Cartier médio",
-      "market_eur": 6242,
+      "market_eur": 6483,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2752,42 +2836,27 @@
         "price_eur": 8150,
         "price_text": "8.150 €",
         "url": "https://www.horando.de/en/products/cartier-santos-de-cartier-wssa0029",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.306,
-        "delta_pct": 30.6
+        "ratio": 1.257,
+        "delta_pct": 25.7
       },
-      "band_lo_eur": 5305.7,
-      "band_hi_eur": 7178.3,
+      "band_lo_eur": 5510.55,
+      "band_hi_eur": 7455.45,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "WSSA0082": {
       "brand": "Cartier",
       "model": "Santos de Cartier pequeno",
-      "market_eur": 5384,
-      "status": "validado",
-      "confirmed_by": 1,
-      "confirming": [
-        {
-          "seller": "Montredo",
-          "country": "DE",
-          "type": "dealer",
-          "price_eur": 6180,
-          "price_text": "6.180 €",
-          "url": "https://www.montredo.com/products/cartier-santos-quartz-silver-34-5-x-27mm-3-49818",
-          "seen": "2026-12-13",
-          "condition": null,
-          "bracelet": null,
-          "bracelet_match": null,
-          "ratio": 1.148,
-          "delta_pct": 14.8
-        }
-      ],
+      "market_eur": 5327,
+      "status": "não validado",
+      "confirmed_by": 0,
+      "confirming": [],
       "cheapest_listing": {
         "seller": "Montredo",
         "country": "DE",
@@ -2795,27 +2864,42 @@
         "price_eur": 6180,
         "price_text": "6.180 €",
         "url": "https://www.montredo.com/products/cartier-santos-quartz-silver-34-5-x-27mm-3-49818",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.148,
-        "delta_pct": 14.8
+        "ratio": 1.16,
+        "delta_pct": 16.0
       },
-      "band_lo_eur": 4576.4,
-      "band_hi_eur": 6191.6,
+      "band_lo_eur": 4527.95,
+      "band_hi_eur": 6126.05,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
-      "unvalidated_reason": null
+      "as_of": "2026-12-14",
+      "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "WSSA0032": {
       "brand": "Cartier",
       "model": "Santos-Dumont extra-grande",
-      "market_eur": 5238,
-      "status": "não validado",
-      "confirmed_by": 0,
-      "confirming": [],
+      "market_eur": 5480,
+      "status": "validado",
+      "confirmed_by": 1,
+      "confirming": [
+        {
+          "seller": "Kronos 360",
+          "country": "FR",
+          "type": "dealer",
+          "price_eur": 6250,
+          "price_text": "6.250 €",
+          "url": "https://www.kronos360.com/en/cartier-santos/61386-wssa0032-cartier-santos-dumont.html",
+          "seen": "2026-12-14",
+          "condition": null,
+          "bracelet": null,
+          "bracelet_match": null,
+          "ratio": 1.141,
+          "delta_pct": 14.1
+        }
+      ],
       "cheapest_listing": {
         "seller": "Kronos 360",
         "country": "FR",
@@ -2823,24 +2907,24 @@
         "price_eur": 6250,
         "price_text": "6.250 €",
         "url": "https://www.kronos360.com/en/cartier-santos/61386-wssa0032-cartier-santos-dumont.html",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.193,
-        "delta_pct": 19.3
+        "ratio": 1.141,
+        "delta_pct": 14.1
       },
-      "band_lo_eur": 4452.3,
-      "band_hi_eur": 6023.7,
+      "band_lo_eur": 4658.0,
+      "band_hi_eur": 6302.0,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
-      "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
+      "as_of": "2026-12-14",
+      "unvalidated_reason": null
     },
     "WSTA0108": {
       "brand": "Cartier",
       "model": "Tank Must grande",
-      "market_eur": 3312,
+      "market_eur": 3358,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2851,24 +2935,24 @@
         "price_eur": 3925,
         "price_text": "3.925 €",
         "url": "https://www.horando.de/en/products/cartier-tank-must-wsta0108",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.185,
-        "delta_pct": 18.5
+        "ratio": 1.169,
+        "delta_pct": 16.9
       },
-      "band_lo_eur": 2815.2,
-      "band_hi_eur": 3808.8,
+      "band_lo_eur": 2854.3,
+      "band_hi_eur": 3861.7,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "WSTA0042": {
       "brand": "Cartier",
       "model": "Tank Must pequeno",
-      "market_eur": 2624,
+      "market_eur": 2590,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2883,20 +2967,20 @@
         "condition": "novo, IVA incl., consultar disponibilidade",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.448,
-        "delta_pct": 44.8
+        "ratio": 1.467,
+        "delta_pct": 46.7
       },
-      "band_lo_eur": 2230.4,
-      "band_hi_eur": 3017.6,
+      "band_lo_eur": 2201.5,
+      "band_hi_eur": 2978.5,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio de dealer/mercado com pulseira confirmada nos últimos 14 dias"
     },
     "WGTA0342": {
       "brand": "Cartier",
       "model": "Tank Louis Cartier pequeno",
-      "market_eur": 7666,
+      "market_eur": 8381,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2907,24 +2991,24 @@
         "price_eur": 10970,
         "price_text": "10.970 €",
         "url": "https://www.montredo.com/products/cartier-tank-louis-quartz-silver-29-5-x-22mm-49928",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.431,
-        "delta_pct": 43.1
+        "ratio": 1.309,
+        "delta_pct": 30.9
       },
-      "band_lo_eur": 6516.1,
-      "band_hi_eur": 8815.9,
+      "band_lo_eur": 7123.85,
+      "band_hi_eur": 9638.15,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "WSTA0129": {
       "brand": "Cartier",
       "model": "Tank Française pequeno",
-      "market_eur": 3298,
+      "market_eur": 3445,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2935,24 +3019,24 @@
         "price_eur": 4270,
         "price_text": "4.270 €",
         "url": "https://www.montredo.com/products/cartier-tank-francaise-quartz-silver-25-7-x-21-2mm-49933",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": "novo e por usar, caixa e papéis, 2026",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.295,
-        "delta_pct": 29.5
+        "ratio": 1.239,
+        "delta_pct": 23.9
       },
-      "band_lo_eur": 2803.3,
-      "band_hi_eur": 3792.7,
+      "band_lo_eur": 2928.25,
+      "band_hi_eur": 3961.75,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "WSBB0062": {
       "brand": "Cartier",
       "model": "Ballon Bleu 33 mm",
-      "market_eur": 4702,
+      "market_eur": 4722,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -2963,24 +3047,24 @@
         "price_eur": 5928,
         "price_text": "£4,950",
         "url": "https://www.watchfinder.co.uk/watches/cartier/ballon-bleu/wsbb0062/431775",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": "very good, caixa e papéis, 2022, garantia oficial Cartier Pre-Owned",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.261,
-        "delta_pct": 26.1
+        "ratio": 1.255,
+        "delta_pct": 25.5
       },
-      "band_lo_eur": 3996.7,
-      "band_hi_eur": 5407.3,
+      "band_lo_eur": 4013.7,
+      "band_hi_eur": 5430.3,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "WSPN0013": {
       "brand": "Cartier",
       "model": "Panthère de Cartier pequeno",
-      "market_eur": 4717,
+      "market_eur": 4619,
       "status": "validado",
       "confirmed_by": 3,
       "confirming": [
@@ -2991,12 +3075,12 @@
           "price_eur": 4900,
           "price_text": "4.900 €",
           "url": "https://www.montredo.com/products/cartier-panth-re-quartz-silver-30mm-59063",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": "novo e por usar, caixa e papéis, 2026",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.039,
-          "delta_pct": 3.9
+          "ratio": 1.061,
+          "delta_pct": 6.1
         },
         {
           "seller": "HORANDO",
@@ -3005,12 +3089,12 @@
           "price_eur": 5100,
           "price_text": "5.100 €",
           "url": "https://www.horando.de/en/products/cartier-panthere-de-cartier-wspn0013",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.081,
-          "delta_pct": 8.1
+          "ratio": 1.104,
+          "delta_pct": 10.4
         },
         {
           "seller": "Montredo",
@@ -3019,12 +3103,12 @@
           "price_eur": 5160,
           "price_text": "5.160 €",
           "url": "https://www.montredo.com/products/cartier-panthere-quartz-silver-30mm-2-49668",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": null,
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.094,
-          "delta_pct": 9.4
+          "ratio": 1.117,
+          "delta_pct": 11.7
         }
       ],
       "cheapest_listing": {
@@ -3034,24 +3118,24 @@
         "price_eur": 4900,
         "price_text": "4.900 €",
         "url": "https://www.montredo.com/products/cartier-panth-re-quartz-silver-30mm-59063",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": "novo e por usar, caixa e papéis, 2026",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.039,
-        "delta_pct": 3.9
+        "ratio": 1.061,
+        "delta_pct": 6.1
       },
-      "band_lo_eur": 4009.45,
-      "band_hi_eur": 5424.55,
+      "band_lo_eur": 3926.15,
+      "band_hi_eur": 5311.85,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "PAM01314": {
       "brand": "Panerai",
       "model": "Luminor Marina 44 mm",
-      "market_eur": 4713,
+      "market_eur": 4867,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -3062,24 +3146,24 @@
         "price_eur": 7620,
         "price_text": "7.620 €",
         "url": "https://www.montredo.com/products/panerai-luminor-automatic-white-44mm-38344",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": "novo e por usar, caixa e papéis, 2026, pulseira de pele cinzenta",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.617,
-        "delta_pct": 61.7
+        "ratio": 1.566,
+        "delta_pct": 56.6
       },
-      "band_lo_eur": 4006.05,
-      "band_hi_eur": 5419.95,
+      "band_lo_eur": 4136.95,
+      "band_hi_eur": 5597.05,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "PAM00683": {
       "brand": "Panerai",
       "model": "Submersible 42 mm",
-      "market_eur": 5634,
+      "market_eur": 5765,
       "status": "não validado",
       "confirmed_by": 0,
       "confirming": [],
@@ -3087,27 +3171,27 @@
         "seller": "Watchfinder / Mark Worthington Jewellers",
         "country": "GB",
         "type": "marketplace",
-        "price_eur": 8037,
+        "price_eur": 8017,
         "price_text": "£6,695",
         "url": "https://www.watchfinder.co.uk/watches/panerai/submersible/pam00683/407836",
-        "seen": "2026-12-07",
+        "seen": "2026-12-14",
         "condition": "excellent, caixa e papéis, 2019, pulseira de borracha",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.427,
-        "delta_pct": 42.7
+        "ratio": 1.391,
+        "delta_pct": 39.1
       },
-      "band_lo_eur": 4788.9,
-      "band_hi_eur": 6479.1,
+      "band_lo_eur": 4900.25,
+      "band_hi_eur": 6629.75,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "nenhum anúncio exacto confirma o mercado no intervalo ±15 %"
     },
     "PAM01123": {
       "brand": "Panerai",
       "model": "Luminor Due 38 mm",
-      "market_eur": 4756,
+      "market_eur": 4853,
       "status": "validado",
       "confirmed_by": 1,
       "confirming": [
@@ -3118,12 +3202,12 @@
           "price_eur": 5329,
           "price_text": "£4,450",
           "url": "https://www.watchfinder.co.uk/watches/panerai/luminor-due/pam01123/456976",
-          "seen": "2026-12-13",
+          "seen": "2026-12-14",
           "condition": "excellent, papéis sim, caixa não, 2022, mostrador azul, bracelete de aço",
           "bracelet": null,
           "bracelet_match": null,
-          "ratio": 1.12,
-          "delta_pct": 12.0
+          "ratio": 1.098,
+          "delta_pct": 9.8
         }
       ],
       "cheapest_listing": {
@@ -3133,18 +3217,18 @@
         "price_eur": 5329,
         "price_text": "£4,450",
         "url": "https://www.watchfinder.co.uk/watches/panerai/luminor-due/pam01123/456976",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": "excellent, papéis sim, caixa não, 2022, mostrador azul, bracelete de aço",
         "bracelet": null,
         "bracelet_match": null,
-        "ratio": 1.12,
-        "delta_pct": 12.0
+        "ratio": 1.098,
+        "delta_pct": 9.8
       },
-      "band_lo_eur": 4042.6,
-      "band_hi_eur": 5469.4,
+      "band_lo_eur": 4125.05,
+      "band_hi_eur": 5580.95,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": null
     },
     "PAM00753": {
@@ -3161,7 +3245,7 @@
         "price_eur": 4320,
         "price_text": "4.320 €",
         "url": "https://www.montredo.com/products/panerai-radiomir-manual-winding-black-45-57118",
-        "seen": "2026-12-13",
+        "seen": "2026-12-14",
         "condition": null,
         "bracelet": null,
         "bracelet_match": null
@@ -3170,7 +3254,7 @@
       "band_hi_eur": null,
       "tolerance": 0.15,
       "comparable": "preço do anúncio em EUR (preço UE, ou câmbio do preço pedido extra-UE; sem custo de importação)",
-      "as_of": "2026-12-13",
+      "as_of": "2026-12-14",
       "unvalidated_reason": "sem preço de mercado WatchCharts"
     }
   },

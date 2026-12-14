@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-14",
   "timezone": "Europe/Lisbon",
   "note": "Imagens dos titulares carregadas directamente dos sites das revistas; não são alojadas no Radar.",
   "images": [
@@ -146,6 +146,70 @@
       "source_image": "https://revolutionwatch.com/wp-content/uploads/2026/11/01-Voxel-Meridion.jpg",
       "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
       "as_of": "2026-11-30"
+    },
+    {
+      "title": "The Escapement: A Weekend In Las Vegas For Watch Lovers",
+      "article": "https://www.fratellowatches.com/the-escapement-a-weekend-in-las-vegas-for-watch-lovers/",
+      "credit": "Fratello",
+      "source_image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/T-MobileArenaMainStageTheEscapement.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-12-14"
+    },
+    {
+      "title": "Introducing – A Limited Edition Singer Caballero Titanium for Ahmed Seddiqi",
+      "article": "https://monochrome-watches.com/limited-edition-singer-caballero-titanium-for-ahmed-seddiqi-white-dial-introducing-price/",
+      "credit": "Monochrome Watches",
+      "source_image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-12-14"
+    },
+    {
+      "title": "Buying Guide – Less Is MUCH More with these Seven Skeletonised Watches",
+      "article": "https://monochrome-watches.com/buying-guide-skeleton-watches-minerva-christiaan-van-der-klaauw-bell-and-ross-cartier-hermes-blancpain-frederique-constant-specs-price/",
+      "credit": "Monochrome Watches",
+      "source_image": "https://monochrome-watches.com/app/uploads/2026/11/blancpain-carrousel-incline-inclined-carrousel-regulating-organ-sapphire-case-video-review-14.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-12-14"
+    },
+    {
+      "title": "The Watch Industry Wants You To Be A Collector, But Who Do You Want To Be?",
+      "article": "https://www.fratellowatches.com/the-watch-industry-wants-you-to-be-a-collector/",
+      "credit": "Fratello",
+      "source_image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Collectors-Collage.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-12-14"
+    },
+    {
+      "title": "Is the Grand Seiko SLGH031 White Birch the new king of the catalogue?",
+      "article": "https://timeandtidewatches.com/grand-seiko-slgh031-white-birch-hands-on/",
+      "credit": "Time+Tide",
+      "source_image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-2.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-12-14"
+    },
+    {
+      "title": "Introducing: Autodromo Barchetta",
+      "article": "https://www.hodinkee.com/articles/autodromo-barchetta",
+      "credit": "Hodinkee",
+      "source_image": "https://hodinkee.imgix.net/uploads/articles/f347fa7c-d2ae-4bf0-ba1b-075fc5da00cb/P1024783.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=1200&h=630&fit=crop",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-12-14"
+    },
+    {
+      "title": "Omega Brings Back The Extract From The Archives Service",
+      "article": "https://www.fratellowatches.com/omega-brings-back-the-extract-from-the-archives-service/",
+      "credit": "Fratello",
+      "source_image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Constellation-CD167005_RJB.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-12-14"
+    },
+    {
+      "title": "Hands-on – The Vacheron Constantin FiftySix Complete Calendar in Steel Goes Grey",
+      "article": "https://monochrome-watches.com/2026-vacheron-constantin-fiftysix-complete-calendar-stainless-steel-two-tone-grey-dial-4000e-review-price/",
+      "credit": "Monochrome Watches",
+      "source_image": "https://monochrome-watches.com/app/uploads/2026/12/2026-Vacheron-Constantin-FiftySix-Complete-Calendar-Stainless-Steel-Two-Tone-Grey-Dial-4000E-review-6.jpg",
+      "note": "Imagem carregada directamente do site da revista (não copiada), creditada e com ligação ao artigo.",
+      "as_of": "2026-12-14"
     }
   ]
 }

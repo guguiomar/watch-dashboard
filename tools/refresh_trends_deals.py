@@ -453,6 +453,8 @@ def compute_deals(watches, listings, dealers):
         w = by_ref.get(L["ref"])
         if not w:
             continue
+        if L.get("price_eur") is None or (L.get("status") or "").lower() in {"gone", "sold", "inactive", "removed"}:
+            continue  # sem preço visível (ex.: «sob consulta») ou anúncio já removido
         pool.append({"watch": w, "offer": L})
 
     evaluated = []
